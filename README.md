@@ -20,16 +20,15 @@ Warm medians, excluding startup. The first two rows use the one complete compari
 
 [Replay offline](#check-the-results) · [Compare settings](#which-settings-should-i-try) · [Full results](benchmark/README.md)
 
-<details>
-<summary><strong>How do these speeds compare with M1 Max reports on X?</strong></summary>
+## Glimmer M1 vs. other M1 Max setups
 
-These figures use different workloads and measurement methods. Our rates count generated tokens including reasoning. The anonymous X figures come from a secondary summary, not independently verified runs. **This is context, not a ranking.**
+Glimmer M1 counts generated tokens, including reasoning. The X reports are unverified and may use different prompts and timing methods. **This is context, not a ranking.**
 
 | Source | Setup and workload | Reported tokens/s |
 | --- | --- | ---: |
-| This study | llama.cpp + DFlash-2 · baseline, short Python | 35.91 |
-| This study | llama.cpp + DFlash-2 · Quick, short Python | 42.90 |
-| This study | llama.cpp + DFlash-2 · Quick, sustained coding | 35.75 |
+| **Glimmer M1** | llama.cpp + DFlash-2 · baseline, short Python | 35.91 |
+| **Glimmer M1** | llama.cpp + DFlash-2 · Quick, short Python | 42.90 |
+| **Glimmer M1** | llama.cpp + DFlash-2 · Quick, sustained coding | 35.75 |
 | X reports [1] | llama.cpp without drafting | 7.4–13.3 |
 | X reports [1] | oMLX | 15.9–16 |
 | X reports [1] | muse-inference + DFlash-2 | 18–21.2 |
@@ -39,8 +38,6 @@ These figures use different workloads and measurement methods. Our rates count g
 [1] *M1 Max speed recommendations*, Dec 20, 2026. Private summary of selected X reports on 32 GB and 64 GB machines. Original post links, matching prompts and consistent timing definitions were unavailable. Ranges show selected observations, not expected performance.
 
 For a controlled comparison, see [drafting on versus off on the same Mac](benchmark/README.md#what-did-the-drafter-itself-change).
-
-</details>
 
 ## Check the results
 
