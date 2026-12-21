@@ -6,16 +6,16 @@ The distributed integrity list differs from the original experiment list in one 
 
 Use a trusted archive. Check its SHA-256 against the separately supplied checksum before extracting. Do not rely on a checksum shipped inside an untrusted archive for authentication. Use a new directory, not a repository checkout containing `.git`, a virtual environment or output from other experiments.
 
-On macOS, put the review ZIP and its sidecar together. From that directory check both the SHA-256 and the archive's internal file checks before extracting:
+On macOS, put the release ZIP and its sidecar together. From that directory check both the SHA-256 and the archive's internal file checks before extracting:
 
 ```sh
-shasum -a 256 -c m1-max-fieldbench-rc.zip.sha256
-unzip -tq m1-max-fieldbench-rc.zip
+shasum -a 256 -c glimmer-m1-v0.1.zip.sha256
+unzip -tq glimmer-m1-v0.1.zip
 ```
 
 Stop on any error. Extract only the verified ZIP into an empty directory. Leave the external `.sha256` beside the ZIP, not inside the extracted project. If reviewing source from version control, use a clean export of the exact release tree, not the working checkout. Neither check authenticates the sender.
 
-Inside the extracted `m1-max-fieldbench` directory, with CPython 3.12 and its standard SQLite module:
+Inside the extracted `glimmer-m1-v0.1/benchmark` directory, with CPython 3.12 and its standard SQLite module:
 
 ```sh
 python3 -I -S -B verify.py

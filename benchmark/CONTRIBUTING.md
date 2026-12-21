@@ -1,6 +1,6 @@
 # Reproducing a result or proposing a change
 
-This is a review candidate. No ownership or contribution terms have been selected. Do not submit third-party material, personal prompts, model weights, binaries or private logs. An owner must choose a license and a destination before accepting external contributions.
+Original software and documentation use the [MIT license](../LICENSE). External contributions are closed for v0.1. Use the following checklist for your own replications. Do not submit third-party material, personal prompts, model weights, binaries or private logs.
 
 1. Start from the exact archive. Save its digest, Python version and the output of `python3 -I -S -B verify.py` from a clean extraction. State separately whether you reanalyzed the recorded data or ran the model.
 2. For a hardware run, record chip and GPU core count, memory, OS build, AC negotiation, battery change, power mode, input asset digests, engine revision, normalized settings and actual backend identity. Do not include a serial number, home path, account identifier, network inventory or request contents. A single comparison should change one setting.

@@ -1,6 +1,6 @@
 # Sources, notices and rights
 
-This candidate proposes publishing a measurement harness, settings, synthetic exercises and evidence. It contains no model, tokenizer, inference executable, compiled library, Python environment or commercial service. No license is granted here for the original material. Before distributing it, confirm authorship and permission to license each contribution. Third-party terms still apply to their respective material. The absence of an explicit project license is intentional at this review stage.
+The measurement harness, settings, synthetic exercises and evidence contain no model, tokenizer, inference executable, compiled library, Python environment or commercial service. Original software and documentation use the [MIT license](../LICENSE). See [scope and third-party notices](../NOTICE.md).
 
 ## What produced the numbers
 
@@ -30,4 +30,4 @@ The evaluated model is **Muse-Glimmer-1.5-30B-INT4**. See Meta's [official GGUF 
 - [PEP 8](fieldbench/data/pep-0008.rst) by Guido van Rossum, Barry Warsaw and Alyssa Coghlan, [revision 5514795ade79a5bf6f3c08c562b02689d0a9feb2](https://github.com/python/peps/blob/5514795ade79a5bf6f3c08c562b02689d0a9feb2/peps/pep-0008.rst). The final copyright section places the document in the public domain. Author email addresses are removed from the fixture. Reproduce with the included bytes, not a changing Web page.
 - The journal, accounting examples, code traces, labels, test-file renames, mock shelf response, two-color image and new arithmetic cases are synthetic. See the sources pinned in [FROZEN.sha256](qualification/FROZEN.sha256). The file-edit inputs are small test modules from this package. They contain no personal files. No real tools are called by the model. No raw reasoning is distributed.
 
-The upstream notices were matched byte-for-byte to local copies. The primary-source links identify provenance, not a claim that every external page or current term was rechecked online during this offline review.
+The Sybil Solutions and ggml notices match their pinned upstream licenses byte for byte. The pinned Meta model card identifies Apache 2.0 for the GGUF release; this is separate from the project license and does not establish rights in generated content.

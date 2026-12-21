@@ -8,13 +8,13 @@ On six code traces the low-effort profile finished earlier even though it genera
 
 ## Check the numbers without a Mac or model
 
-Check the ZIP against its separate SHA-256 file. In a clean extraction, enter `m1-max-fieldbench` and use CPython 3.12 with its standard SQLite module:
+Check the release ZIP against its separate SHA-256 file. In a clean extraction, enter `glimmer-m1-v0.1/benchmark` and use CPython 3.12 with its standard SQLite module:
 
 ```sh
 python3 -I -S -B verify.py
 ```
 
-No installs, network requests or model launches. This checks the manifest, regenerates the tables, runs the offline tests and checks for added files. **A passing replay verifies the arithmetic and files, not the hardware result.** Start with the [reproduction guide](REPRODUCE.md) for prerequisites, exact commands, clock definitions and troubleshooting. The [release notes](CHANGELOG.md) distinguish the two datasets. This is a review candidate. See [rights and upstream credits](PROVENANCE.md) before reuse.
+No installs, network requests or model launches. This checks the manifest, regenerates the tables, runs the offline tests and checks for added files. **A passing replay verifies the arithmetic and files, not the hardware result.** Start with the [reproduction guide](REPRODUCE.md) for prerequisites, exact commands, clock definitions and troubleshooting. The [release notes](CHANGELOG.md) distinguish the two datasets. See [rights and upstream credits](PROVENANCE.md) before reuse.
 
 ## Original measurements, not new confirmations
 

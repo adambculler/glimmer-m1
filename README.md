@@ -1,75 +1,71 @@
 # Glimmer M1
 
-**Muse-Glimmer-1.5-30B-INT4 on Apple M1 Max** · 64 GiB · 32 GPU cores · llama.cpp b13489 · DFlash-2 · single user
+A benchmark and settings guide for **Muse-Glimmer-1.5-30B-INT4 on Apple M1 Max**. One 64 GiB MacBook Pro, 32 GPU cores, llama.cpp b13489, one request at a time. December 2026 measurements. No model or server included.
 
 ## Results at a glance
 
-Quick finished **all six code-reading tasks sooner**, with the same correct answers. Median wait fell from **16.30 to 11.89 seconds** even though the model generated fewer tokens per second.
+**Quick finished all six Python traces sooner, with the same correct answers.** The median wait fell from **16.30 to 11.89 seconds**. Generation actually slowed from 45.62 to 38.76 tokens/s, but the median response shrank from 618 to 348 generated tokens, including reasoning.
 
-| Time to a finished answer | Baseline | Quick | Less waiting |
-| --- | ---: | ---: | ---: |
-| Write a Python clamp function | 7.74 s | 4.72 s | **39.0%** |
-| Extract three license headings | 25.08 s | 20.73 s | **17.4%** |
-| Trace six short programs | 16.30 s | 11.89 s | **27.1%** |
-| Solve six restricted arithmetic problems | 30.83 s | 10.88 s | **64.7%** |
+| Task | Baseline | Quick | Answers (baseline / Quick) | Time saved |
+|:---|---:|---:|---:|---:|
+| Trace six short Python programs | 16.30 s | 11.89 s | 6 / 6 | **27.1%** |
+| Write a Python clamp function | 7.74 s | 4.72 s | 6 / 3 | 39.0% |
+| Extract three license headings | 25.08 s | 20.73 s | 6 / 3 | 17.4% |
+| Solve restricted arithmetic problems | 30.83 s | 10.88 s | 6 / 6 | 64.7% |
 
-Warm medians, excluding startup. The first two rows use the one complete comparison sequence (6 baseline and 3 Quick answers per row). The others use 6 per profile, baseline first. Percentages use unrounded times. The Python check tested structure; arithmetic used 54 withheld examples per profile, not arbitrary program execution. [Measurements](benchmark/confirmation/requests.csv) · [Grading and limits](benchmark/README.md#what-held-up-on-the-quality-checks)
+Warm medians include reading the prompt and generating the response, not server startup. Percentages compare unrounded medians. Traces (`ntrace`) and arithmetic (`nsolve`) ran baseline first. The clamp and headings use the one complete `nsecond` sequence, not both planned sequences. The clamp check covered structure; arithmetic used a bounded evaluator with 54 withheld examples per setting. These are small, specific tasks, not a general coding score. [Request rows](benchmark/confirmation/requests.csv) · [Grading](benchmark/README.md#what-held-up-on-the-quality-checks) · [Failures](benchmark/confirmation/failures.csv)
 
-- **Sustained coding:** 35.75 tokens/s median over 20 repeats in 25:05. The first five had a median of 40.77; the last five, 35.07. Same prompt and seed, syntax checked only.
-- **Long context:** all three labels recovered in order from 261,052 fresh input tokens in 63:42. One successful retrieval on the rebuilt Metal component, not a stability test.
+## Which settings should I try?
 
-[Replay offline](#check-the-results) · [Compare settings](#which-settings-should-i-try) · [Full results](benchmark/README.md)
+**Keep the baseline for everyday work.** Try Quick on a short task whose answer you can check. For longer coding sessions, measure a full session rather than extrapolating from a short answer. Check edits against a diff and verify calculations independently.
 
-## Glimmer M1 vs. other M1 Max setups
+| Profile | Reasoning effort | Microbatch | Recorded configuration |
+|:---|:---|---:|:---|
+| Baseline | Medium | 512 | `installed:base` |
+| Quick | Low | 256 | `installed:low7ub256` |
 
-Glimmer M1 counts generated tokens, including reasoning. The X reports are unverified and may use different prompts and timing methods. **This is context, not a ranking.**
+Both used seven-token DFlash-2, the official Q4_K files, the vision projector and an F16 cache. Match reasoning effort on the client and server. Two settings changed together; these comparisons do not isolate either one. See the [recorded recipes](benchmark/fieldbench/tables/recipes.json), [profile definitions](benchmark/qualification/run.py) and [hardware prerequisites](benchmark/REPRODUCE.md#2-optional-hardware-prerequisites). Recipe paths and ports are normalized examples, not commands to paste into a live server.
 
-| Source | Setup and workload | Reported tokens/s |
-| --- | --- | ---: |
-| **Glimmer M1** | llama.cpp + DFlash-2 · baseline, short Python | 35.91 |
-| **Glimmer M1** | llama.cpp + DFlash-2 · Quick, short Python | 42.90 |
-| **Glimmer M1** | llama.cpp + DFlash-2 · Quick, sustained coding | 35.75 |
-| X reports [1] | llama.cpp without drafting | 7.4–13.3 |
-| X reports [1] | oMLX | 15.9–16 |
-| X reports [1] | muse-inference + DFlash-2 | 18–21.2 |
-| X report [1] | Seven-token DFlash-2 | ~21.5 |
-| X report [1] | llama.cpp b13547 + DFlash-2, unconfirmed outlier | 37.61 |
+## Glimmer M1 vs. drafting disabled
 
-[1] *M1 Max speed recommendations*, Dec 20, 2026. Private summary of selected X reports on 32 GB and 64 GB machines. Original post links, matching prompts and consistent timing definitions were unavailable. Ranges show selected observations, not expected performance.
+Does speculative decoding help on this Mac? In a separate test we kept reasoning at medium and the microbatch at 512, disabled DFlash-2, then turned it back on. **This is not the Quick comparison above.**
 
-For a controlled comparison, see [drafting on versus off on the same Mac](benchmark/README.md#what-did-the-drafter-itself-change).
+| Source | Task | Metric | On | Off | On again |
+|:---|:---|:---|---:|---:|---:|
+| **Glimmer M1** | Python clamp | Seconds to finish | 7.79 | 19.39 | 7.79 |
+| **Glimmer M1** | Python clamp | Generated tokens/s | 35.72 | 12.04 | 35.74 |
+| **Glimmer M1** | License headings | Seconds to finish | 25.12 | 34.75 | 25.11 |
+| **Glimmer M1** | License headings | Generated tokens/s | 34.79 | 11.87 | 34.80 |
+
+Warm medians from the first three `onoff` runs, three seeds per task per column. All 18 responses passed. Within each task and seed the request fingerprint, prompt length, visible answer fingerprint and generated length matched. Server rates count reasoning. Faster generation saved proportionally less time on the longer input. [Inspect the samples](benchmark/fieldbench/tables/samples.csv) · [Method](benchmark/README.md#what-did-the-drafter-itself-change)
+
+## Where the results stop
+
+- **Startup:** Quick missed the startup threshold against the neighboring low-effort controls. The first planned short sequence was excluded. [Controls](benchmark/confirmation/brackets.csv) · [Attempt register](benchmark/confirmation/roster.csv)
+- **Sustained coding:** 20 Quick repeats in 25:05, same prompt and seed, syntax only. Median 35.75 generated tokens/s; first five 40.77, last five 35.07. No sustained speed guarantee.
+- **Long context:** all three labels recovered in order once from 261,052 fresh input tokens in 63:42. Only the Metal component was rebuilt. This was not a stability or concurrency test.
+- **Correctness:** original edit warnings remain failures. Later exact file copies did not qualify the comparison: interleaved ranking answers remained unverified. Some accounting SQL answers were also unverified. No general accuracy or editing advantage is claimed.
+
+[Detailed results](benchmark/README.md) · [Limits and negative results](benchmark/LIMITATIONS.md) · [Study design](benchmark/qualification/DESIGN.md)
 
 ## Check the results
 
-From the repository root with CPython 3.12 and its standard SQLite module:
+You need CPython 3.12 with standard SQLite, not a GPU, model or extra packages. For the release ZIP, verify the separate checksum before extracting into an empty folder. On macOS, with the ZIP and sidecar together:
+
+```sh
+shasum -a 256 -c glimmer-m1-v0.1.zip.sha256
+unzip -tq glimmer-m1-v0.1.zip
+```
+
+Stop if either check fails. From the extracted `glimmer-m1-v0.1` directory or a clean repository root:
 
 ```sh
 cd benchmark
 python3.12 -I -S -B verify.py
 ```
 
-The verifier checks the evidence, regenerates the tables and runs the offline tests. Keep `benchmark/` clean: extra files, including editor caches, can make verification fail. This checks the recorded numbers; it does not run inference or reproduce the hardware measurement.
+A pass verifies files, regenerates the recorded tables and runs offline tests. It does not measure your hardware. Keep `benchmark/` clean, including hidden files. In the preserved study documentation, `m1-max-fieldbench` means this `benchmark/` directory. For this package, use the archive names and entry point above instead of the original standalone ZIP instructions.
 
-## Which settings should I try?
+[Release notes](RELEASE.md) · [Attribution and rights](NOTICE.md) · [Reproduction guide](benchmark/REPRODUCE.md) · [Contributing](benchmark/CONTRIBUTING.md)
 
-| Profile | Reasoning effort | Microbatch | Use case |
-| --- | --- | ---: | --- |
-| Baseline | Medium | 512 | Everyday reference |
-| Quick | Low | 256 | Short tasks with answers you can check |
-
-Both used seven-token DFlash-2, the official Q4_K files, vision enabled and an F16 cache on llama.cpp b13489. Match the reasoning setting on both the client and the server. See [launch recipes](benchmark/fieldbench/tables/recipes.json) and [supervised hardware prerequisites](benchmark/REPRODUCE.md#2-optional-hardware-prerequisites) before trying a hardware run. No weights or runtime included.
-
-### A slower stream can finish first
-
-On the code-reading tasks, server generation fell from **45.62 to 38.76 tokens/s**. Quick still finished earlier because it generated fewer tokens, including reasoning: a median of 348 rather than 618.
-
-This was one 64 GiB, 32-GPU-core M1 Max, one request at a time, baseline first. Two settings changed. Startup missed the regression limit, some SQL answers remain unverified, and generation slowed over a sustained coding series. We kept the baseline. These results do not establish a universal speedup.
-
-## Explore the evidence
-
-- [Full study and results](benchmark/README.md) · [Limitations](benchmark/LIMITATIONS.md)
-- [Test design](benchmark/qualification/DESIGN.md) · [How to reproduce](benchmark/REPRODUCE.md)
-- [Paired results](benchmark/confirmation/paired.csv) · [Per-request measurements](benchmark/confirmation/requests.csv) · [Failures](benchmark/confirmation/failures.csv)
-- [Contributing](benchmark/CONTRIBUTING.md) · [Sources, notices and rights](benchmark/PROVENANCE.md) · [Change log](benchmark/CHANGELOG.md)
-
-The original measurement kit retains its working name, *M1 Max Fieldbench*, inside `benchmark/` so its checksums remain intact. This is a review candidate, not a public release. No license is granted here for original material; upstream notices apply to their respective components.
+**License:** [MIT](LICENSE) for original software and documentation. See [credits and exclusions](NOTICE.md).

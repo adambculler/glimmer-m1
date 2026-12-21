@@ -42,4 +42,4 @@ Let the other channel have `a` sequences. If `a` were at most 48, the joined tex
 
 In the follow-up, the `identity` task again had three exact visible files, measured at 173 visible tokens apiece. The reasoning counts changed from 481 in each original response to 541 in each follow-up. No repetition detector fired on the follow-up. The same serialized request and same final file do not imply the same intervening text. We do not know which passages overlapped or why the warning disappeared. It is **not** evidence that `edit7` fixed the warning: the follow-up controls did not warn either. None of the original exclusions were overturned.
 
-**Release status.** The original work has no selected public license in this candidate. Review [provenance and model rights](PROVENANCE.md). No inference service, model or full source rebuild is supplied or implied.
+**Release status.** Original software and documentation use the [MIT license](../LICENSE). Review [provenance and model rights](PROVENANCE.md). No inference service, model or full source rebuild is supplied or implied.
