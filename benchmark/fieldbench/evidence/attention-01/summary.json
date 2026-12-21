@@ -1,0 +1,274 @@
+[
+  {
+    "batch": 4,
+    "kv": 2048,
+    "stock_ms": 0.356209,
+    "best_measured": [
+      1,
+      4
+    ],
+    "best_ms": 0.345,
+    "best_same_bits": [
+      0,
+      0
+    ],
+    "best_same_ms": 0.356209,
+    "good": 10,
+    "same": 4
+  },
+  {
+    "batch": 8,
+    "kv": 2048,
+    "stock_ms": 0.425,
+    "best_measured": [
+      2,
+      4
+    ],
+    "best_ms": 0.423459,
+    "best_same_bits": [
+      0,
+      0
+    ],
+    "best_same_ms": 0.425,
+    "good": 10,
+    "same": 4
+  },
+  {
+    "batch": 12,
+    "kv": 2048,
+    "stock_ms": 0.516833,
+    "best_measured": [
+      2,
+      4
+    ],
+    "best_ms": 0.506459,
+    "best_same_bits": [
+      0,
+      0
+    ],
+    "best_same_ms": 0.516833,
+    "good": 10,
+    "same": 4
+  },
+  {
+    "batch": 16,
+    "kv": 2048,
+    "stock_ms": 0.617542,
+    "best_measured": [
+      2,
+      4
+    ],
+    "best_ms": 0.58925,
+    "best_same_bits": [
+      0,
+      0
+    ],
+    "best_same_ms": 0.617542,
+    "good": 10,
+    "same": 4
+  },
+  {
+    "batch": 4,
+    "kv": 3072,
+    "stock_ms": 0.393958,
+    "best_measured": [
+      1,
+      1
+    ],
+    "best_ms": 0.391042,
+    "best_same_bits": [
+      1,
+      1
+    ],
+    "best_same_ms": 0.391042,
+    "good": 10,
+    "same": 4
+  },
+  {
+    "batch": 8,
+    "kv": 3072,
+    "stock_ms": 0.547458,
+    "best_measured": [
+      1,
+      2
+    ],
+    "best_ms": 0.546708,
+    "best_same_bits": [
+      0,
+      0
+    ],
+    "best_same_ms": 0.547458,
+    "good": 10,
+    "same": 4
+  },
+  {
+    "batch": 12,
+    "kv": 3072,
+    "stock_ms": 0.707417,
+    "best_measured": [
+      1,
+      2
+    ],
+    "best_ms": 0.701375,
+    "best_same_bits": [
+      1,
+      1
+    ],
+    "best_same_ms": 0.705292,
+    "good": 10,
+    "same": 4
+  },
+  {
+    "batch": 16,
+    "kv": 3072,
+    "stock_ms": 0.870125,
+    "best_measured": [
+      1,
+      2
+    ],
+    "best_ms": 0.852042,
+    "best_same_bits": [
+      0,
+      0
+    ],
+    "best_same_ms": 0.870125,
+    "good": 10,
+    "same": 4
+  },
+  {
+    "batch": 4,
+    "kv": 8192,
+    "stock_ms": 0.677791,
+    "best_measured": [
+      1,
+      1
+    ],
+    "best_ms": 0.677625,
+    "best_same_bits": [
+      1,
+      1
+    ],
+    "best_same_ms": 0.677625,
+    "good": 10,
+    "same": 4
+  },
+  {
+    "batch": 8,
+    "kv": 8192,
+    "stock_ms": 1.133334,
+    "best_measured": [
+      1,
+      1
+    ],
+    "best_ms": 1.115542,
+    "best_same_bits": [
+      2,
+      4
+    ],
+    "best_same_ms": 1.117292,
+    "good": 10,
+    "same": 4
+  },
+  {
+    "batch": 12,
+    "kv": 8192,
+    "stock_ms": 1.605667,
+    "best_measured": [
+      1,
+      1
+    ],
+    "best_ms": 1.555875,
+    "best_same_bits": [
+      2,
+      4
+    ],
+    "best_same_ms": 1.583834,
+    "good": 10,
+    "same": 4
+  },
+  {
+    "batch": 16,
+    "kv": 8192,
+    "stock_ms": 2.078,
+    "best_measured": [
+      2,
+      4
+    ],
+    "best_ms": 1.997625,
+    "best_same_bits": [
+      2,
+      4
+    ],
+    "best_same_ms": 1.997625,
+    "good": 10,
+    "same": 4
+  },
+  {
+    "batch": 4,
+    "kv": 32768,
+    "stock_ms": 1.647875,
+    "best_measured": [
+      0,
+      0
+    ],
+    "best_ms": 1.647875,
+    "best_same_bits": [
+      0,
+      0
+    ],
+    "best_same_ms": 1.647875,
+    "good": 10,
+    "same": 4
+  },
+  {
+    "batch": 8,
+    "kv": 32768,
+    "stock_ms": 3.701584,
+    "best_measured": [
+      2,
+      4
+    ],
+    "best_ms": 3.050542,
+    "best_same_bits": [
+      0,
+      0
+    ],
+    "best_same_ms": 3.701584,
+    "good": 10,
+    "same": 4
+  },
+  {
+    "batch": 12,
+    "kv": 32768,
+    "stock_ms": 5.411542,
+    "best_measured": [
+      2,
+      4
+    ],
+    "best_ms": 4.455167,
+    "best_same_bits": [
+      0,
+      0
+    ],
+    "best_same_ms": 5.411542,
+    "good": 10,
+    "same": 4
+  },
+  {
+    "batch": 16,
+    "kv": 32768,
+    "stock_ms": 7.068958,
+    "best_measured": [
+      2,
+      4
+    ],
+    "best_ms": 5.872042,
+    "best_same_bits": [
+      1,
+      1
+    ],
+    "best_same_ms": 7.048708,
+    "good": 10,
+    "same": 4
+  }
+]

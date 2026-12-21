@@ -1,0 +1,6188 @@
+{
+  "confirmation": {
+    "batch/installed:base/code": {
+      "counts": {
+        "attempted": 6,
+        "blocks": 2,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 6,
+        "planned": 6
+      },
+      "labels": [
+        "nbatch-1-installed-base",
+        "nbatch-3-installed-base"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": 231,
+          "median": 169.0,
+          "min": 135,
+          "n": 6
+        },
+        "answer_chars": {
+          "max": 60,
+          "median": 60.0,
+          "min": 60,
+          "n": 6
+        },
+        "cached": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 6
+        },
+        "drafted": {
+          "max": 462,
+          "median": 301.0,
+          "min": 203,
+          "n": 6
+        },
+        "driver_peak_gib": {
+          "max": 23.526962280273438,
+          "median": 23.51811981201172,
+          "min": 23.50927734375,
+          "n": 2
+        },
+        "elapsed": {
+          "max": 10.929548542015254,
+          "median": 7.742917645489797,
+          "min": 5.803428624989465,
+          "n": 6
+        },
+        "end_to_end": {
+          "max": 28.431468819916695,
+          "median": 27.509010155117473,
+          "min": 27.265536069896353,
+          "n": 6
+        },
+        "generated": {
+          "max": 298,
+          "median": 213.0,
+          "min": 165,
+          "n": 6
+        },
+        "nonreclaim_peak_gib": {
+          "max": 38.177398681640625,
+          "median": 38.14470672607422,
+          "min": 38.11201477050781,
+          "n": 2
+        },
+        "prefill": {
+          "max": 105.89961630390778,
+          "median": 105.04325562607094,
+          "min": 104.54866265203677,
+          "n": 6
+        },
+        "prompt_tokens": {
+          "max": 208,
+          "median": 208.0,
+          "min": 208,
+          "n": 6
+        },
+        "prompt_tps": {
+          "max": 114.2569617096357,
+          "median": 114.18053702242935,
+          "min": 114.12049038891494,
+          "n": 6
+        },
+        "reason_chars": {
+          "max": 1078,
+          "median": 802.0,
+          "min": 580,
+          "n": 6
+        },
+        "retoken_answer": {
+          "max": 19,
+          "median": 19.0,
+          "min": 19,
+          "n": 6
+        },
+        "retoken_reason": {
+          "max": 269,
+          "median": 184.0,
+          "min": 136,
+          "n": 6
+        },
+        "server_tps": {
+          "max": 41.211352420890535,
+          "median": 35.91229351737971,
+          "min": 32.702912210849,
+          "n": 6
+        },
+        "startup": {
+          "max": 3.5343512499821372,
+          "median": 3.5302758334873943,
+          "min": 3.5262004169926513,
+          "n": 2
+        },
+        "tps": {
+          "max": 42.71607098257401,
+          "median": 36.791173505738854,
+          "min": 33.221311611144316,
+          "n": 6
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": 1.9895041669951752,
+          "median": 1.98013666649058,
+          "min": 1.9641242079960648,
+          "n": 6
+        },
+        "visible": {
+          "max": 10.654840917006368,
+          "median": 7.331396082998253,
+          "min": 5.390849207993597,
+          "n": 6
+        },
+        "wired_peak_gib": {
+          "max": 26.612945556640625,
+          "median": 26.59820556640625,
+          "min": 26.583465576171875,
+          "n": 2
+        }
+      },
+      "qualified": true
+    },
+    "batch/installed:base/document": {
+      "counts": {
+        "attempted": 6,
+        "blocks": 2,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 6,
+        "planned": 6
+      },
+      "labels": [
+        "nbatch-1-installed-base",
+        "nbatch-3-installed-base"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": 149,
+          "median": 145.0,
+          "min": 134,
+          "n": 6
+        },
+        "answer_chars": {
+          "max": 69,
+          "median": 69.0,
+          "min": 69,
+          "n": 6
+        },
+        "cached": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 6
+        },
+        "drafted": {
+          "max": 266,
+          "median": 245.0,
+          "min": 210,
+          "n": 6
+        },
+        "driver_peak_gib": {
+          "max": 23.526962280273438,
+          "median": 23.51811981201172,
+          "min": 23.50927734375,
+          "n": 2
+        },
+        "elapsed": {
+          "max": 25.540333040989935,
+          "median": 25.09260341648769,
+          "min": 24.3443299169885,
+          "n": 6
+        },
+        "end_to_end": {
+          "max": 7.368052605409167,
+          "median": 7.213281550822588,
+          "min": 6.774005122785779,
+          "n": 6
+        },
+        "generated": {
+          "max": 188,
+          "median": 181.0,
+          "min": 165,
+          "n": 6
+        },
+        "nonreclaim_peak_gib": {
+          "max": 38.177398681640625,
+          "median": 38.14470672607422,
+          "min": 38.11201477050781,
+          "n": 2
+        },
+        "prefill": {
+          "max": 122.45660743263056,
+          "median": 122.32662399282842,
+          "min": 122.23912893341073,
+          "n": 6
+        },
+        "prompt_tokens": {
+          "max": 2456,
+          "median": 2456.0,
+          "min": 2456,
+          "n": 6
+        },
+        "prompt_tps": {
+          "max": 123.4665837389482,
+          "median": 123.33379518481095,
+          "min": 123.22764305106226,
+          "n": 6
+        },
+        "reason_chars": {
+          "max": 789,
+          "median": 748.0,
+          "min": 695,
+          "n": 6
+        },
+        "retoken_answer": {
+          "max": 11,
+          "median": 11.0,
+          "min": 11,
+          "n": 6
+        },
+        "retoken_reason": {
+          "max": 167,
+          "median": 160.0,
+          "min": 144,
+          "n": 6
+        },
+        "server_tps": {
+          "max": 37.10749770567057,
+          "median": 34.81857603590698,
+          "min": 33.34698717103955,
+          "n": 6
+        },
+        "startup": {
+          "max": 3.5343512499821372,
+          "median": 3.5302758334873943,
+          "min": 3.5262004169926513,
+          "n": 2
+        },
+        "tps": {
+          "max": 38.4071950726896,
+          "median": 35.866190163186104,
+          "min": 34.270032019600656,
+          "n": 6
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": 20.09176620800281,
+          "median": 20.077395895976224,
+          "min": 20.05608395897434,
+          "n": 6
+        },
+        "visible": {
+          "max": 25.245309582998743,
+          "median": 24.799198728986084,
+          "min": 24.05042304197559,
+          "n": 6
+        },
+        "wired_peak_gib": {
+          "max": 26.612945556640625,
+          "median": 26.59820556640625,
+          "min": 26.583465576171875,
+          "n": 2
+        }
+      },
+      "qualified": true
+    },
+    "batch/installed:ub256/code": {
+      "counts": {
+        "attempted": 3,
+        "blocks": 1,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 3,
+        "planned": 3
+      },
+      "labels": [
+        "nbatch-2-installed-ub256"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": 231,
+          "median": 169,
+          "min": 135,
+          "n": 3
+        },
+        "answer_chars": {
+          "max": 60,
+          "median": 60,
+          "min": 60,
+          "n": 3
+        },
+        "cached": {
+          "max": 0,
+          "median": 0,
+          "min": 0,
+          "n": 3
+        },
+        "drafted": {
+          "max": 462,
+          "median": 301,
+          "min": 203,
+          "n": 3
+        },
+        "driver_peak_gib": {
+          "max": 23.279708862304688,
+          "median": 23.279708862304688,
+          "min": 23.279708862304688,
+          "n": 1
+        },
+        "elapsed": {
+          "max": 10.91365291600232,
+          "median": 7.745371666998835,
+          "min": 5.802218416996766,
+          "n": 3
+        },
+        "end_to_end": {
+          "max": 28.437398963930104,
+          "median": 27.500294260576513,
+          "min": 27.30524804972061,
+          "n": 3
+        },
+        "generated": {
+          "max": 298,
+          "median": 213,
+          "min": 165,
+          "n": 3
+        },
+        "nonreclaim_peak_gib": {
+          "max": 38.03759765625,
+          "median": 38.03759765625,
+          "min": 38.03759765625,
+          "n": 1
+        },
+        "prefill": {
+          "max": 105.85817485633086,
+          "median": 105.08232164154516,
+          "min": 104.9176954095144,
+          "n": 3
+        },
+        "prompt_tokens": {
+          "max": 208,
+          "median": 208,
+          "min": 208,
+          "n": 3
+        },
+        "prompt_tps": {
+          "max": 114.26913898203779,
+          "median": 114.19617695356445,
+          "min": 114.13996632870993,
+          "n": 3
+        },
+        "reason_chars": {
+          "max": 1078,
+          "median": 802,
+          "min": 580,
+          "n": 3
+        },
+        "retoken_answer": {
+          "max": 19,
+          "median": 19,
+          "min": 19,
+          "n": 3
+        },
+        "retoken_reason": {
+          "max": 269,
+          "median": 184,
+          "min": 136,
+          "n": 3
+        },
+        "server_tps": {
+          "max": 41.21048253957086,
+          "median": 35.90234967330555,
+          "min": 32.72770549032054,
+          "n": 3
+        },
+        "startup": {
+          "max": 3.736926792014856,
+          "median": 3.736926792014856,
+          "min": 3.736926792014856,
+          "n": 1
+        },
+        "tps": {
+          "max": 42.73810206863128,
+          "median": 36.787255862887584,
+          "min": 33.242848553118144,
+          "n": 3
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": 1.9825063750031404,
+          "median": 1.97940050001489,
+          "min": 1.9648931249976158,
+          "n": 3
+        },
+        "visible": {
+          "max": 10.638041916012298,
+          "median": 7.334371292003198,
+          "min": 5.391080083005363,
+          "n": 3
+        },
+        "wired_peak_gib": {
+          "max": 26.359786987304688,
+          "median": 26.359786987304688,
+          "min": 26.359786987304688,
+          "n": 1
+        }
+      },
+      "qualified": true
+    },
+    "batch/installed:ub256/document": {
+      "counts": {
+        "attempted": 3,
+        "blocks": 1,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 3,
+        "planned": 3
+      },
+      "labels": [
+        "nbatch-2-installed-ub256"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": 149,
+          "median": 145,
+          "min": 134,
+          "n": 3
+        },
+        "answer_chars": {
+          "max": 69,
+          "median": 69,
+          "min": 69,
+          "n": 3
+        },
+        "cached": {
+          "max": 0,
+          "median": 0,
+          "min": 0,
+          "n": 3
+        },
+        "drafted": {
+          "max": 266,
+          "median": 245,
+          "min": 210,
+          "n": 3
+        },
+        "driver_peak_gib": {
+          "max": 23.279708862304688,
+          "median": 23.279708862304688,
+          "min": 23.279708862304688,
+          "n": 1
+        },
+        "elapsed": {
+          "max": 24.252856125007384,
+          "median": 23.806587041995954,
+          "min": 23.086950958997477,
+          "n": 3
+        },
+        "end_to_end": {
+          "max": 7.751664341345395,
+          "median": 7.602937778552943,
+          "min": 7.146894377392697,
+          "n": 3
+        },
+        "generated": {
+          "max": 188,
+          "median": 181,
+          "min": 165,
+          "n": 3
+        },
+        "nonreclaim_peak_gib": {
+          "max": 38.03759765625,
+          "median": 38.03759765625,
+          "min": 38.03759765625,
+          "n": 1
+        },
+        "prefill": {
+          "max": 130.67280162947912,
+          "median": 130.6425747350972,
+          "min": 130.59308233064982,
+          "n": 3
+        },
+        "prompt_tokens": {
+          "max": 2456,
+          "median": 2456,
+          "min": 2456,
+          "n": 3
+        },
+        "prompt_tps": {
+          "max": 131.8071326764372,
+          "median": 131.78262670354934,
+          "min": 131.74272940788993,
+          "n": 3
+        },
+        "reason_chars": {
+          "max": 789,
+          "median": 748,
+          "min": 695,
+          "n": 3
+        },
+        "retoken_answer": {
+          "max": 11,
+          "median": 11,
+          "min": 11,
+          "n": 3
+        },
+        "retoken_reason": {
+          "max": 167,
+          "median": 160,
+          "min": 144,
+          "n": 3
+        },
+        "server_tps": {
+          "max": 36.9948956067208,
+          "median": 34.87415757113117,
+          "min": 33.367706234283055,
+          "n": 3
+        },
+        "startup": {
+          "max": 3.736926792014856,
+          "median": 3.736926792014856,
+          "min": 3.736926792014856,
+          "n": 1
+        },
+        "tps": {
+          "max": 38.31380216573659,
+          "median": 35.91702359413714,
+          "min": 34.290084243243484,
+          "n": 3
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": 18.806509167014156,
+          "median": 18.799384541984182,
+          "min": 18.795035916991765,
+          "n": 3
+        },
+        "visible": {
+          "max": 23.958959957992192,
+          "median": 23.512250375002623,
+          "min": 22.79151629199623,
+          "n": 3
+        },
+        "wired_peak_gib": {
+          "max": 26.359786987304688,
+          "median": 26.359786987304688,
+          "min": 26.359786987304688,
+          "n": 1
+        }
+      },
+      "qualified": true
+    },
+    "current/code": {
+      "counts": {
+        "attempted": 9,
+        "blocks": 2,
+        "excluded": 3,
+        "failed": 0,
+        "ok": 6,
+        "planned": 12
+      },
+      "labels": [
+        "nfirst-1-installed-base",
+        "nfirst-5-installed-base",
+        "nsecond-1-installed-base",
+        "nsecond-5-installed-base"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "answer_chars": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "cached": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "drafted": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "driver_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 2
+        },
+        "elapsed": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "end_to_end": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "generated": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "nonreclaim_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 2
+        },
+        "prefill": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "prompt_tokens": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "prompt_tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "reason_chars": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "retoken_answer": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "retoken_reason": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "server_tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "startup": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 2
+        },
+        "tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "visible": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "wired_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 2
+        }
+      },
+      "qualified": false
+    },
+    "current/code_review": {
+      "counts": {
+        "attempted": 6,
+        "blocks": 1,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 6,
+        "planned": 6
+      },
+      "labels": [
+        "ntrace-1-installed-base"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": 738,
+          "median": 516.5,
+          "min": 315,
+          "n": 6
+        },
+        "answer_chars": {
+          "max": 12,
+          "median": 8.5,
+          "min": 7,
+          "n": 6
+        },
+        "cached": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 6
+        },
+        "drafted": {
+          "max": 924,
+          "median": 689.5,
+          "min": 553,
+          "n": 6
+        },
+        "driver_peak_gib": {
+          "max": 23.511093139648438,
+          "median": 23.511093139648438,
+          "min": 23.511093139648438,
+          "n": 1
+        },
+        "elapsed": {
+          "max": 21.078228250000393,
+          "median": 16.30083620849473,
+          "min": 13.164714000013191,
+          "n": 6
+        },
+        "end_to_end": {
+          "max": 41.32225866754165,
+          "median": 37.397950800059824,
+          "min": 30.004449773812343,
+          "n": 6
+        },
+        "generated": {
+          "max": 871,
+          "median": 618.0,
+          "min": 395,
+          "n": 6
+        },
+        "nonreclaim_peak_gib": {
+          "max": 38.31410217285156,
+          "median": 38.31410217285156,
+          "min": 38.31410217285156,
+          "n": 1
+        },
+        "prefill": {
+          "max": 116.33660671928976,
+          "median": 112.82998097978954,
+          "min": 104.53862726221519,
+          "n": 6
+        },
+        "prompt_tokens": {
+          "max": 381,
+          "median": 314.5,
+          "min": 271,
+          "n": 6
+        },
+        "prompt_tps": {
+          "max": 122.72103765357377,
+          "median": 119.51008980638042,
+          "min": 110.12451779226772,
+          "n": 6
+        },
+        "reason_chars": {
+          "max": 2293,
+          "median": 1542.0,
+          "min": 1302,
+          "n": 6
+        },
+        "retoken_answer": {
+          "max": 7,
+          "median": 5.0,
+          "min": 5,
+          "n": 6
+        },
+        "retoken_reason": {
+          "max": 856,
+          "median": 602.0,
+          "min": 380,
+          "n": 6
+        },
+        "server_tps": {
+          "max": 47.40990687222948,
+          "median": 45.62038068381621,
+          "min": 36.20265400370112,
+          "n": 6
+        },
+        "startup": {
+          "max": 3.4728528329869732,
+          "median": 3.4728528329869732,
+          "min": 3.4728528329869732,
+          "n": 1
+        },
+        "tps": {
+          "max": 47.779946982802215,
+          "median": 46.09910422580458,
+          "min": 36.674929280915364,
+          "n": 6
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": 3.3381178329873364,
+          "median": 2.8809768540086225,
+          "min": 2.4216803330054972,
+          "n": 6
+        },
+        "visible": {
+          "max": 20.938749875000212,
+          "median": 16.300451208502636,
+          "min": 13.027252666011918,
+          "n": 6
+        },
+        "wired_peak_gib": {
+          "max": 26.543243408203125,
+          "median": 26.543243408203125,
+          "min": 26.543243408203125,
+          "n": 1
+        }
+      },
+      "qualified": true
+    },
+    "current/document": {
+      "counts": {
+        "attempted": 9,
+        "blocks": 2,
+        "excluded": 3,
+        "failed": 0,
+        "ok": 6,
+        "planned": 12
+      },
+      "labels": [
+        "nfirst-1-installed-base",
+        "nfirst-5-installed-base",
+        "nsecond-1-installed-base",
+        "nsecond-5-installed-base"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "answer_chars": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "cached": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "drafted": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "driver_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 2
+        },
+        "elapsed": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "end_to_end": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "generated": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "nonreclaim_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 2
+        },
+        "prefill": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "prompt_tokens": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "prompt_tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "reason_chars": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "retoken_answer": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "retoken_reason": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "server_tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "startup": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 2
+        },
+        "tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "visible": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "wired_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 2
+        }
+      },
+      "qualified": false
+    },
+    "current/expression": {
+      "counts": {
+        "attempted": 6,
+        "blocks": 1,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 6,
+        "planned": 6
+      },
+      "labels": [
+        "nsolve-1-installed-base"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": 812,
+          "median": 597.0,
+          "min": 269,
+          "n": 6
+        },
+        "answer_chars": {
+          "max": 85,
+          "median": 59.0,
+          "min": 44,
+          "n": 6
+        },
+        "cached": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 6
+        },
+        "drafted": {
+          "max": 2058,
+          "median": 1417.5,
+          "min": 469,
+          "n": 6
+        },
+        "driver_peak_gib": {
+          "max": 23.515289306640625,
+          "median": 23.515289306640625,
+          "min": 23.515289306640625,
+          "n": 1
+        },
+        "elapsed": {
+          "max": 43.95049508300144,
+          "median": 30.833877562487032,
+          "min": 11.780568042013329,
+          "n": 6
+        },
+        "end_to_end": {
+          "max": 28.606430419836176,
+          "median": 25.215423314798556,
+          "min": 23.547743008261595,
+          "n": 6
+        },
+        "generated": {
+          "max": 1107,
+          "median": 800.5,
+          "min": 337,
+          "n": 6
+        },
+        "nonreclaim_peak_gib": {
+          "max": 37.7298583984375,
+          "median": 37.7298583984375,
+          "min": 37.7298583984375,
+          "n": 1
+        },
+        "prefill": {
+          "max": 115.17680129795114,
+          "median": 111.67782279548813,
+          "min": 102.42765059080367,
+          "n": 6
+        },
+        "prompt_tokens": {
+          "max": 325,
+          "median": 315.5,
+          "min": 302,
+          "n": 6
+        },
+        "prompt_tps": {
+          "max": 121.97319361858429,
+          "median": 117.96270918421452,
+          "min": 108.03213730294122,
+          "n": 6
+        },
+        "reason_chars": {
+          "max": 3567,
+          "median": 2482.0,
+          "min": 1291,
+          "n": 6
+        },
+        "retoken_answer": {
+          "max": 45,
+          "median": 25.0,
+          "min": 18,
+          "n": 6
+        },
+        "retoken_reason": {
+          "max": 1052,
+          "median": 767.5,
+          "min": 308,
+          "n": 6
+        },
+        "server_tps": {
+          "max": 36.370737317112564,
+          "median": 28.360213828113977,
+          "min": 25.145704203317344,
+          "n": 6
+        },
+        "startup": {
+          "max": 3.2568711659987457,
+          "median": 3.2568711659987457,
+          "min": 3.2568711659987457,
+          "n": 1
+        },
+        "tps": {
+          "max": 36.939579136069185,
+          "median": 28.540962744799266,
+          "min": 25.234431016570337,
+          "n": 6
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": 3.104081708006561,
+          "median": 2.8967118544969708,
+          "min": 2.674149625003338,
+          "n": 6
+        },
+        "visible": {
+          "max": 43.22645166699658,
+          "median": 30.482667353993747,
+          "min": 11.504104207997443,
+          "n": 6
+        },
+        "wired_peak_gib": {
+          "max": 26.54046630859375,
+          "median": 26.54046630859375,
+          "min": 26.54046630859375,
+          "n": 1
+        }
+      },
+      "qualified": true
+    },
+    "current/holdout_sql": {
+      "counts": {
+        "attempted": 6,
+        "blocks": 1,
+        "excluded": 0,
+        "failed": 3,
+        "ok": 3,
+        "planned": 6
+      },
+      "labels": [
+        "nledger-1-installed-base"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "answer_chars": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "cached": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "drafted": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "driver_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 1
+        },
+        "elapsed": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "end_to_end": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "generated": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "nonreclaim_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 1
+        },
+        "prefill": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "prompt_tokens": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "prompt_tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "reason_chars": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "retoken_answer": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "retoken_reason": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "server_tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "startup": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 1
+        },
+        "tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "visible": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "wired_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 1
+        }
+      },
+      "qualified": false
+    },
+    "edits/installed:base/copy_edit": {
+      "counts": {
+        "attempted": 6,
+        "blocks": 2,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 6,
+        "planned": 6
+      },
+      "labels": [
+        "nedit-1-installed-base",
+        "nedit-3-installed-base"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": 762,
+          "median": 710.0,
+          "min": 597,
+          "n": 6
+        },
+        "answer_chars": {
+          "max": 1576,
+          "median": 1529.0,
+          "min": 850,
+          "n": 6
+        },
+        "cached": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 6
+        },
+        "drafted": {
+          "max": 980,
+          "median": 882.0,
+          "min": 882,
+          "n": 6
+        },
+        "driver_peak_gib": {
+          "max": 23.518905639648438,
+          "median": 23.51274871826172,
+          "min": 23.506591796875,
+          "n": 2
+        },
+        "elapsed": {
+          "max": 27.081192749988986,
+          "median": 23.059852541511646,
+          "min": 20.4563158339879,
+          "n": 6
+        },
+        "end_to_end": {
+          "max": 38.06530639690029,
+          "median": 35.242723190868375,
+          "min": 32.511908502026714,
+          "n": 6
+        },
+        "generated": {
+          "max": 903,
+          "median": 837.0,
+          "min": 724,
+          "n": 6
+        },
+        "nonreclaim_peak_gib": {
+          "max": 38.55583190917969,
+          "median": 38.362388610839844,
+          "min": 38.1689453125,
+          "n": 2
+        },
+        "prefill": {
+          "max": 118.79561162072717,
+          "median": 109.90945851853694,
+          "min": 101.73146192482992,
+          "n": 6
+        },
+        "prompt_tokens": {
+          "max": 560,
+          "median": 534.0,
+          "min": 357,
+          "n": 6
+        },
+        "prompt_tps": {
+          "max": 122.96180447138859,
+          "median": 113.55253038930546,
+          "min": 104.8058537063748,
+          "n": 6
+        },
+        "reason_chars": {
+          "max": 2712,
+          "median": 2288.0,
+          "min": 2235,
+          "n": 6
+        },
+        "retoken_answer": {
+          "max": 374,
+          "median": 348.0,
+          "min": 173,
+          "n": 6
+        },
+        "retoken_reason": {
+          "max": 541,
+          "median": 519.0,
+          "min": 479,
+          "n": 6
+        },
+        "server_tps": {
+          "max": 47.407369770509206,
+          "median": 42.656403105601605,
+          "min": 38.227807488779895,
+          "n": 6
+        },
+        "startup": {
+          "max": 3.384112500003539,
+          "median": 3.3520693329919595,
+          "min": 3.32002616598038,
+          "n": 2
+        },
+        "tps": {
+          "max": 47.789421971498385,
+          "median": 42.97787843672694,
+          "min": 38.538812388652296,
+          "n": 6
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": 5.5046884159964975,
+          "median": 4.705524500008323,
+          "min": 3.128014958987478,
+          "n": 6
+        },
+        "visible": {
+          "max": 19.692331333004404,
+          "median": 17.628989624994574,
+          "min": 15.78693483301322,
+          "n": 6
+        },
+        "wired_peak_gib": {
+          "max": 26.533294677734375,
+          "median": 26.529380798339844,
+          "min": 26.525466918945312,
+          "n": 2
+        }
+      },
+      "qualified": true
+    },
+    "edits/installed:base/sql": {
+      "counts": {
+        "attempted": 6,
+        "blocks": 2,
+        "excluded": 0,
+        "failed": 4,
+        "ok": 2,
+        "planned": 6
+      },
+      "labels": [
+        "nedit-1-installed-base",
+        "nedit-3-installed-base"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "answer_chars": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "cached": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "drafted": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "driver_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 2
+        },
+        "elapsed": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "end_to_end": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "generated": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "nonreclaim_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 2
+        },
+        "prefill": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "prompt_tokens": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "prompt_tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "reason_chars": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "retoken_answer": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "retoken_reason": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "server_tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "startup": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 2
+        },
+        "tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "visible": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "wired_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 2
+        }
+      },
+      "qualified": false
+    },
+    "edits/installed:edit7/copy_edit": {
+      "counts": {
+        "attempted": 3,
+        "blocks": 1,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 3,
+        "planned": 3
+      },
+      "labels": [
+        "nedit-2-installed-edit7"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": 835,
+          "median": 779,
+          "min": 642,
+          "n": 3
+        },
+        "answer_chars": {
+          "max": 1576,
+          "median": 1529,
+          "min": 850,
+          "n": 3
+        },
+        "cached": {
+          "max": 0,
+          "median": 0,
+          "min": 0,
+          "n": 3
+        },
+        "drafted": {
+          "max": 1267,
+          "median": 1083,
+          "min": 1080,
+          "n": 3
+        },
+        "driver_peak_gib": {
+          "max": 23.518112182617188,
+          "median": 23.518112182617188,
+          "min": 23.518112182617188,
+          "n": 1
+        },
+        "elapsed": {
+          "max": 24.77334625000367,
+          "median": 20.734920249989955,
+          "min": 20.131977749988437,
+          "n": 3
+        },
+        "end_to_end": {
+          "max": 40.36668527820383,
+          "median": 36.45046538676083,
+          "min": 35.962686279067434,
+          "n": 3
+        },
+        "generated": {
+          "max": 903,
+          "median": 837,
+          "min": 724,
+          "n": 3
+        },
+        "nonreclaim_peak_gib": {
+          "max": 38.229095458984375,
+          "median": 38.229095458984375,
+          "min": 38.229095458984375,
+          "n": 1
+        },
+        "prefill": {
+          "max": 114.49176884019609,
+          "median": 110.86926394288966,
+          "min": 104.99924533051295,
+          "n": 3
+        },
+        "prompt_tokens": {
+          "max": 560,
+          "median": 534,
+          "min": 357,
+          "n": 3
+        },
+        "prompt_tps": {
+          "max": 118.6269398225972,
+          "median": 116.32953910041097,
+          "min": 108.25556974906357,
+          "n": 3
+        },
+        "reason_chars": {
+          "max": 2712,
+          "median": 2288,
+          "min": 2235,
+          "n": 3
+        },
+        "retoken_answer": {
+          "max": 374,
+          "median": 348,
+          "min": 173,
+          "n": 3
+        },
+        "retoken_reason": {
+          "max": 541,
+          "median": 519,
+          "min": 479,
+          "n": 3
+        },
+        "server_tps": {
+          "max": 51.550946610423516,
+          "median": 46.04266603370762,
+          "min": 42.39603135617516,
+          "n": 3
+        },
+        "startup": {
+          "max": 3.578821915987646,
+          "median": 3.578821915987646,
+          "min": 3.578821915987646,
+          "n": 1
+        },
+        "tps": {
+          "max": 52.01971684169225,
+          "median": 46.399237617495714,
+          "min": 42.75078791828792,
+          "n": 3
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": 5.333371666027233,
+          "median": 4.664090750011383,
+          "min": 3.2200087499804795,
+          "n": 3
+        },
+        "visible": {
+          "max": 18.279688333015656,
+          "median": 16.60593724998762,
+          "min": 15.042562874994474,
+          "n": 3
+        },
+        "wired_peak_gib": {
+          "max": 26.5400390625,
+          "median": 26.5400390625,
+          "min": 26.5400390625,
+          "n": 1
+        }
+      },
+      "qualified": true
+    },
+    "edits/installed:edit7/sql": {
+      "counts": {
+        "attempted": 3,
+        "blocks": 1,
+        "excluded": 0,
+        "failed": 2,
+        "ok": 1,
+        "planned": 3
+      },
+      "labels": [
+        "nedit-2-installed-edit7"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "answer_chars": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "cached": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "drafted": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "driver_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 1
+        },
+        "elapsed": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "end_to_end": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "generated": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "nonreclaim_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 1
+        },
+        "prefill": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "prompt_tokens": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "prompt_tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "reason_chars": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "retoken_answer": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "retoken_reason": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "server_tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "startup": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 1
+        },
+        "tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "visible": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "wired_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 1
+        }
+      },
+      "qualified": false
+    },
+    "effort/code": {
+      "counts": {
+        "attempted": 6,
+        "blocks": 2,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 6,
+        "planned": 12
+      },
+      "labels": [
+        "nfirst-2-installed-low7",
+        "nfirst-4-installed-low7",
+        "nsecond-2-installed-low7",
+        "nsecond-4-installed-low7"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "answer_chars": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "cached": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "drafted": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "driver_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 2
+        },
+        "elapsed": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "end_to_end": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "generated": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "nonreclaim_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 2
+        },
+        "prefill": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "prompt_tokens": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "prompt_tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "reason_chars": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "retoken_answer": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "retoken_reason": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "server_tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "startup": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 2
+        },
+        "tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "visible": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "wired_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 2
+        }
+      },
+      "qualified": false
+    },
+    "effort/document": {
+      "counts": {
+        "attempted": 6,
+        "blocks": 2,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 6,
+        "planned": 12
+      },
+      "labels": [
+        "nfirst-2-installed-low7",
+        "nfirst-4-installed-low7",
+        "nsecond-2-installed-low7",
+        "nsecond-4-installed-low7"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "answer_chars": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "cached": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "drafted": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "driver_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 2
+        },
+        "elapsed": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "end_to_end": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "generated": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "nonreclaim_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 2
+        },
+        "prefill": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "prompt_tokens": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "prompt_tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "reason_chars": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "retoken_answer": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "retoken_reason": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "server_tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "startup": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 2
+        },
+        "tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "visible": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "wired_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 2
+        }
+      },
+      "qualified": false
+    },
+    "feature/clean:low7ub256/speed": {
+      "counts": {
+        "attempted": 1,
+        "blocks": 1,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 1,
+        "planned": 1
+      },
+      "labels": [
+        "ngates-2-clean-low7ub256"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": 2218,
+          "median": 2218,
+          "min": 2218,
+          "n": 1
+        },
+        "answer_chars": {
+          "max": 8730,
+          "median": 8730,
+          "min": 8730,
+          "n": 1
+        },
+        "cached": {
+          "max": 0,
+          "median": 0,
+          "min": 0,
+          "n": 1
+        },
+        "drafted": {
+          "max": 3213,
+          "median": 3213,
+          "min": 3213,
+          "n": 1
+        },
+        "driver_peak_gib": {
+          "max": 23.280258178710938,
+          "median": 23.280258178710938,
+          "min": 23.280258178710938,
+          "n": 1
+        },
+        "elapsed": {
+          "max": 67.41744533300516,
+          "median": 67.41744533300516,
+          "min": 67.41744533300516,
+          "n": 1
+        },
+        "end_to_end": {
+          "max": 39.72265615779641,
+          "median": 39.72265615779641,
+          "min": 39.72265615779641,
+          "n": 1
+        },
+        "generated": {
+          "max": 2678,
+          "median": 2678,
+          "min": 2678,
+          "n": 1
+        },
+        "nonreclaim_peak_gib": {
+          "max": 37.765106201171875,
+          "median": 37.765106201171875,
+          "min": 37.765106201171875,
+          "n": 1
+        },
+        "prefill": {
+          "max": 110.552126549836,
+          "median": 110.552126549836,
+          "min": 110.552126549836,
+          "n": 1
+        },
+        "prompt_tokens": {
+          "max": 243,
+          "median": 243,
+          "min": 243,
+          "n": 1
+        },
+        "prompt_tps": {
+          "max": 118.44893315531874,
+          "median": 118.44893315531874,
+          "min": 118.44893315531874,
+          "n": 1
+        },
+        "reason_chars": {
+          "max": 958,
+          "median": 958,
+          "min": 958,
+          "n": 1
+        },
+        "retoken_answer": {
+          "max": 2470,
+          "median": 2470,
+          "min": 2470,
+          "n": 1
+        },
+        "retoken_reason": {
+          "max": 198,
+          "median": 198,
+          "min": 198,
+          "n": 1
+        },
+        "server_tps": {
+          "max": 40.95782058984371,
+          "median": 40.95782058984371,
+          "min": 40.95782058984371,
+          "n": 1
+        },
+        "startup": {
+          "max": 3.604744459007634,
+          "median": 3.604744459007634,
+          "min": 3.604744459007634,
+          "n": 1
+        },
+        "tps": {
+          "max": 41.04607716510145,
+          "median": 41.04607716510145,
+          "min": 41.04607716510145,
+          "n": 1
+        },
+        "tps30": {
+          "max": 38.06666666666667,
+          "median": 38.06666666666667,
+          "min": 38.06666666666667,
+          "n": 1
+        },
+        "ttft": {
+          "max": 2.198058125009993,
+          "median": 2.198058125009993,
+          "min": 2.198058125009993,
+          "n": 1
+        },
+        "visible": {
+          "max": 11.122728125017602,
+          "median": 11.122728125017602,
+          "min": 11.122728125017602,
+          "n": 1
+        },
+        "wired_peak_gib": {
+          "max": 26.309036254882812,
+          "median": 26.309036254882812,
+          "min": 26.309036254882812,
+          "n": 1
+        }
+      },
+      "qualified": true
+    },
+    "feature/installed:low7ub256/speed": {
+      "counts": {
+        "attempted": 1,
+        "blocks": 1,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 1,
+        "planned": 1
+      },
+      "labels": [
+        "ngates-1-installed-low7ub256"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": 2218,
+          "median": 2218,
+          "min": 2218,
+          "n": 1
+        },
+        "answer_chars": {
+          "max": 8730,
+          "median": 8730,
+          "min": 8730,
+          "n": 1
+        },
+        "cached": {
+          "max": 0,
+          "median": 0,
+          "min": 0,
+          "n": 1
+        },
+        "drafted": {
+          "max": 3213,
+          "median": 3213,
+          "min": 3213,
+          "n": 1
+        },
+        "driver_peak_gib": {
+          "max": 23.277816772460938,
+          "median": 23.277816772460938,
+          "min": 23.277816772460938,
+          "n": 1
+        },
+        "elapsed": {
+          "max": 67.44827129199984,
+          "median": 67.44827129199984,
+          "min": 67.44827129199984,
+          "n": 1
+        },
+        "end_to_end": {
+          "max": 39.70450166774908,
+          "median": 39.70450166774908,
+          "min": 39.70450166774908,
+          "n": 1
+        },
+        "generated": {
+          "max": 2678,
+          "median": 2678,
+          "min": 2678,
+          "n": 1
+        },
+        "nonreclaim_peak_gib": {
+          "max": 37.934295654296875,
+          "median": 37.934295654296875,
+          "min": 37.934295654296875,
+          "n": 1
+        },
+        "prefill": {
+          "max": 110.3863066464798,
+          "median": 110.3863066464798,
+          "min": 110.3863066464798,
+          "n": 1
+        },
+        "prompt_tokens": {
+          "max": 243,
+          "median": 243,
+          "min": 243,
+          "n": 1
+        },
+        "prompt_tps": {
+          "max": 118.48497215603155,
+          "median": 118.48497215603155,
+          "min": 118.48497215603155,
+          "n": 1
+        },
+        "reason_chars": {
+          "max": 958,
+          "median": 958,
+          "min": 958,
+          "n": 1
+        },
+        "retoken_answer": {
+          "max": 2470,
+          "median": 2470,
+          "min": 2470,
+          "n": 1
+        },
+        "retoken_reason": {
+          "max": 198,
+          "median": 198,
+          "min": 198,
+          "n": 1
+        },
+        "server_tps": {
+          "max": 40.93797667147029,
+          "median": 40.93797667147029,
+          "min": 40.93797667147029,
+          "n": 1
+        },
+        "startup": {
+          "max": 3.6545421249757055,
+          "median": 3.6545421249757055,
+          "min": 3.6545421249757055,
+          "n": 1
+        },
+        "tps": {
+          "max": 41.02876208223666,
+          "median": 41.02876208223666,
+          "min": 41.02876208223666,
+          "n": 1
+        },
+        "tps30": {
+          "max": 37.8,
+          "median": 37.8,
+          "min": 37.8,
+          "n": 1
+        },
+        "ttft": {
+          "max": 2.201360000006389,
+          "median": 2.201360000006389,
+          "min": 2.201360000006389,
+          "n": 1
+        },
+        "visible": {
+          "max": 11.131531500024721,
+          "median": 11.131531500024721,
+          "min": 11.131531500024721,
+          "n": 1
+        },
+        "wired_peak_gib": {
+          "max": 26.31243896484375,
+          "median": 26.31243896484375,
+          "min": 26.31243896484375,
+          "n": 1
+        }
+      },
+      "qualified": true
+    },
+    "quick/code": {
+      "counts": {
+        "attempted": 3,
+        "blocks": 1,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 3,
+        "planned": 6
+      },
+      "labels": [
+        "nfirst-3-installed-low7ub256",
+        "nsecond-3-installed-low7ub256"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "answer_chars": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "cached": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "drafted": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "driver_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 1
+        },
+        "elapsed": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "end_to_end": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "generated": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "nonreclaim_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 1
+        },
+        "prefill": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "prompt_tokens": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "prompt_tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "reason_chars": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "retoken_answer": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "retoken_reason": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "server_tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "startup": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 1
+        },
+        "tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "visible": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "wired_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 1
+        }
+      },
+      "qualified": false
+    },
+    "quick/code_review": {
+      "counts": {
+        "attempted": 6,
+        "blocks": 1,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 6,
+        "planned": 6
+      },
+      "labels": [
+        "ntrace-2-installed-low7ub256"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": 374,
+          "median": 284.0,
+          "min": 156,
+          "n": 6
+        },
+        "answer_chars": {
+          "max": 12,
+          "median": 8.5,
+          "min": 7,
+          "n": 6
+        },
+        "cached": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 6
+        },
+        "drafted": {
+          "max": 525,
+          "median": 455.0,
+          "min": 294,
+          "n": 6
+        },
+        "driver_peak_gib": {
+          "max": 23.232879638671875,
+          "median": 23.232879638671875,
+          "min": 23.232879638671875,
+          "n": 1
+        },
+        "elapsed": {
+          "max": 13.589317125006346,
+          "median": 11.885835812499863,
+          "min": 8.697490958002163,
+          "n": 6
+        },
+        "end_to_end": {
+          "max": 33.114246717514135,
+          "median": 29.121905258096398,
+          "min": 22.880161757099525,
+          "n": 6
+        },
+        "generated": {
+          "max": 450,
+          "median": 348.0,
+          "min": 199,
+          "n": 6
+        },
+        "nonreclaim_peak_gib": {
+          "max": 37.74778747558594,
+          "median": 37.74778747558594,
+          "min": 37.74778747558594,
+          "n": 1
+        },
+        "prefill": {
+          "max": 109.90206817030868,
+          "median": 100.37033306434458,
+          "min": 93.68793661434738,
+          "n": 6
+        },
+        "prompt_tokens": {
+          "max": 381,
+          "median": 314.5,
+          "min": 271,
+          "n": 6
+        },
+        "prompt_tps": {
+          "max": 115.4263884113118,
+          "median": 105.4836255171187,
+          "min": 99.37733316709327,
+          "n": 6
+        },
+        "reason_chars": {
+          "max": 951,
+          "median": 839.0,
+          "min": 627,
+          "n": 6
+        },
+        "retoken_answer": {
+          "max": 7,
+          "median": 5.0,
+          "min": 5,
+          "n": 6
+        },
+        "retoken_reason": {
+          "max": 435,
+          "median": 332.0,
+          "min": 184,
+          "n": 6
+        },
+        "server_tps": {
+          "max": 43.30783508183493,
+          "median": 38.75615530022422,
+          "min": 33.208666656938874,
+          "n": 6
+        },
+        "startup": {
+          "max": 3.403924999991432,
+          "median": 3.403924999991432,
+          "min": 3.403924999991432,
+          "n": 1
+        },
+        "tps": {
+          "max": 43.89998665462416,
+          "median": 39.37218859663545,
+          "min": 34.10905962678371,
+          "n": 6
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": 3.4667227500176523,
+          "median": 3.1551671665074537,
+          "min": 2.8925815830007195,
+          "n": 6
+        },
+        "visible": {
+          "max": 13.449702749989228,
+          "median": 11.814651937995222,
+          "min": 8.548840832983842,
+          "n": 6
+        },
+        "wired_peak_gib": {
+          "max": 26.269866943359375,
+          "median": 26.269866943359375,
+          "min": 26.269866943359375,
+          "n": 1
+        }
+      },
+      "qualified": true
+    },
+    "quick/document": {
+      "counts": {
+        "attempted": 3,
+        "blocks": 1,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 3,
+        "planned": 6
+      },
+      "labels": [
+        "nfirst-3-installed-low7ub256",
+        "nsecond-3-installed-low7ub256"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "answer_chars": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "cached": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "drafted": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "driver_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 1
+        },
+        "elapsed": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "end_to_end": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "generated": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "nonreclaim_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 1
+        },
+        "prefill": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "prompt_tokens": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "prompt_tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "reason_chars": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "retoken_answer": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "retoken_reason": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "server_tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "startup": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 1
+        },
+        "tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "visible": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "wired_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 1
+        }
+      },
+      "qualified": false
+    },
+    "quick/expression": {
+      "counts": {
+        "attempted": 6,
+        "blocks": 1,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 6,
+        "planned": 6
+      },
+      "labels": [
+        "nsolve-2-installed-low7ub256"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": 400,
+          "median": 185.5,
+          "min": 144,
+          "n": 6
+        },
+        "answer_chars": {
+          "max": 82,
+          "median": 67.0,
+          "min": 56,
+          "n": 6
+        },
+        "cached": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 6
+        },
+        "drafted": {
+          "max": 833,
+          "median": 374.5,
+          "min": 231,
+          "n": 6
+        },
+        "driver_peak_gib": {
+          "max": 23.272964477539062,
+          "median": 23.272964477539062,
+          "min": 23.272964477539062,
+          "n": 1
+        },
+        "elapsed": {
+          "max": 20.55784658298944,
+          "median": 10.880186271009734,
+          "min": 7.813763332989765,
+          "n": 6
+        },
+        "end_to_end": {
+          "max": 25.294478091410276,
+          "median": 22.34867901809919,
+          "min": 18.312977451966823,
+          "n": 6
+        },
+        "generated": {
+          "max": 520,
+          "median": 237.5,
+          "min": 180,
+          "n": 6
+        },
+        "nonreclaim_peak_gib": {
+          "max": 37.373260498046875,
+          "median": 37.373260498046875,
+          "min": 37.373260498046875,
+          "n": 1
+        },
+        "prefill": {
+          "max": 104.45478011839451,
+          "median": 97.54986346345933,
+          "min": 93.47886746641692,
+          "n": 6
+        },
+        "prompt_tokens": {
+          "max": 325,
+          "median": 315.5,
+          "min": 302,
+          "n": 6
+        },
+        "prompt_tps": {
+          "max": 110.34155538835746,
+          "median": 102.56834588216805,
+          "min": 97.8183792608181,
+          "n": 6
+        },
+        "reason_chars": {
+          "max": 1342,
+          "median": 666.5,
+          "min": 555,
+          "n": 6
+        },
+        "retoken_answer": {
+          "max": 43,
+          "median": 28.5,
+          "min": 19,
+          "n": 6
+        },
+        "retoken_reason": {
+          "max": 472,
+          "median": 193.0,
+          "min": 151,
+          "n": 6
+        },
+        "server_tps": {
+          "max": 37.50170747997744,
+          "median": 29.721282564321996,
+          "min": 25.414529123235052,
+          "n": 6
+        },
+        "startup": {
+          "max": 3.48458620798192,
+          "median": 3.48458620798192,
+          "min": 3.48458620798192,
+          "n": 1
+        },
+        "tps": {
+          "max": 38.73265770266441,
+          "median": 30.14811275871022,
+          "min": 25.77023809665395,
+          "n": 6
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": 3.4767216249892954,
+          "median": 3.1863038954907097,
+          "min": 3.063526624988299,
+          "n": 6
+        },
+        "visible": {
+          "max": 19.812843374995282,
+          "median": 10.358388042019214,
+          "min": 7.361230124981375,
+          "n": 6
+        },
+        "wired_peak_gib": {
+          "max": 26.294662475585938,
+          "median": 26.294662475585938,
+          "min": 26.294662475585938,
+          "n": 1
+        }
+      },
+      "qualified": true
+    },
+    "quick/holdout_sql": {
+      "counts": {
+        "attempted": 6,
+        "blocks": 1,
+        "excluded": 0,
+        "failed": 2,
+        "ok": 4,
+        "planned": 6
+      },
+      "labels": [
+        "nledger-2-installed-low7ub256"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "answer_chars": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "cached": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "drafted": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "driver_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 1
+        },
+        "elapsed": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "end_to_end": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "generated": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "nonreclaim_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 1
+        },
+        "prefill": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "prompt_tokens": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "prompt_tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "reason_chars": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "retoken_answer": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "retoken_reason": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "server_tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "startup": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 1
+        },
+        "tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "visible": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 6
+        },
+        "wired_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 1
+        }
+      },
+      "qualified": false
+    },
+    "reading/installed:base/code": {
+      "counts": {
+        "attempted": 6,
+        "blocks": 2,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 6,
+        "planned": 6
+      },
+      "labels": [
+        "nread-1-installed-base",
+        "nread-3-installed-base"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": 196,
+          "median": 183.0,
+          "min": 173,
+          "n": 6
+        },
+        "answer_chars": {
+          "max": 60,
+          "median": 60.0,
+          "min": 60,
+          "n": 6
+        },
+        "cached": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 6
+        },
+        "drafted": {
+          "max": 441,
+          "median": 371.0,
+          "min": 336,
+          "n": 6
+        },
+        "driver_peak_gib": {
+          "max": 23.509262084960938,
+          "median": 23.50818634033203,
+          "min": 23.507110595703125,
+          "n": 2
+        },
+        "elapsed": {
+          "max": 10.484974124992732,
+          "median": 9.104929562483449,
+          "min": 8.413339624996297,
+          "n": 6
+        },
+        "end_to_end": {
+          "max": 26.386668064656632,
+          "median": 26.029859269507455,
+          "min": 24.797390713654263,
+          "n": 6
+        },
+        "generated": {
+          "max": 260,
+          "median": 237.0,
+          "min": 222,
+          "n": 6
+        },
+        "nonreclaim_peak_gib": {
+          "max": 38.49456787109375,
+          "median": 38.21916198730469,
+          "min": 37.943756103515625,
+          "n": 2
+        },
+        "prefill": {
+          "max": 105.80417722059168,
+          "median": 105.78493823240973,
+          "min": 105.5591682925653,
+          "n": 6
+        },
+        "prompt_tokens": {
+          "max": 208,
+          "median": 208.0,
+          "min": 208,
+          "n": 6
+        },
+        "prompt_tps": {
+          "max": 114.27008063182564,
+          "median": 114.22712610687508,
+          "min": 114.01039796754542,
+          "n": 6
+        },
+        "reason_chars": {
+          "max": 1038,
+          "median": 907.0,
+          "min": 826,
+          "n": 6
+        },
+        "retoken_answer": {
+          "max": 19,
+          "median": 19.0,
+          "min": 19,
+          "n": 6
+        },
+        "retoken_reason": {
+          "max": 231,
+          "median": 208.0,
+          "min": 193,
+          "n": 6
+        },
+        "server_tps": {
+          "max": 33.54781672023185,
+          "median": 32.42478850714595,
+          "min": 29.911734974174855,
+          "n": 6
+        },
+        "startup": {
+          "max": 3.2823143750138115,
+          "median": 3.2749747290072264,
+          "min": 3.2676350830006413,
+          "n": 2
+        },
+        "tps": {
+          "max": 34.27744050651204,
+          "median": 33.0593582073862,
+          "min": 30.40869774197775,
+          "n": 6
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": 1.9704588750028051,
+          "median": 1.966253478996805,
+          "min": 1.9658959170046728,
+          "n": 6
+        },
+        "visible": {
+          "max": 10.071300292009255,
+          "median": 8.693578811988118,
+          "min": 8.001851000008173,
+          "n": 6
+        },
+        "wired_peak_gib": {
+          "max": 26.61114501953125,
+          "median": 26.56682586669922,
+          "min": 26.522506713867188,
+          "n": 2
+        }
+      },
+      "qualified": true
+    },
+    "reading/installed:base/reference_fresh": {
+      "counts": {
+        "attempted": 6,
+        "blocks": 2,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 6,
+        "planned": 6
+      },
+      "labels": [
+        "nread-1-installed-base",
+        "nread-3-installed-base"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": 183,
+          "median": 117.0,
+          "min": 96,
+          "n": 6
+        },
+        "answer_chars": {
+          "max": 52,
+          "median": 51.0,
+          "min": 7,
+          "n": 6
+        },
+        "cached": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 6
+        },
+        "drafted": {
+          "max": 315,
+          "median": 308.0,
+          "min": 224,
+          "n": 6
+        },
+        "driver_peak_gib": {
+          "max": 23.509262084960938,
+          "median": 23.50818634033203,
+          "min": 23.507110595703125,
+          "n": 2
+        },
+        "elapsed": {
+          "max": 110.27450179200969,
+          "median": 106.86796054200386,
+          "min": 104.63400175000424,
+          "n": 6
+        },
+        "end_to_end": {
+          "max": 2.158220105512246,
+          "median": 1.502018028383941,
+          "min": 1.169808050852125,
+          "n": 6
+        },
+        "generated": {
+          "max": 229,
+          "median": 162.0,
+          "min": 129,
+          "n": 6
+        },
+        "nonreclaim_peak_gib": {
+          "max": 38.49456787109375,
+          "median": 38.21916198730469,
+          "min": 37.943756103515625,
+          "n": 2
+        },
+        "prefill": {
+          "max": 119.68852761317264,
+          "median": 118.25829078743008,
+          "min": 112.53129589357096,
+          "n": 6
+        },
+        "prompt_tokens": {
+          "max": 11850,
+          "median": 11841.0,
+          "min": 11830,
+          "n": 6
+        },
+        "prompt_tps": {
+          "max": 119.91767091344282,
+          "median": 118.48606546922935,
+          "min": 112.74416056011222,
+          "n": 6
+        },
+        "reason_chars": {
+          "max": 1026,
+          "median": 768.0,
+          "min": 579,
+          "n": 6
+        },
+        "retoken_answer": {
+          "max": 10,
+          "median": 8.0,
+          "min": 5,
+          "n": 6
+        },
+        "retoken_reason": {
+          "max": 214,
+          "median": 144.0,
+          "min": 109,
+          "n": 6
+        },
+        "server_tps": {
+          "max": 31.599386306655415,
+          "median": 24.501515064484988,
+          "min": 22.354625165004208,
+          "n": 6
+        },
+        "startup": {
+          "max": 3.2823143750138115,
+          "median": 3.2749747290072264,
+          "min": 3.2676350830006413,
+          "n": 2
+        },
+        "tps": {
+          "max": 32.33134619276998,
+          "median": 25.311564828071198,
+          "min": 22.89253332104194,
+          "n": 6
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": 105.12631091699586,
+          "median": 100.12152579201211,
+          "min": 98.93178766698111,
+          "n": 6
+        },
+        "visible": {
+          "max": 109.9360798340058,
+          "median": 106.70782056250027,
+          "min": 104.31451554200612,
+          "n": 6
+        },
+        "wired_peak_gib": {
+          "max": 26.61114501953125,
+          "median": 26.56682586669922,
+          "min": 26.522506713867188,
+          "n": 2
+        }
+      },
+      "qualified": true
+    },
+    "reading/installed:ub256/code": {
+      "counts": {
+        "attempted": 3,
+        "blocks": 1,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 3,
+        "planned": 3
+      },
+      "labels": [
+        "nread-2-installed-ub256"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": 196,
+          "median": 183,
+          "min": 173,
+          "n": 3
+        },
+        "answer_chars": {
+          "max": 60,
+          "median": 60,
+          "min": 60,
+          "n": 3
+        },
+        "cached": {
+          "max": 0,
+          "median": 0,
+          "min": 0,
+          "n": 3
+        },
+        "drafted": {
+          "max": 441,
+          "median": 371,
+          "min": 336,
+          "n": 3
+        },
+        "driver_peak_gib": {
+          "max": 23.2664794921875,
+          "median": 23.2664794921875,
+          "min": 23.2664794921875,
+          "n": 1
+        },
+        "elapsed": {
+          "max": 10.481969082989963,
+          "median": 9.106055375013966,
+          "min": 8.425131750002038,
+          "n": 3
+        },
+        "end_to_end": {
+          "max": 26.34973631123885,
+          "median": 26.02663724737524,
+          "min": 24.804499797840986,
+          "n": 3
+        },
+        "generated": {
+          "max": 260,
+          "median": 237,
+          "min": 222,
+          "n": 3
+        },
+        "nonreclaim_peak_gib": {
+          "max": 37.93244934082031,
+          "median": 37.93244934082031,
+          "min": 37.93244934082031,
+          "n": 1
+        },
+        "prefill": {
+          "max": 105.76489666313869,
+          "median": 105.68142668985008,
+          "min": 105.67083420787773,
+          "n": 3
+        },
+        "prompt_tokens": {
+          "max": 208,
+          "median": 208,
+          "min": 208,
+          "n": 3
+        },
+        "prompt_tps": {
+          "max": 114.28627943764558,
+          "median": 114.21084970126724,
+          "min": 114.12950736107888,
+          "n": 3
+        },
+        "reason_chars": {
+          "max": 1038,
+          "median": 907,
+          "min": 826,
+          "n": 3
+        },
+        "retoken_answer": {
+          "max": 19,
+          "median": 19,
+          "min": 19,
+          "n": 3
+        },
+        "retoken_reason": {
+          "max": 231,
+          "median": 208,
+          "min": 193,
+          "n": 3
+        },
+        "server_tps": {
+          "max": 33.48408748286024,
+          "median": 32.42762250839752,
+          "min": 29.921749426490173,
+          "n": 3
+        },
+        "startup": {
+          "max": 3.4799914579780307,
+          "median": 3.4799914579780307,
+          "min": 3.4799914579780307,
+          "n": 1
+        },
+        "tps": {
+          "max": 34.21844153385365,
+          "median": 33.06305666340957,
+          "min": 30.421940124372185,
+          "n": 3
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": 1.968376625009114,
+          "median": 1.9681793340132572,
+          "min": 1.966626040986739,
+          "n": 3
+        },
+        "visible": {
+          "max": 10.069065540999873,
+          "median": 8.695008875016356,
+          "min": 8.014277832990047,
+          "n": 3
+        },
+        "wired_peak_gib": {
+          "max": 26.279541015625,
+          "median": 26.279541015625,
+          "min": 26.279541015625,
+          "n": 1
+        }
+      },
+      "qualified": true
+    },
+    "reading/installed:ub256/reference_fresh": {
+      "counts": {
+        "attempted": 3,
+        "blocks": 1,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 3,
+        "planned": 3
+      },
+      "labels": [
+        "nread-2-installed-ub256"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": 183,
+          "median": 116,
+          "min": 96,
+          "n": 3
+        },
+        "answer_chars": {
+          "max": 52,
+          "median": 51,
+          "min": 7,
+          "n": 3
+        },
+        "cached": {
+          "max": 0,
+          "median": 0,
+          "min": 0,
+          "n": 3
+        },
+        "drafted": {
+          "max": 315,
+          "median": 315,
+          "min": 224,
+          "n": 3
+        },
+        "driver_peak_gib": {
+          "max": 23.2664794921875,
+          "median": 23.2664794921875,
+          "min": 23.2664794921875,
+          "n": 1
+        },
+        "elapsed": {
+          "max": 102.85188033399754,
+          "median": 102.68770258300356,
+          "min": 100.5950767500035,
+          "n": 3
+        },
+        "end_to_end": {
+          "max": 2.2300625512085723,
+          "median": 1.575080586508744,
+          "min": 1.282368920703622,
+          "n": 3
+        },
+        "generated": {
+          "max": 229,
+          "median": 162,
+          "min": 129,
+          "n": 3
+        },
+        "nonreclaim_peak_gib": {
+          "max": 37.93244934082031,
+          "median": 37.93244934082031,
+          "min": 37.93244934082031,
+          "n": 1
+        },
+        "prefill": {
+          "max": 123.91095456085861,
+          "median": 123.69657026371796,
+          "min": 123.58969628409727,
+          "n": 3
+        },
+        "prompt_tokens": {
+          "max": 11850,
+          "median": 11841,
+          "min": 11830,
+          "n": 3
+        },
+        "prompt_tps": {
+          "max": 124.16432172478305,
+          "median": 123.94129201683138,
+          "min": 123.83608356949621,
+          "n": 3
+        },
+        "reason_chars": {
+          "max": 1026,
+          "median": 768,
+          "min": 579,
+          "n": 3
+        },
+        "retoken_answer": {
+          "max": 10,
+          "median": 8,
+          "min": 5,
+          "n": 3
+        },
+        "retoken_reason": {
+          "max": 214,
+          "median": 144,
+          "min": 109,
+          "n": 3
+        },
+        "server_tps": {
+          "max": 31.589824418768014,
+          "median": 24.999194361900447,
+          "min": 22.344976176230528,
+          "n": 3
+        },
+        "startup": {
+          "max": 3.4799914579780307,
+          "median": 3.4799914579780307,
+          "min": 3.4799914579780307,
+          "n": 1
+        },
+        "tps": {
+          "max": 32.31974338086643,
+          "median": 25.817771612704284,
+          "min": 22.859828430607728,
+          "n": 3
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": 95.80895783400047,
+          "median": 95.63725150001119,
+          "min": 95.63319112500176,
+          "n": 3
+        },
+        "visible": {
+          "max": 102.69217162500718,
+          "median": 102.52745220798533,
+          "min": 100.27604154200526,
+          "n": 3
+        },
+        "wired_peak_gib": {
+          "max": 26.279541015625,
+          "median": 26.279541015625,
+          "min": 26.279541015625,
+          "n": 1
+        }
+      },
+      "qualified": true
+    },
+    "reuse/installed:base/reference_fresh": {
+      "counts": {
+        "attempted": 3,
+        "blocks": 1,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 3,
+        "planned": 3
+      },
+      "labels": [
+        "nreuse-1-installed-base"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": 183,
+          "median": 117,
+          "min": 96,
+          "n": 3
+        },
+        "answer_chars": {
+          "max": 52,
+          "median": 51,
+          "min": 7,
+          "n": 3
+        },
+        "cached": {
+          "max": 0,
+          "median": 0,
+          "min": 0,
+          "n": 3
+        },
+        "drafted": {
+          "max": 315,
+          "median": 308,
+          "min": 224,
+          "n": 3
+        },
+        "driver_peak_gib": {
+          "max": 23.51324462890625,
+          "median": 23.51324462890625,
+          "min": 23.51324462890625,
+          "n": 1
+        },
+        "elapsed": {
+          "max": 106.12714291698649,
+          "median": 105.97716366700479,
+          "min": 103.78519916700316,
+          "n": 3
+        },
+        "end_to_end": {
+          "max": 2.1577891734928327,
+          "median": 1.528631210673149,
+          "min": 1.2429517988631802,
+          "n": 3
+        },
+        "generated": {
+          "max": 229,
+          "median": 162,
+          "min": 129,
+          "n": 3
+        },
+        "nonreclaim_peak_gib": {
+          "max": 38.0963134765625,
+          "median": 38.0963134765625,
+          "min": 38.0963134765625,
+          "n": 1
+        },
+        "prefill": {
+          "max": 119.71658459663796,
+          "median": 119.59861352836529,
+          "min": 119.50280982590121,
+          "n": 3
+        },
+        "prompt_tokens": {
+          "max": 11850,
+          "median": 11841,
+          "min": 11830,
+          "n": 3
+        },
+        "prompt_tps": {
+          "max": 119.94566410720398,
+          "median": 119.83486088735056,
+          "min": 119.73701540750756,
+          "n": 3
+        },
+        "reason_chars": {
+          "max": 1026,
+          "median": 768,
+          "min": 579,
+          "n": 3
+        },
+        "retoken_answer": {
+          "max": 10,
+          "median": 8,
+          "min": 5,
+          "n": 3
+        },
+        "retoken_reason": {
+          "max": 214,
+          "median": 144,
+          "min": 109,
+          "n": 3
+        },
+        "server_tps": {
+          "max": 31.623908507039445,
+          "median": 24.94819837949757,
+          "min": 22.824479750716986,
+          "n": 3
+        },
+        "startup": {
+          "max": 3.365867792017525,
+          "median": 3.365867792017525,
+          "min": 3.365867792017525,
+          "n": 1
+        },
+        "tps": {
+          "max": 32.360040076830195,
+          "median": 25.762401023478684,
+          "min": 23.361680955628817,
+          "n": 3
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": 99.08553629199741,
+          "median": 99.08141616699868,
+          "min": 98.81671816698508,
+          "n": 3
+        },
+        "visible": {
+          "max": 105.96731687500142,
+          "median": 105.81745254198904,
+          "min": 103.46547925000777,
+          "n": 3
+        },
+        "wired_peak_gib": {
+          "max": 26.5267333984375,
+          "median": 26.5267333984375,
+          "min": 26.5267333984375,
+          "n": 1
+        }
+      },
+      "qualified": true
+    },
+    "reuse/installed:base/reference_reuse": {
+      "counts": {
+        "attempted": 3,
+        "blocks": 1,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 3,
+        "planned": 3
+      },
+      "labels": [
+        "nreuse-1-installed-base"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": 183,
+          "median": 117,
+          "min": 96,
+          "n": 3
+        },
+        "answer_chars": {
+          "max": 52,
+          "median": 51,
+          "min": 7,
+          "n": 3
+        },
+        "cached": {
+          "max": 11811,
+          "median": 11809,
+          "min": 11809,
+          "n": 3
+        },
+        "drafted": {
+          "max": 315,
+          "median": 308,
+          "min": 224,
+          "n": 3
+        },
+        "driver_peak_gib": {
+          "max": 23.51324462890625,
+          "median": 23.51324462890625,
+          "min": 23.51324462890625,
+          "n": 1
+        },
+        "elapsed": {
+          "max": 7.9143762919993605,
+          "median": 7.550667167000938,
+          "min": 5.5303237909975,
+          "n": 3
+        },
+        "end_to_end": {
+          "max": 28.93468689775289,
+          "median": 23.325939831948318,
+          "min": 21.455057734235297,
+          "n": 3
+        },
+        "generated": {
+          "max": 229,
+          "median": 162,
+          "min": 129,
+          "n": 3
+        },
+        "nonreclaim_peak_gib": {
+          "max": 38.0963134765625,
+          "median": 38.0963134765625,
+          "min": 38.0963134765625,
+          "n": 1
+        },
+        "prefill": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "prompt_tokens": {
+          "max": 11850,
+          "median": 11841,
+          "min": 11830,
+          "n": 3
+        },
+        "prompt_tps": {
+          "max": 67.37154141876044,
+          "median": 60.730484036770086,
+          "min": 51.00931322671492,
+          "n": 3
+        },
+        "reason_chars": {
+          "max": 1026,
+          "median": 768,
+          "min": 579,
+          "n": 3
+        },
+        "retoken_answer": {
+          "max": 10,
+          "median": 8,
+          "min": 5,
+          "n": 3
+        },
+        "retoken_reason": {
+          "max": 214,
+          "median": 144,
+          "min": 109,
+          "n": 3
+        },
+        "server_tps": {
+          "max": 31.61480521328138,
+          "median": 24.950445102295852,
+          "min": 22.843405194051183,
+          "n": 3
+        },
+        "startup": {
+          "max": 3.365867792017525,
+          "median": 3.365867792017525,
+          "min": 3.365867792017525,
+          "n": 1
+        },
+        "tps": {
+          "max": 32.345959329100566,
+          "median": 25.768668821706676,
+          "min": 23.38271307554905,
+          "n": 3
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": 0.8655824169982225,
+          "median": 0.6652386249916162,
+          "min": 0.5630512909847312,
+          "n": 3
+        },
+        "visible": {
+          "max": 7.754672374983784,
+          "median": 7.390690624975832,
+          "min": 5.209518082992872,
+          "n": 3
+        },
+        "wired_peak_gib": {
+          "max": 26.5267333984375,
+          "median": 26.5267333984375,
+          "min": 26.5267333984375,
+          "n": 1
+        }
+      },
+      "qualified": true
+    },
+    "separate/installed:low7ub256/reference_fresh": {
+      "counts": {
+        "attempted": 3,
+        "blocks": 1,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 3,
+        "planned": 3
+      },
+      "labels": [
+        "nquickread-1-installed-low7ub256"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": 75,
+          "median": 68,
+          "min": 48,
+          "n": 3
+        },
+        "answer_chars": {
+          "max": 52,
+          "median": 51,
+          "min": 7,
+          "n": 3
+        },
+        "cached": {
+          "max": 0,
+          "median": 0,
+          "min": 0,
+          "n": 3
+        },
+        "drafted": {
+          "max": 126,
+          "median": 112,
+          "min": 112,
+          "n": 3
+        },
+        "driver_peak_gib": {
+          "max": 23.236968994140625,
+          "median": 23.236968994140625,
+          "min": 23.236968994140625,
+          "n": 1
+        },
+        "elapsed": {
+          "max": 97.48713541700272,
+          "median": 96.36664062499767,
+          "min": 94.78024137500324,
+          "n": 3
+        },
+        "end_to_end": {
+          "max": 0.9650642524927412,
+          "median": 0.8719099154612677,
+          "min": 0.6857969451968784,
+          "n": 3
+        },
+        "generated": {
+          "max": 93,
+          "median": 85,
+          "min": 65,
+          "n": 3
+        },
+        "nonreclaim_peak_gib": {
+          "max": 38.286834716796875,
+          "median": 38.286834716796875,
+          "min": 38.286834716796875,
+          "n": 1
+        },
+        "prefill": {
+          "max": 128.27242560535322,
+          "median": 126.44980618005182,
+          "min": 124.41261062970185,
+          "n": 3
+        },
+        "prompt_tokens": {
+          "max": 11850,
+          "median": 11841,
+          "min": 11830,
+          "n": 3
+        },
+        "prompt_tps": {
+          "max": 128.542042419373,
+          "median": 126.70580403965626,
+          "min": 124.65987375379511,
+          "n": 3
+        },
+        "reason_chars": {
+          "max": 386,
+          "median": 341,
+          "min": 202,
+          "n": 3
+        },
+        "retoken_answer": {
+          "max": 10,
+          "median": 8,
+          "min": 5,
+          "n": 3
+        },
+        "retoken_reason": {
+          "max": 75,
+          "median": 65,
+          "min": 50,
+          "n": 3
+        },
+        "server_tps": {
+          "max": 32.785362428521076,
+          "median": 31.867067221846398,
+          "min": 24.995049808494958,
+          "n": 3
+        },
+        "startup": {
+          "max": 3.328273666993482,
+          "median": 3.328273666993482,
+          "min": 3.328273666993482,
+          "n": 1
+        },
+        "tps": {
+          "max": 34.995457881069235,
+          "median": 33.76467140770362,
+          "min": 26.68073797649889,
+          "n": 3
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": 95.08682391699404,
+          "median": 93.64189916700707,
+          "min": 92.38150712498464,
+          "n": 3
+        },
+        "visible": {
+          "max": 97.1674482919916,
+          "median": 96.20668612499139,
+          "min": 94.61982412499492,
+          "n": 3
+        },
+        "wired_peak_gib": {
+          "max": 26.236709594726562,
+          "median": 26.236709594726562,
+          "min": 26.236709594726562,
+          "n": 1
+        }
+      },
+      "qualified": true
+    }
+  },
+  "excluded": 1,
+  "links": [
+    {
+      "backend": "ca98aa791176d6ff43e15aa8255bf67e49ec4007255d86518207759777874205",
+      "expected": "03edf926e1eceb104092df81dc2da00aee5339cc932af85e693e542d678e5917",
+      "input": 131002,
+      "label": "widehalf-1-clean-low7ub256",
+      "observed": "03edf926e1eceb104092df81dc2da00aee5339cc932af85e693e542d678e5917",
+      "positions": [
+        0.09619411539931219,
+        0.49559037065341993,
+        0.8989224302636607
+      ],
+      "recipe": "c078395129f75b4b81933bfa151bc0eb89c1402ce7324fb946db28e54f33a35e"
+    },
+    {
+      "backend": "ca98aa791176d6ff43e15aa8255bf67e49ec4007255d86518207759777874205",
+      "expected": "210ca1ee255ba020eabc6342ac00ade54dbb5216d1852eed7f67bfd42e887ca5",
+      "input": 222731,
+      "label": "widegate-1-clean-low7ub256",
+      "observed": "210ca1ee255ba020eabc6342ac00ade54dbb5216d1852eed7f67bfd42e887ca5",
+      "positions": [
+        0.0960872319491057,
+        0.49840281428167077,
+        0.8995233153172582
+      ],
+      "recipe": "c078395129f75b4b81933bfa151bc0eb89c1402ce7324fb946db28e54f33a35e"
+    }
+  ],
+  "loaded_power": true,
+  "longest_exact": 261052,
+  "measured": 168,
+  "movement": {
+    "current/code": null,
+    "current/code_review": {
+      "elapsed_pct": -0.855745759703308,
+      "investigate": false,
+      "server_tps_pct": 1.5227014816649342
+    },
+    "current/document": null,
+    "current/holdout_sql": null,
+    "quick/code": null,
+    "quick/code_review": {
+      "elapsed_pct": -1.3694069785012197,
+      "investigate": false,
+      "server_tps_pct": -3.572760417801324
+    },
+    "quick/document": null,
+    "quick/holdout_sql": null
+  },
+  "not_started": 4,
+  "original": {
+    "current/code": {
+      "counts": {
+        "attempted": 12,
+        "blocks": 4,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 12,
+        "planned": 12
+      },
+      "labels": [
+        "onoff-3-installed-base",
+        "onoff-5-installed-base",
+        "lengths-1-installed-base",
+        "lengths-3-installed-base"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": 231,
+          "median": 169.0,
+          "min": 135,
+          "n": 12
+        },
+        "answer_chars": {
+          "max": 60,
+          "median": 60.0,
+          "min": 60,
+          "n": 12
+        },
+        "cached": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 12
+        },
+        "drafted": {
+          "max": 462,
+          "median": 301.0,
+          "min": 203,
+          "n": 12
+        },
+        "driver_peak_gib": {
+          "max": 23.519668579101562,
+          "median": 23.507232666015625,
+          "min": 23.504638671875,
+          "n": 4
+        },
+        "elapsed": {
+          "max": 11.009131917002378,
+          "median": 7.753223229505238,
+          "min": 5.806966167001519,
+          "n": 12
+        },
+        "end_to_end": {
+          "max": 28.414148671577205,
+          "median": 27.472448767327208,
+          "min": 27.068437570429346,
+          "n": 12
+        },
+        "generated": {
+          "max": 298,
+          "median": 213.0,
+          "min": 165,
+          "n": 12
+        },
+        "nonreclaim_peak_gib": {
+          "max": 38.050750732421875,
+          "median": 37.22447204589844,
+          "min": 36.89723205566406,
+          "n": 4
+        },
+        "prefill": {
+          "max": 106.01445578529433,
+          "median": 105.14856262471368,
+          "min": 104.16115683922197,
+          "n": 12
+        },
+        "prompt_tokens": {
+          "max": 208,
+          "median": 208.0,
+          "min": 208,
+          "n": 12
+        },
+        "prompt_tps": {
+          "max": 114.30650299587452,
+          "median": 114.11661184254538,
+          "min": 113.55589925626346,
+          "n": 12
+        },
+        "reason_chars": {
+          "max": 1078,
+          "median": 802.0,
+          "min": 580,
+          "n": 12
+        },
+        "retoken_answer": {
+          "max": 19,
+          "median": 19.0,
+          "min": 19,
+          "n": 12
+        },
+        "retoken_reason": {
+          "max": 269,
+          "median": 184.0,
+          "min": 136,
+          "n": 12
+        },
+        "server_tps": {
+          "max": 41.16670457015685,
+          "median": 35.86526977021637,
+          "min": 32.39855325733091,
+          "n": 12
+        },
+        "startup": {
+          "max": 3.47326774999965,
+          "median": 3.4229440205017454,
+          "min": 3.288033249991713,
+          "n": 4
+        },
+        "tps": {
+          "max": 42.70348980114112,
+          "median": 36.74874272564348,
+          "min": 32.90124158968643,
+          "n": 12
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": 1.9969056250120047,
+          "median": 1.9781535625079414,
+          "min": 1.961996583006112,
+          "n": 12
+        },
+        "visible": {
+          "max": 10.733557416999247,
+          "median": 7.339951167006802,
+          "min": 5.3915766249992885,
+          "n": 12
+        },
+        "wired_peak_gib": {
+          "max": 26.338882446289062,
+          "median": 25.806068420410156,
+          "min": 25.757339477539062,
+          "n": 4
+        }
+      },
+      "qualified": true
+    },
+    "current/code_review": {
+      "counts": {
+        "attempted": 12,
+        "blocks": 2,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 12,
+        "planned": 12
+      },
+      "labels": [
+        "reviewset-1-installed-base",
+        "reviewset-5-installed-base"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": 738,
+          "median": 528.5,
+          "min": 294,
+          "n": 12
+        },
+        "answer_chars": {
+          "max": 12,
+          "median": 8.5,
+          "min": 7,
+          "n": 12
+        },
+        "cached": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 12
+        },
+        "drafted": {
+          "max": 924,
+          "median": 696.5,
+          "min": 476,
+          "n": 12
+        },
+        "driver_peak_gib": {
+          "max": 23.513580322265625,
+          "median": 23.498825073242188,
+          "min": 23.48406982421875,
+          "n": 2
+        },
+        "elapsed": {
+          "max": 20.847012500002165,
+          "median": 16.44153393799934,
+          "min": 11.648250833997736,
+          "n": 12
+        },
+        "end_to_end": {
+          "max": 41.80507347762254,
+          "median": 37.77372909371559,
+          "min": 30.975654724688486,
+          "n": 12
+        },
+        "generated": {
+          "max": 871,
+          "median": 627.5,
+          "min": 363,
+          "n": 12
+        },
+        "nonreclaim_peak_gib": {
+          "max": 37.07624816894531,
+          "median": 36.88622283935547,
+          "min": 36.696197509765625,
+          "n": 2
+        },
+        "prefill": {
+          "max": 115.89973648499995,
+          "median": 112.81438481558106,
+          "min": 110.52416064911218,
+          "n": 12
+        },
+        "prompt_tokens": {
+          "max": 381,
+          "median": 314.5,
+          "min": 271,
+          "n": 12
+        },
+        "prompt_tps": {
+          "max": 122.13051994720203,
+          "median": 119.36193966396232,
+          "min": 117.06633350220942,
+          "n": 12
+        },
+        "reason_chars": {
+          "max": 2293,
+          "median": 1543.0,
+          "min": 1207,
+          "n": 12
+        },
+        "retoken_answer": {
+          "max": 7,
+          "median": 5.0,
+          "min": 5,
+          "n": 12
+        },
+        "retoken_reason": {
+          "max": 856,
+          "median": 612.5,
+          "min": 348,
+          "n": 12
+        },
+        "server_tps": {
+          "max": 47.52033952463274,
+          "median": 44.936137453016144,
+          "min": 38.36936962623464,
+          "n": 12
+        },
+        "startup": {
+          "max": 3.3743642080080463,
+          "median": 3.293915416506934,
+          "min": 3.2134666250058217,
+          "n": 2
+        },
+        "tps": {
+          "max": 48.06650558201975,
+          "median": 45.37413661496386,
+          "min": 38.942952192304936,
+          "n": 12
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": 3.3445994170033373,
+          "median": 2.783760334001272,
+          "min": 2.4193978749972302,
+          "n": 12
+        },
+        "visible": {
+          "max": 20.707481791003374,
+          "median": 16.44106770849612,
+          "min": 11.508375749996048,
+          "n": 12
+        },
+        "wired_peak_gib": {
+          "max": 25.987945556640625,
+          "median": 25.966575622558594,
+          "min": 25.945205688476562,
+          "n": 2
+        }
+      },
+      "qualified": true
+    },
+    "current/document": {
+      "counts": {
+        "attempted": 12,
+        "blocks": 4,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 12,
+        "planned": 12
+      },
+      "labels": [
+        "onoff-3-installed-base",
+        "onoff-5-installed-base",
+        "lengths-1-installed-base",
+        "lengths-3-installed-base"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": 149,
+          "median": 145.0,
+          "min": 134,
+          "n": 12
+        },
+        "answer_chars": {
+          "max": 69,
+          "median": 69.0,
+          "min": 69,
+          "n": 12
+        },
+        "cached": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 12
+        },
+        "drafted": {
+          "max": 266,
+          "median": 245.0,
+          "min": 210,
+          "n": 12
+        },
+        "driver_peak_gib": {
+          "max": 23.519668579101562,
+          "median": 23.507232666015625,
+          "min": 23.504638671875,
+          "n": 4
+        },
+        "elapsed": {
+          "max": 25.591772749990923,
+          "median": 25.104730520506564,
+          "min": 24.34625387500273,
+          "n": 12
+        },
+        "end_to_end": {
+          "max": 7.370009617766529,
+          "median": 7.209796580238583,
+          "min": 6.768706906027004,
+          "n": 12
+        },
+        "generated": {
+          "max": 188,
+          "median": 181.0,
+          "min": 165,
+          "n": 12
+        },
+        "nonreclaim_peak_gib": {
+          "max": 38.050750732421875,
+          "median": 37.22447204589844,
+          "min": 36.89723205566406,
+          "n": 4
+        },
+        "prefill": {
+          "max": 122.45155033770293,
+          "median": 122.27855315809053,
+          "min": 122.16786629631241,
+          "n": 12
+        },
+        "prompt_tokens": {
+          "max": 2456,
+          "median": 2456.0,
+          "min": 2456,
+          "n": 12
+        },
+        "prompt_tps": {
+          "max": 123.46018481929346,
+          "median": 123.28127917902934,
+          "min": 123.15853913914185,
+          "n": 12
+        },
+        "reason_chars": {
+          "max": 789,
+          "median": 748.0,
+          "min": 695,
+          "n": 12
+        },
+        "retoken_answer": {
+          "max": 11,
+          "median": 11.0,
+          "min": 11,
+          "n": 12
+        },
+        "retoken_reason": {
+          "max": 167,
+          "median": 160.0,
+          "min": 144,
+          "n": 12
+        },
+        "server_tps": {
+          "max": 37.108950294145004,
+          "median": 34.816757773876525,
+          "min": 33.10558344253455,
+          "n": 12
+        },
+        "startup": {
+          "max": 3.47326774999965,
+          "median": 3.4229440205017454,
+          "min": 3.288033249991713,
+          "n": 4
+        },
+        "tps": {
+          "max": 38.41079849038363,
+          "median": 35.86056365284698,
+          "min": 34.00799935546753,
+          "n": 12
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": 20.103486084000906,
+          "median": 20.085288395501266,
+          "min": 20.056912250001915,
+          "n": 12
+        },
+        "visible": {
+          "max": 25.29008279199479,
+          "median": 24.81013693749992,
+          "min": 24.050893833991722,
+          "n": 12
+        },
+        "wired_peak_gib": {
+          "max": 26.338882446289062,
+          "median": 25.806068420410156,
+          "min": 25.757339477539062,
+          "n": 4
+        }
+      },
+      "qualified": true
+    },
+    "current/holdout_sql": {
+      "counts": {
+        "attempted": 18,
+        "blocks": 3,
+        "excluded": 0,
+        "failed": 3,
+        "ok": 15,
+        "planned": 18
+      },
+      "labels": [
+        "queries-1-installed-base",
+        "queries-3-installed-base",
+        "diagnosis-2-installed-base"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 18
+        },
+        "answer_chars": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 18
+        },
+        "cached": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 18
+        },
+        "drafted": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 18
+        },
+        "driver_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "elapsed": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 18
+        },
+        "end_to_end": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 18
+        },
+        "generated": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 18
+        },
+        "nonreclaim_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "prefill": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 18
+        },
+        "prompt_tokens": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 18
+        },
+        "prompt_tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 18
+        },
+        "reason_chars": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 18
+        },
+        "retoken_answer": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 18
+        },
+        "retoken_reason": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 18
+        },
+        "server_tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 18
+        },
+        "startup": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        },
+        "tps": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 18
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 18
+        },
+        "visible": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 18
+        },
+        "wired_peak_gib": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 3
+        }
+      },
+      "qualified": false
+    },
+    "current/reference_fresh": {
+      "counts": {
+        "attempted": 6,
+        "blocks": 2,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 6,
+        "planned": 6
+      },
+      "labels": [
+        "readcheck-1-installed-base",
+        "readcheck-3-installed-base"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": 176,
+          "median": 158.0,
+          "min": 96,
+          "n": 6
+        },
+        "answer_chars": {
+          "max": 52,
+          "median": 51.0,
+          "min": 7,
+          "n": 6
+        },
+        "cached": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 6
+        },
+        "drafted": {
+          "max": 434,
+          "median": 252.0,
+          "min": 224,
+          "n": 6
+        },
+        "driver_peak_gib": {
+          "max": 23.506256103515625,
+          "median": 23.496009826660156,
+          "min": 23.485763549804688,
+          "n": 2
+        },
+        "elapsed": {
+          "max": 108.7766638329922,
+          "median": 104.68067720850377,
+          "min": 103.69215854100185,
+          "n": 6
+        },
+        "end_to_end": {
+          "max": 2.1980884517615333,
+          "median": 1.8628084792425215,
+          "min": 1.2434304635732525,
+          "n": 6
+        },
+        "generated": {
+          "max": 239,
+          "median": 195.0,
+          "min": 129,
+          "n": 6
+        },
+        "nonreclaim_peak_gib": {
+          "max": 36.67909240722656,
+          "median": 36.52818298339844,
+          "min": 36.37727355957031,
+          "n": 2
+        },
+        "prefill": {
+          "max": 119.83247410072498,
+          "median": 119.66987649558371,
+          "min": 119.57187587470702,
+          "n": 6
+        },
+        "prompt_tokens": {
+          "max": 11850,
+          "median": 11841.0,
+          "min": 11830,
+          "n": 6
+        },
+        "prompt_tps": {
+          "max": 120.06294789733901,
+          "median": 119.9052162052981,
+          "min": 119.8104786285051,
+          "n": 6
+        },
+        "reason_chars": {
+          "max": 1236,
+          "median": 856.0,
+          "min": 579,
+          "n": 6
+        },
+        "retoken_answer": {
+          "max": 10,
+          "median": 8.0,
+          "min": 5,
+          "n": 6
+        },
+        "retoken_reason": {
+          "max": 221,
+          "median": 180.0,
+          "min": 109,
+          "n": 6
+        },
+        "server_tps": {
+          "max": 33.59030493763631,
+          "median": 24.934622359986854,
+          "min": 23.94196869175148,
+          "n": 6
+        },
+        "startup": {
+          "max": 3.549493667000206,
+          "median": 3.4051108334970195,
+          "min": 3.260727999993833,
+          "n": 2
+        },
+        "tps": {
+          "max": 34.570390505004305,
+          "median": 25.750432250067668,
+          "min": 24.338964669566455,
+          "n": 6
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": 99.10357191700314,
+          "median": 98.9767080620004,
+          "min": 98.72115291599766,
+          "n": 6
+        },
+        "visible": {
+          "max": 108.45724516599148,
+          "median": 104.52099662500405,
+          "min": 103.3720458750031,
+          "n": 6
+        },
+        "wired_peak_gib": {
+          "max": 26.1473388671875,
+          "median": 26.141250610351562,
+          "min": 26.135162353515625,
+          "n": 2
+        }
+      },
+      "qualified": true
+    },
+    "quick/code": {
+      "counts": {
+        "attempted": 6,
+        "blocks": 2,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 6,
+        "planned": 6
+      },
+      "labels": [
+        "focused-5-installed-low7ub256",
+        "focused-7-installed-low7ub256"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": 115,
+          "median": 107.0,
+          "min": 88,
+          "n": 6
+        },
+        "answer_chars": {
+          "max": 60,
+          "median": 60.0,
+          "min": 60,
+          "n": 6
+        },
+        "cached": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 6
+        },
+        "drafted": {
+          "max": 182,
+          "median": 147.0,
+          "min": 126,
+          "n": 6
+        },
+        "driver_peak_gib": {
+          "max": 23.269607543945312,
+          "median": 23.25652313232422,
+          "min": 23.243438720703125,
+          "n": 2
+        },
+        "elapsed": {
+          "max": 5.402978209007415,
+          "median": 4.735209436999867,
+          "min": 4.312135291998857,
+          "n": 6
+        },
+        "end_to_end": {
+          "max": 27.047736643986983,
+          "median": 26.296240512430703,
+          "min": 24.72524647549991,
+          "n": 6
+        },
+        "generated": {
+          "max": 142,
+          "median": 128.0,
+          "min": 107,
+          "n": 6
+        },
+        "nonreclaim_peak_gib": {
+          "max": 39.462890625,
+          "median": 39.093101501464844,
+          "min": 38.72331237792969,
+          "n": 2
+        },
+        "prefill": {
+          "max": 105.93114015099015,
+          "median": 105.07906182678977,
+          "min": 104.3992837783737,
+          "n": 6
+        },
+        "prompt_tokens": {
+          "max": 208,
+          "median": 208.0,
+          "min": 208,
+          "n": 6
+        },
+        "prompt_tps": {
+          "max": 114.23393242074334,
+          "median": 114.11685952701592,
+          "min": 113.6512654631289,
+          "n": 6
+        },
+        "reason_chars": {
+          "max": 478,
+          "median": 398.0,
+          "min": 348,
+          "n": 6
+        },
+        "retoken_answer": {
+          "max": 20,
+          "median": 20.0,
+          "min": 18,
+          "n": 6
+        },
+        "retoken_reason": {
+          "max": 112,
+          "median": 98.0,
+          "min": 79,
+          "n": 6
+        },
+        "server_tps": {
+          "max": 44.108034816868305,
+          "median": 42.71133182200619,
+          "min": 39.4439687234505,
+          "n": 6
+        },
+        "startup": {
+          "max": 3.7541735419945326,
+          "median": 3.6039870629974757,
+          "min": 3.453800584000419,
+          "n": 2
+        },
+        "tps": {
+          "max": 46.349976604680144,
+          "median": 45.29234111093605,
+          "min": 41.06586899869591,
+          "n": 6
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": 1.9923508329957258,
+          "median": 1.9794626044968027,
+          "min": 1.9635397079982795,
+          "n": 6
+        },
+        "visible": {
+          "max": 4.991150166999432,
+          "median": 4.460064332997717,
+          "min": 4.038545207993593,
+          "n": 6
+        },
+        "wired_peak_gib": {
+          "max": 28.293167114257812,
+          "median": 27.73224639892578,
+          "min": 27.17132568359375,
+          "n": 2
+        }
+      },
+      "qualified": true
+    },
+    "quick/code_review": {
+      "counts": {
+        "attempted": 6,
+        "blocks": 1,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 6,
+        "planned": 6
+      },
+      "labels": [
+        "reviewset-3-installed-low7ub256"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": 391,
+          "median": 283.5,
+          "min": 156,
+          "n": 6
+        },
+        "answer_chars": {
+          "max": 12,
+          "median": 8.5,
+          "min": 7,
+          "n": 6
+        },
+        "cached": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 6
+        },
+        "drafted": {
+          "max": 539,
+          "median": 458.5,
+          "min": 294,
+          "n": 6
+        },
+        "driver_peak_gib": {
+          "max": 23.271224975585938,
+          "median": 23.271224975585938,
+          "min": 23.271224975585938,
+          "n": 1
+        },
+        "elapsed": {
+          "max": 13.640671916989959,
+          "median": 12.050861146002717,
+          "min": 8.217952665989287,
+          "n": 6
+        },
+        "end_to_end": {
+          "max": 35.822834935130004,
+          "median": 30.01347746573936,
+          "min": 24.21527697811875,
+          "n": 6
+        },
+        "generated": {
+          "max": 465,
+          "median": 348.0,
+          "min": 199,
+          "n": 6
+        },
+        "nonreclaim_peak_gib": {
+          "max": 36.38999938964844,
+          "median": 36.38999938964844,
+          "min": 36.38999938964844,
+          "n": 1
+        },
+        "prefill": {
+          "max": 112.63412301775259,
+          "median": 104.9614393664906,
+          "min": 101.50156160279384,
+          "n": 6
+        },
+        "prompt_tokens": {
+          "max": 381,
+          "median": 314.5,
+          "min": 271,
+          "n": 6
+        },
+        "prompt_tps": {
+          "max": 117.7675719417678,
+          "median": 110.80456270167676,
+          "min": 107.09946428558506,
+          "n": 6
+        },
+        "reason_chars": {
+          "max": 1115,
+          "median": 839.0,
+          "min": 627,
+          "n": 6
+        },
+        "retoken_answer": {
+          "max": 7,
+          "median": 5.0,
+          "min": 5,
+          "n": 6
+        },
+        "retoken_reason": {
+          "max": 450,
+          "median": 332.0,
+          "min": 184,
+          "n": 6
+        },
+        "server_tps": {
+          "max": 45.422645479482526,
+          "median": 40.19212358265926,
+          "min": 34.24683004941403,
+          "n": 6
+        },
+        "startup": {
+          "max": 3.157771167010651,
+          "median": 3.157771167010651,
+          "min": 3.157771167010651,
+          "n": 1
+        },
+        "tps": {
+          "max": 46.05169224862888,
+          "median": 40.788445648348294,
+          "min": 35.117559322619094,
+          "n": 6
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": 3.3826338749931892,
+          "median": 3.0266569164959947,
+          "min": 2.5797476250008913,
+          "n": 6
+        },
+        "visible": {
+          "max": 13.5025573749881,
+          "median": 11.912757728998258,
+          "min": 8.081376082991483,
+          "n": 6
+        },
+        "wired_peak_gib": {
+          "max": 25.729324340820312,
+          "median": 25.729324340820312,
+          "min": 25.729324340820312,
+          "n": 1
+        }
+      },
+      "qualified": true
+    },
+    "quick/document": {
+      "counts": {
+        "attempted": 6,
+        "blocks": 2,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 6,
+        "planned": 6
+      },
+      "labels": [
+        "focused-5-installed-low7ub256",
+        "focused-7-installed-low7ub256"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": 87,
+          "median": 78.0,
+          "min": 74,
+          "n": 6
+        },
+        "answer_chars": {
+          "max": 69,
+          "median": 69.0,
+          "min": 69,
+          "n": 6
+        },
+        "cached": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 6
+        },
+        "drafted": {
+          "max": 112,
+          "median": 98.0,
+          "min": 98,
+          "n": 6
+        },
+        "driver_peak_gib": {
+          "max": 23.269607543945312,
+          "median": 23.25652313232422,
+          "min": 23.243438720703125,
+          "n": 2
+        },
+        "elapsed": {
+          "max": 21.034044415995595,
+          "median": 20.74405664599908,
+          "min": 20.710655040995334,
+          "n": 6
+        },
+        "end_to_end": {
+          "max": 4.949812088297114,
+          "median": 4.483213523215154,
+          "min": 4.294438604897901,
+          "n": 6
+        },
+        "generated": {
+          "max": 104,
+          "median": 93.0,
+          "min": 89,
+          "n": 6
+        },
+        "nonreclaim_peak_gib": {
+          "max": 39.462890625,
+          "median": 39.093101501464844,
+          "min": 38.72331237792969,
+          "n": 2
+        },
+        "prefill": {
+          "max": 130.66469955759464,
+          "median": 130.58328484335703,
+          "min": 130.36655439264447,
+          "n": 6
+        },
+        "prompt_tokens": {
+          "max": 2456,
+          "median": 2456.0,
+          "min": 2456,
+          "n": 6
+        },
+        "prompt_tps": {
+          "max": 131.79541252151938,
+          "median": 131.70851742677664,
+          "min": 131.49997242569796,
+          "n": 6
+        },
+        "reason_chars": {
+          "max": 403,
+          "median": 332.0,
+          "min": 319,
+          "n": 6
+        },
+        "retoken_answer": {
+          "max": 11,
+          "median": 11.0,
+          "min": 11,
+          "n": 6
+        },
+        "retoken_reason": {
+          "max": 83,
+          "median": 72.0,
+          "min": 68,
+          "n": 6
+        },
+        "server_tps": {
+          "max": 44.5872312831769,
+          "median": 43.462537954025635,
+          "min": 42.61913986826811,
+          "n": 6
+        },
+        "startup": {
+          "max": 3.7541735419945326,
+          "median": 3.6039870629974757,
+          "min": 3.453800584000419,
+          "n": 2
+        },
+        "tps": {
+          "max": 48.0758741807939,
+          "median": 46.38613090001866,
+          "min": 45.94803088988495,
+          "n": 6
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": 18.83918779200758,
+          "median": 18.807920290993934,
+          "min": 18.796201332996134,
+          "n": 6
+        },
+        "visible": {
+          "max": 20.88390466599958,
+          "median": 20.597242812502373,
+          "min": 20.563399915990885,
+          "n": 6
+        },
+        "wired_peak_gib": {
+          "max": 28.293167114257812,
+          "median": 27.73224639892578,
+          "min": 27.17132568359375,
+          "n": 2
+        }
+      },
+      "qualified": true
+    },
+    "quick/holdout_sql": {
+      "counts": {
+        "attempted": 6,
+        "blocks": 1,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 6,
+        "planned": 6
+      },
+      "labels": [
+        "fastsql-2-installed-low7ub256"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": 367,
+          "median": 199.0,
+          "min": 144,
+          "n": 6
+        },
+        "answer_chars": {
+          "max": 547,
+          "median": 212.5,
+          "min": 140,
+          "n": 6
+        },
+        "cached": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 6
+        },
+        "drafted": {
+          "max": 742,
+          "median": 304.5,
+          "min": 231,
+          "n": 6
+        },
+        "driver_peak_gib": {
+          "max": 23.275390625,
+          "median": 23.275390625,
+          "min": 23.275390625,
+          "n": 1
+        },
+        "elapsed": {
+          "max": 17.18081154199899,
+          "median": 8.248698458002764,
+          "min": 6.8063216250011465,
+          "n": 6
+        },
+        "end_to_end": {
+          "max": 29.730879553319024,
+          "median": 28.2662993371657,
+          "min": 25.046422702660323,
+          "n": 6
+        },
+        "generated": {
+          "max": 474,
+          "median": 243.5,
+          "min": 180,
+          "n": 6
+        },
+        "nonreclaim_peak_gib": {
+          "max": 36.27899169921875,
+          "median": 36.27899169921875,
+          "min": 36.27899169921875,
+          "n": 1
+        },
+        "prefill": {
+          "max": 107.82506918414423,
+          "median": 105.3476786343075,
+          "min": 104.10051976810234,
+          "n": 6
+        },
+        "prompt_tokens": {
+          "max": 283,
+          "median": 259.5,
+          "min": 251,
+          "n": 6
+        },
+        "prompt_tps": {
+          "max": 114.85123672695181,
+          "median": 111.9905799808985,
+          "min": 110.00894843107027,
+          "n": 6
+        },
+        "reason_chars": {
+          "max": 1298,
+          "median": 752.0,
+          "min": 531,
+          "n": 6
+        },
+        "retoken_answer": {
+          "max": 153,
+          "median": 56.0,
+          "min": 36,
+          "n": 6
+        },
+        "retoken_reason": {
+          "max": 311,
+          "median": 171.0,
+          "min": 121,
+          "n": 6
+        },
+        "server_tps": {
+          "max": 43.1866266000535,
+          "median": 38.35519709363065,
+          "min": 32.39261215599542,
+          "n": 6
+        },
+        "startup": {
+          "max": 3.1789896249974845,
+          "median": 3.1789896249974845,
+          "min": 3.1789896249974845,
+          "n": 1
+        },
+        "tps": {
+          "max": 44.575529939175524,
+          "median": 39.34750578807085,
+          "min": 32.70575789534306,
+          "n": 6
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": 2.7185262919956585,
+          "median": 2.4105147494992707,
+          "min": 2.4086546250036918,
+          "n": 6
+        },
+        "visible": {
+          "max": 13.997893417006708,
+          "median": 7.147762750006223,
+          "min": 5.706678707996616,
+          "n": 6
+        },
+        "wired_peak_gib": {
+          "max": 25.724533081054688,
+          "median": 25.724533081054688,
+          "min": 25.724533081054688,
+          "n": 1
+        }
+      },
+      "qualified": true
+    },
+    "smaller/code_review": {
+      "counts": {
+        "attempted": 12,
+        "blocks": 2,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 12,
+        "planned": 12
+      },
+      "labels": [
+        "reviewset-2-installed-ub256",
+        "reviewset-4-installed-ub256"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": 738,
+          "median": 528.5,
+          "min": 294,
+          "n": 12
+        },
+        "answer_chars": {
+          "max": 12,
+          "median": 8.5,
+          "min": 7,
+          "n": 12
+        },
+        "cached": {
+          "max": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 12
+        },
+        "drafted": {
+          "max": 924,
+          "median": 696.5,
+          "min": 476,
+          "n": 12
+        },
+        "driver_peak_gib": {
+          "max": 23.27532958984375,
+          "median": 23.273300170898438,
+          "min": 23.271270751953125,
+          "n": 2
+        },
+        "elapsed": {
+          "max": 21.13686174999748,
+          "median": 16.664304354504566,
+          "min": 11.802707665992784,
+          "n": 12
+        },
+        "end_to_end": {
+          "max": 41.31437820673297,
+          "median": 37.47531205742688,
+          "min": 30.736989388211448,
+          "n": 12
+        },
+        "generated": {
+          "max": 871,
+          "median": 627.5,
+          "min": 363,
+          "n": 12
+        },
+        "nonreclaim_peak_gib": {
+          "max": 36.53843688964844,
+          "median": 36.53691864013672,
+          "min": 36.535400390625,
+          "n": 2
+        },
+        "prefill": {
+          "max": 112.57120324702659,
+          "median": 104.93333264115621,
+          "min": 101.61298164191086,
+          "n": 12
+        },
+        "prompt_tokens": {
+          "max": 381,
+          "median": 314.5,
+          "min": 271,
+          "n": 12
+        },
+        "prompt_tps": {
+          "max": 117.78850687145997,
+          "median": 110.75839155975588,
+          "min": 107.10581982630043,
+          "n": 12
+        },
+        "reason_chars": {
+          "max": 2293,
+          "median": 1543.0,
+          "min": 1207,
+          "n": 12
+        },
+        "retoken_answer": {
+          "max": 7,
+          "median": 5.0,
+          "min": 5,
+          "n": 12
+        },
+        "retoken_reason": {
+          "max": 856,
+          "median": 612.5,
+          "min": 348,
+          "n": 12
+        },
+        "server_tps": {
+          "max": 47.50060549622408,
+          "median": 44.9396888896037,
+          "min": 38.64210366758397,
+          "n": 12
+        },
+        "startup": {
+          "max": 3.4941644159989664,
+          "median": 3.414413937003701,
+          "min": 3.3346634580084356,
+          "n": 2
+        },
+        "tps": {
+          "max": 48.04854312973213,
+          "median": 45.37969931470557,
+          "min": 39.2265488966953,
+          "n": 12
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": 3.3902056660008384,
+          "median": 3.0331736665029894,
+          "min": 2.579002665996086,
+          "n": 12
+        },
+        "visible": {
+          "max": 20.99721000000136,
+          "median": 16.663780854003562,
+          "min": 11.665181791002396,
+          "n": 12
+        },
+        "wired_peak_gib": {
+          "max": 25.738739013671875,
+          "median": 25.737876892089844,
+          "min": 25.737014770507812,
+          "n": 2
+        }
+      },
+      "qualified": true
+    },
+    "smaller/reference_fresh": {
+      "counts": {
+        "attempted": 3,
+        "blocks": 1,
+        "excluded": 0,
+        "failed": 0,
+        "ok": 3,
+        "planned": 3
+      },
+      "labels": [
+        "readcheck-2-installed-ub256"
+      ],
+      "metrics": {
+        "accepted": {
+          "max": 176,
+          "median": 158,
+          "min": 96,
+          "n": 3
+        },
+        "answer_chars": {
+          "max": 52,
+          "median": 51,
+          "min": 7,
+          "n": 3
+        },
+        "cached": {
+          "max": 0,
+          "median": 0,
+          "min": 0,
+          "n": 3
+        },
+        "drafted": {
+          "max": 434,
+          "median": 252,
+          "min": 224,
+          "n": 3
+        },
+        "driver_peak_gib": {
+          "max": 23.263168334960938,
+          "median": 23.263168334960938,
+          "min": 23.263168334960938,
+          "n": 1
+        },
+        "elapsed": {
+          "max": 103.63285791699309,
+          "median": 99.32476579200011,
+          "min": 98.60027658300532,
+          "n": 3
+        },
+        "end_to_end": {
+          "max": 2.306218363594991,
+          "median": 1.9632565800190978,
+          "min": 1.3083127600702325,
+          "n": 3
+        },
+        "generated": {
+          "max": 239,
+          "median": 195,
+          "min": 129,
+          "n": 3
+        },
+        "nonreclaim_peak_gib": {
+          "max": 36.451995849609375,
+          "median": 36.451995849609375,
+          "min": 36.451995849609375,
+          "n": 1
+        },
+        "prefill": {
+          "max": 126.44363732851241,
+          "median": 126.34361379255516,
+          "min": 126.16383074999693,
+          "n": 3
+        },
+        "prompt_tokens": {
+          "max": 11850,
+          "median": 11841,
+          "min": 11830,
+          "n": 3
+        },
+        "prompt_tps": {
+          "max": 126.71902782445082,
+          "median": 126.59845125468964,
+          "min": 126.41849672681148,
+          "n": 3
+        },
+        "reason_chars": {
+          "max": 1236,
+          "median": 856,
+          "min": 579,
+          "n": 3
+        },
+        "retoken_answer": {
+          "max": 10,
+          "median": 8,
+          "min": 5,
+          "n": 3
+        },
+        "retoken_reason": {
+          "max": 221,
+          "median": 180,
+          "min": 109,
+          "n": 3
+        },
+        "server_tps": {
+          "max": 33.617965440731524,
+          "median": 24.958525949457425,
+          "min": 23.941458105214657,
+          "n": 3
+        },
+        "startup": {
+          "max": 3.4019422919955105,
+          "median": 3.4019422919955105,
+          "min": 3.4019422919955105,
+          "n": 1
+        },
+        "tps": {
+          "max": 34.598866383292815,
+          "median": 25.77145685821465,
+          "min": 24.33861165042559,
+          "n": 3
+        },
+        "tps30": {
+          "max": null,
+          "median": null,
+          "min": null,
+          "n": 0
+        },
+        "ttft": {
+          "max": 93.85415716699208,
+          "median": 93.71764566699858,
+          "min": 93.63354145800986,
+          "n": 3
+        },
+        "visible": {
+          "max": 103.31353804199898,
+          "median": 99.16515633299423,
+          "min": 98.28115020800033,
+          "n": 3
+        },
+        "wired_peak_gib": {
+          "max": 25.884994506835938,
+          "median": 25.884994506835938,
+          "min": 25.884994506835938,
+          "n": 1
+        }
+      },
+      "qualified": true
+    }
+  },
+  "passed": 151,
+  "reserved": 27,
+  "reuse": {
+    "followup_s": 7.550667167000938,
+    "fresh_s": 105.97716366700479,
+    "hits": [
+      11811,
+      11809,
+      11809
+    ],
+    "pairs": 3
+  },
+  "series": {
+    "clocks": {
+      "accepted": {
+        "max": 2218,
+        "median": 2218.0,
+        "min": 2218,
+        "n": 20
+      },
+      "answer_chars": {
+        "max": 8730,
+        "median": 8730.0,
+        "min": 8730,
+        "n": 20
+      },
+      "cached": {
+        "max": 0,
+        "median": 0.0,
+        "min": 0,
+        "n": 20
+      },
+      "drafted": {
+        "max": 3213,
+        "median": 3213.0,
+        "min": 3213,
+        "n": 20
+      },
+      "elapsed": {
+        "max": 79.10698716601473,
+        "median": 77.27777077100473,
+        "min": 67.42911545801326,
+        "n": 20
+      },
+      "end_to_end": {
+        "max": 39.715781258728455,
+        "median": 34.6550699036287,
+        "min": 33.85288829645252,
+        "n": 20
+      },
+      "generated": {
+        "max": 2678,
+        "median": 2678.0,
+        "min": 2678,
+        "n": 20
+      },
+      "prefill": {
+        "max": 110.95314746540615,
+        "median": 95.00381412091721,
+        "min": 91.85713583084129,
+        "n": 20
+      },
+      "prompt_tokens": {
+        "max": 243,
+        "median": 243.0,
+        "min": 243,
+        "n": 20
+      },
+      "prompt_tps": {
+        "max": 118.6697270107926,
+        "median": 101.4255567457979,
+        "min": 98.02450370556826,
+        "n": 20
+      },
+      "reason_chars": {
+        "max": 958,
+        "median": 958.0,
+        "min": 958,
+        "n": 20
+      },
+      "retoken_answer": {
+        "max": 2470,
+        "median": 2470.0,
+        "min": 2470,
+        "n": 20
+      },
+      "retoken_reason": {
+        "max": 198,
+        "median": 198.0,
+        "min": 198,
+        "n": 20
+      },
+      "server_tps": {
+        "max": 40.94596842201641,
+        "median": 35.75229591035859,
+        "min": 34.922691050471414,
+        "n": 20
+      },
+      "tps": {
+        "max": 41.033736335388156,
+        "median": 35.82801888792307,
+        "min": 34.99633119739496,
+        "n": 20
+      },
+      "tps30": {
+        "max": 38.06666666666667,
+        "median": 32.2,
+        "min": 31.1,
+        "n": 20
+      },
+      "ttft": {
+        "max": 2.6454123329895083,
+        "median": 2.557848146010656,
+        "min": 2.19011362499441,
+        "n": 20
+      },
+      "visible": {
+        "max": 13.124294208013453,
+        "median": 12.700429792021168,
+        "min": 11.124472291005077,
+        "n": 20
+      }
+    },
+    "complete": true,
+    "drift": {
+      "elapsed": {
+        "first5": 67.73381337500177,
+        "last5": 78.77990399999544,
+        "pct": 16.308089083716638
+      },
+      "generated": {
+        "first5": 2678,
+        "last5": 2678,
+        "pct": 0.0
+      },
+      "retoken_answer": {
+        "first5": 2470,
+        "last5": 2470,
+        "pct": 0.0
+      },
+      "retoken_reason": {
+        "first5": 198,
+        "last5": 198,
+        "pct": 0.0
+      },
+      "server_tps": {
+        "first5": 40.7713140649352,
+        "last5": 35.066568909927604,
+        "pct": -13.992056144969533
+      },
+      "tps": {
+        "first5": 40.85874328178768,
+        "last5": 35.140215371676526,
+        "pct": -13.995848748143281
+      },
+      "tps30": {
+        "first5": 37.833333333333336,
+        "last5": 31.3,
+        "pct": -17.26872246696035
+      },
+      "ttft": {
+        "first5": 2.2154007909994107,
+        "last5": 2.609085290983785,
+        "pct": 17.770351151981643
+      },
+      "visible": {
+        "first5": 11.138886041007936,
+        "last5": 12.970432040980086,
+        "pct": 16.442811186228965
+      }
+    },
+    "n": 20,
+    "reason": "count",
+    "seconds": 1504.553770833998,
+    "speed_passes": 20,
+    "syntax_passes": 20
+  },
+  "started": 27
+}

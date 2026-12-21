@@ -1,0 +1,14 @@
+{
+  "assets": [
+    {
+      "browser_download_url": "https://github.com/ggml-org/llama.cpp/releases/download/b13489/llama-b13489-bin-macos-arm64.tar.gz",
+      "digest": "sha256:c0693550a7d4fb29dea809dbc8ff76a7b3ea582229b7c1f16d79e354eead0649",
+      "name": "llama-b13489-bin-macos-arm64.tar.gz",
+      "size": 17850223
+    }
+  ],
+  "published": "2026-12-19T01:04:03Z",
+  "scope": "Upstream release archive metadata only. Actual tested files: runtime.sha256.",
+  "source": "https://api.github.com/repos/ggml-org/llama.cpp/releases/tags/b13489",
+  "tag": "b13489"
+}

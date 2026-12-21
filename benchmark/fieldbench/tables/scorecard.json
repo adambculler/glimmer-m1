@@ -1,0 +1,305 @@
+{
+  "accounting": {
+    "balance": {
+      "baseline_seconds": 16.63679091699305,
+      "trial_seconds": 14.115744249997078
+    },
+    "cancelled": {
+      "baseline_seconds": 23.99317912501283,
+      "trial_seconds": 22.059648875001585
+    },
+    "drawdown": {
+      "baseline_seconds": null,
+      "trial_seconds": 34.48368120800296
+    },
+    "latest": {
+      "baseline_seconds": 20.171188583000912,
+      "trial_seconds": 17.75268833299924
+    },
+    "ties": {
+      "baseline_seconds": 18.479011458999594,
+      "trial_seconds": 15.509568166002282
+    },
+    "unposted": {
+      "baseline_seconds": 17.435314499991364,
+      "trial_seconds": 18.844645000004675
+    }
+  },
+  "document_reuse": [
+    {
+      "block": "guidefacts-1-installed-base",
+      "cached_tokens": [
+        11809,
+        11809,
+        11811
+      ],
+      "fresh_seconds": 104.70729070900416,
+      "fresh_ttft": 99.08162608400744,
+      "matched_questions": 3,
+      "reused_seconds": 6.506307541989372,
+      "reused_ttft": 0.6817672500037588,
+      "time_saved_pct": 93.78619435386663
+    },
+    {
+      "block": "guidefacts-2-installed-p7",
+      "cached_tokens": [
+        11809,
+        11809,
+        11811
+      ],
+      "fresh_seconds": 104.59539545899315,
+      "fresh_ttft": 99.09796512500907,
+      "matched_questions": 3,
+      "reused_seconds": 5.956146999989869,
+      "reused_ttft": 0.6636705829878338,
+      "time_saved_pct": 94.30553613392571
+    }
+  ],
+  "long_code": [
+    {
+      "elapsed": 163.95984779199352,
+      "generated": 4971,
+      "label": "gates-1-installed-base",
+      "passed": true,
+      "retoken_answer": 2530,
+      "retoken_reason": 2431,
+      "server_tps": 30.69879411801222,
+      "syntax_only": true,
+      "task_hash": "8760710e0a100adb209570b7c2ada687263955e53cafee419066ac1d606abdad",
+      "tps30": 31.2
+    },
+    {
+      "elapsed": 184.8391529579967,
+      "generated": 5625,
+      "label": "gates-2-installed-p7",
+      "passed": false,
+      "retoken_answer": 2475,
+      "retoken_reason": 3140,
+      "server_tps": 30.80888840593875,
+      "syntax_only": true,
+      "task_hash": "8760710e0a100adb209570b7c2ada687263955e53cafee419066ac1d606abdad",
+      "tps30": 21.266666666666666
+    },
+    {
+      "elapsed": 175.3126400839974,
+      "generated": 4971,
+      "label": "gates-3-installed-base",
+      "passed": true,
+      "retoken_answer": 2530,
+      "retoken_reason": 2431,
+      "server_tps": 28.73196834130202,
+      "syntax_only": true,
+      "task_hash": "8760710e0a100adb209570b7c2ada687263955e53cafee419066ac1d606abdad",
+      "tps30": 27.6
+    }
+  ],
+  "profiles": {
+    "current": {
+      "code": {
+        "attempts": 12,
+        "blocks": [
+          "onoff-3-installed-base",
+          "onoff-5-installed-base",
+          "lengths-1-installed-base",
+          "lengths-3-installed-base"
+        ],
+        "passed": 12,
+        "seconds": 7.753223229505238,
+        "server_tok_s": 35.86526977021637
+      },
+      "code_review": {
+        "attempts": 12,
+        "blocks": [
+          "reviewset-1-installed-base",
+          "reviewset-5-installed-base"
+        ],
+        "passed": 12,
+        "seconds": 16.44153393799934,
+        "server_tok_s": 44.936137453016144
+      },
+      "document": {
+        "attempts": 12,
+        "blocks": [
+          "onoff-3-installed-base",
+          "onoff-5-installed-base",
+          "lengths-1-installed-base",
+          "lengths-3-installed-base"
+        ],
+        "passed": 12,
+        "seconds": 25.104730520506564,
+        "server_tok_s": 34.816757773876525
+      },
+      "holdout_sql": {
+        "attempts": 18,
+        "blocks": [
+          "queries-1-installed-base",
+          "queries-3-installed-base",
+          "diagnosis-2-installed-base"
+        ],
+        "passed": 15,
+        "seconds": null,
+        "server_tok_s": null
+      },
+      "reference_fresh": {
+        "attempts": 6,
+        "blocks": [
+          "readcheck-1-installed-base",
+          "readcheck-3-installed-base"
+        ],
+        "passed": 6,
+        "seconds": 104.68067720850377,
+        "server_tok_s": 24.934622359986854
+      }
+    },
+    "quick": {
+      "code": {
+        "attempts": 6,
+        "blocks": [
+          "focused-5-installed-low7ub256",
+          "focused-7-installed-low7ub256"
+        ],
+        "passed": 6,
+        "seconds": 4.735209436999867,
+        "server_tok_s": 42.71133182200619
+      },
+      "code_review": {
+        "attempts": 6,
+        "blocks": [
+          "reviewset-3-installed-low7ub256"
+        ],
+        "passed": 6,
+        "seconds": 12.050861146002717,
+        "server_tok_s": 40.19212358265926
+      },
+      "document": {
+        "attempts": 6,
+        "blocks": [
+          "focused-5-installed-low7ub256",
+          "focused-7-installed-low7ub256"
+        ],
+        "passed": 6,
+        "seconds": 20.74405664599908,
+        "server_tok_s": 43.462537954025635
+      },
+      "holdout_sql": {
+        "attempts": 6,
+        "blocks": [
+          "fastsql-2-installed-low7ub256"
+        ],
+        "passed": 6,
+        "seconds": 8.248698458002764,
+        "server_tok_s": 38.35519709363065
+      }
+    },
+    "smaller": {
+      "code_review": {
+        "attempts": 12,
+        "blocks": [
+          "reviewset-2-installed-ub256",
+          "reviewset-4-installed-ub256"
+        ],
+        "passed": 12,
+        "seconds": 16.664304354504566,
+        "server_tok_s": 44.9396888896037
+      },
+      "reference_fresh": {
+        "attempts": 3,
+        "blocks": [
+          "readcheck-2-installed-ub256"
+        ],
+        "passed": 3,
+        "seconds": 99.32476579200011,
+        "server_tok_s": 24.958525949457425
+      }
+    }
+  },
+  "tasks": {
+    "code": {
+      "baseline": {
+        "attempts": 12,
+        "blocks": [
+          "onoff-3-installed-base",
+          "onoff-5-installed-base",
+          "lengths-1-installed-base",
+          "lengths-3-installed-base"
+        ],
+        "passed": 12,
+        "seconds": 7.753223229505238,
+        "server_tok_s": 35.86526977021637
+      },
+      "candidate": {
+        "attempts": 6,
+        "blocks": [
+          "onoff-4-installed-p7",
+          "lengths-2-installed-p7"
+        ],
+        "passed": 6,
+        "seconds": 7.358342603998608,
+        "server_tok_s": 40.43004073263724
+      },
+      "comparable_problems": 3,
+      "lower_median_wait": 1,
+      "rate_change_pct": 12.727552285725707,
+      "same_problems": 3,
+      "time_saved_pct": 5.093115647746272
+    },
+    "document": {
+      "baseline": {
+        "attempts": 12,
+        "blocks": [
+          "onoff-3-installed-base",
+          "onoff-5-installed-base",
+          "lengths-1-installed-base",
+          "lengths-3-installed-base"
+        ],
+        "passed": 12,
+        "seconds": 25.104730520506564,
+        "server_tok_s": 34.816757773876525
+      },
+      "candidate": {
+        "attempts": 6,
+        "blocks": [
+          "onoff-4-installed-p7",
+          "lengths-2-installed-p7"
+        ],
+        "passed": 6,
+        "seconds": 24.034284374996787,
+        "server_tok_s": 40.799286818727055
+      },
+      "comparable_problems": 3,
+      "lower_median_wait": 2,
+      "rate_change_pct": 17.182901072251198,
+      "same_problems": 3,
+      "time_saved_pct": 4.26392207092362
+    },
+    "holdout_sql": {
+      "baseline": {
+        "attempts": 18,
+        "blocks": [
+          "queries-1-installed-base",
+          "queries-3-installed-base",
+          "diagnosis-2-installed-base"
+        ],
+        "passed": 15,
+        "seconds": null,
+        "server_tok_s": null
+      },
+      "candidate": {
+        "attempts": 18,
+        "blocks": [
+          "queries-2-installed-p7",
+          "diagnosis-1-installed-p7",
+          "diagnosis-3-installed-p7"
+        ],
+        "passed": 18,
+        "seconds": 17.985434687499946,
+        "server_tok_s": 33.35686209157964
+      },
+      "comparable_problems": 5,
+      "lower_median_wait": 4,
+      "rate_change_pct": null,
+      "same_problems": 6,
+      "time_saved_pct": null
+    }
+  }
+}

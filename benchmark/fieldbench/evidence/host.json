@@ -1,0 +1,13 @@
+{
+  "arch": "arm64",
+  "build": "26B131",
+  "bytes": 68719476736,
+  "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+  "cpu": 10,
+  "gpu": 32,
+  "platform": "macOS",
+  "python": "Python 3.12.1",
+  "sdk": "27.2",
+  "soc": "Apple M1 Max",
+  "version": "27.2.1"
+}

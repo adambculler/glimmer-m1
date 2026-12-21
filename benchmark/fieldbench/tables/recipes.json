@@ -1,0 +1,2437 @@
+[
+  {
+    "all_checks_observed_and_passed": false,
+    "argv_sha256": "8d07b76f28aaab2e7335a8cd3f639fc16b495022721307aefcdfcccbaa8eca08",
+    "blocks": [
+      "builds-1-installed-base",
+      "builds-3-installed-base",
+      "builds-5-installed-base",
+      "onoff-1-installed-base",
+      "onoff-3-installed-base",
+      "onoff-5-installed-base",
+      "lengths-1-installed-base",
+      "lengths-3-installed-base",
+      "lengths-5-installed-base",
+      "lengths-7-installed-base",
+      "queries-1-installed-base",
+      "queries-3-installed-base",
+      "diagnosis-2-installed-base",
+      "gates-1-installed-base",
+      "gates-3-installed-base",
+      "guidefacts-1-installed-base",
+      "jointcheck-1-installed-base",
+      "batch-1-installed-base",
+      "batch-3-installed-base",
+      "batch-5-installed-base",
+      "smaller-1-installed-base",
+      "smaller-3-installed-base",
+      "finebatch-1-installed-base",
+      "finebatch-3-installed-base",
+      "finebatch-5-installed-base",
+      "readcheck-1-installed-base",
+      "readcheck-3-installed-base",
+      "readcheck-5-installed-base",
+      "effort-1-installed-base",
+      "effort-3-installed-base",
+      "focused-1-installed-base",
+      "focused-3-installed-base",
+      "reviewset-1-installed-base",
+      "reviewset-5-installed-base"
+    ],
+    "checks": {
+      "chat": {
+        "attempts": 2,
+        "passed": 2
+      },
+      "load": {
+        "attempts": 34,
+        "passed": 34
+      },
+      "needle_full": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_gate": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_half": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "reason": {
+        "attempts": 2,
+        "passed": 2
+      },
+      "speed": {
+        "attempts": 2,
+        "passed": 2
+      },
+      "tool_reply": {
+        "attempts": 2,
+        "passed": 2
+      },
+      "tool_request": {
+        "attempts": 2,
+        "passed": 2
+      },
+      "vision": {
+        "attempts": 2,
+        "passed": 2
+      }
+    },
+    "config": {
+      "context": 262144,
+      "drafts": 7,
+      "effort": "medium",
+      "kv": "f16",
+      "match": 24,
+      "ngram": false,
+      "probabilistic": false,
+      "span": 64,
+      "threads": 0,
+      "ubatch": 512,
+      "vision": true
+    },
+    "engine": "llama.cpp-b13489-b4db4ebf8",
+    "normalized": [
+      "llama-server",
+      "-m",
+      "WEIGHTS/Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--alias",
+      "Muse-Glimmer-1.5-30B-INT4",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "50000",
+      "--offline",
+      "-np",
+      "1",
+      "-c",
+      "262144",
+      "-ngl",
+      "999",
+      "-fa",
+      "on",
+      "--jinja",
+      "-ctk",
+      "f16",
+      "-ctv",
+      "f16",
+      "-b",
+      "2048",
+      "-ub",
+      "512",
+      "--temp",
+      "1.0",
+      "--top-p",
+      "0.95",
+      "--top-k",
+      "64",
+      "--reasoning-format",
+      "deepseek",
+      "--reasoning-effort",
+      "medium",
+      "--no-webui",
+      "--no-agent",
+      "--no-context-shift",
+      "--slots",
+      "--mmproj",
+      "WEIGHTS/mmproj-Muse-Glimmer-1.5-30B-INT4.gguf",
+      "--image-max-tokens",
+      "4096",
+      "--model-draft",
+      "WEIGHTS/dflash-Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--spec-draft-n-max",
+      "7",
+      "-ngld",
+      "999",
+      "--spec-type",
+      "draft-dflash2"
+    ]
+  },
+  {
+    "all_checks_observed_and_passed": false,
+    "argv_sha256": "8d07b76f28aaab2e7335a8cd3f639fc16b495022721307aefcdfcccbaa8eca08",
+    "blocks": [
+      "builds-2-b13547-base"
+    ],
+    "checks": {
+      "chat": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "load": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "needle_full": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_gate": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_half": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "reason": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "speed": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "tool_reply": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "tool_request": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "vision": {
+        "attempts": 0,
+        "passed": 0
+      }
+    },
+    "config": {
+      "context": 262144,
+      "drafts": 7,
+      "effort": "medium",
+      "kv": "f16",
+      "match": 24,
+      "ngram": false,
+      "probabilistic": false,
+      "span": 64,
+      "threads": 0,
+      "ubatch": 512,
+      "vision": true
+    },
+    "engine": "llama.cpp-b13547-f8de65784",
+    "normalized": [
+      "llama-server",
+      "-m",
+      "WEIGHTS/Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--alias",
+      "Muse-Glimmer-1.5-30B-INT4",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "50000",
+      "--offline",
+      "-np",
+      "1",
+      "-c",
+      "262144",
+      "-ngl",
+      "999",
+      "-fa",
+      "on",
+      "--jinja",
+      "-ctk",
+      "f16",
+      "-ctv",
+      "f16",
+      "-b",
+      "2048",
+      "-ub",
+      "512",
+      "--temp",
+      "1.0",
+      "--top-p",
+      "0.95",
+      "--top-k",
+      "64",
+      "--reasoning-format",
+      "deepseek",
+      "--reasoning-effort",
+      "medium",
+      "--no-webui",
+      "--no-agent",
+      "--no-context-shift",
+      "--slots",
+      "--mmproj",
+      "WEIGHTS/mmproj-Muse-Glimmer-1.5-30B-INT4.gguf",
+      "--image-max-tokens",
+      "4096",
+      "--model-draft",
+      "WEIGHTS/dflash-Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--spec-draft-n-max",
+      "7",
+      "-ngld",
+      "999",
+      "--spec-type",
+      "draft-dflash2"
+    ]
+  },
+  {
+    "all_checks_observed_and_passed": false,
+    "argv_sha256": "8d07b76f28aaab2e7335a8cd3f639fc16b495022721307aefcdfcccbaa8eca08",
+    "blocks": [
+      "builds-4-b13550-base"
+    ],
+    "checks": {
+      "chat": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "load": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "needle_full": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_gate": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_half": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "reason": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "speed": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "tool_reply": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "tool_request": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "vision": {
+        "attempts": 0,
+        "passed": 0
+      }
+    },
+    "config": {
+      "context": 262144,
+      "drafts": 7,
+      "effort": "medium",
+      "kv": "f16",
+      "match": 24,
+      "ngram": false,
+      "probabilistic": false,
+      "span": 64,
+      "threads": 0,
+      "ubatch": 512,
+      "vision": true
+    },
+    "engine": "llama.cpp-b13550-60623daf3",
+    "normalized": [
+      "llama-server",
+      "-m",
+      "WEIGHTS/Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--alias",
+      "Muse-Glimmer-1.5-30B-INT4",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "50000",
+      "--offline",
+      "-np",
+      "1",
+      "-c",
+      "262144",
+      "-ngl",
+      "999",
+      "-fa",
+      "on",
+      "--jinja",
+      "-ctk",
+      "f16",
+      "-ctv",
+      "f16",
+      "-b",
+      "2048",
+      "-ub",
+      "512",
+      "--temp",
+      "1.0",
+      "--top-p",
+      "0.95",
+      "--top-k",
+      "64",
+      "--reasoning-format",
+      "deepseek",
+      "--reasoning-effort",
+      "medium",
+      "--no-webui",
+      "--no-agent",
+      "--no-context-shift",
+      "--slots",
+      "--mmproj",
+      "WEIGHTS/mmproj-Muse-Glimmer-1.5-30B-INT4.gguf",
+      "--image-max-tokens",
+      "4096",
+      "--model-draft",
+      "WEIGHTS/dflash-Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--spec-draft-n-max",
+      "7",
+      "-ngld",
+      "999",
+      "--spec-type",
+      "draft-dflash2"
+    ]
+  },
+  {
+    "all_checks_observed_and_passed": false,
+    "argv_sha256": "aece1d96ec6327b0dbeee49bf079e08970dc1b9f194779790a594279f095856f",
+    "blocks": [
+      "onoff-2-installed-plain",
+      "readcheck-4-installed-plain"
+    ],
+    "checks": {
+      "chat": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "load": {
+        "attempts": 2,
+        "passed": 2
+      },
+      "needle_full": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_gate": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_half": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "reason": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "speed": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "tool_reply": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "tool_request": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "vision": {
+        "attempts": 0,
+        "passed": 0
+      }
+    },
+    "config": {
+      "context": 262144,
+      "drafts": 0,
+      "effort": "medium",
+      "kv": "f16",
+      "match": 24,
+      "ngram": false,
+      "probabilistic": false,
+      "span": 64,
+      "threads": 0,
+      "ubatch": 512,
+      "vision": true
+    },
+    "engine": "llama.cpp-b13489-b4db4ebf8",
+    "normalized": [
+      "llama-server",
+      "-m",
+      "WEIGHTS/Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--alias",
+      "Muse-Glimmer-1.5-30B-INT4",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "50000",
+      "--offline",
+      "-np",
+      "1",
+      "-c",
+      "262144",
+      "-ngl",
+      "999",
+      "-fa",
+      "on",
+      "--jinja",
+      "-ctk",
+      "f16",
+      "-ctv",
+      "f16",
+      "-b",
+      "2048",
+      "-ub",
+      "512",
+      "--temp",
+      "1.0",
+      "--top-p",
+      "0.95",
+      "--top-k",
+      "64",
+      "--reasoning-format",
+      "deepseek",
+      "--reasoning-effort",
+      "medium",
+      "--no-webui",
+      "--no-agent",
+      "--no-context-shift",
+      "--slots",
+      "--mmproj",
+      "WEIGHTS/mmproj-Muse-Glimmer-1.5-30B-INT4.gguf",
+      "--image-max-tokens",
+      "4096",
+      "--spec-type",
+      "none"
+    ]
+  },
+  {
+    "all_checks_observed_and_passed": false,
+    "argv_sha256": "37cd1cb4347095c1491f493522ce056a5a7adbb1e00e61989726a55e9a5a654d",
+    "blocks": [
+      "onoff-4-installed-p7",
+      "lengths-2-installed-p7",
+      "queries-2-installed-p7",
+      "diagnosis-1-installed-p7",
+      "diagnosis-3-installed-p7",
+      "pdepth-1-installed-p7",
+      "pdepth-3-installed-p7",
+      "pdepth-5-installed-p7",
+      "pdepth-7-installed-p7",
+      "gates-2-installed-p7",
+      "guidefacts-2-installed-p7"
+    ],
+    "checks": {
+      "chat": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "load": {
+        "attempts": 11,
+        "passed": 11
+      },
+      "needle_full": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_gate": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_half": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "reason": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "speed": {
+        "attempts": 1,
+        "passed": 0
+      },
+      "tool_reply": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "tool_request": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "vision": {
+        "attempts": 1,
+        "passed": 1
+      }
+    },
+    "config": {
+      "context": 262144,
+      "drafts": 7,
+      "effort": "medium",
+      "kv": "f16",
+      "match": 24,
+      "ngram": false,
+      "probabilistic": true,
+      "span": 64,
+      "threads": 0,
+      "ubatch": 512,
+      "vision": true
+    },
+    "engine": "llama.cpp-b13489-b4db4ebf8",
+    "normalized": [
+      "llama-server",
+      "-m",
+      "WEIGHTS/Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--alias",
+      "Muse-Glimmer-1.5-30B-INT4",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "50000",
+      "--offline",
+      "-np",
+      "1",
+      "-c",
+      "262144",
+      "-ngl",
+      "999",
+      "-fa",
+      "on",
+      "--jinja",
+      "-ctk",
+      "f16",
+      "-ctv",
+      "f16",
+      "-b",
+      "2048",
+      "-ub",
+      "512",
+      "--temp",
+      "1.0",
+      "--top-p",
+      "0.95",
+      "--top-k",
+      "64",
+      "--reasoning-format",
+      "deepseek",
+      "--reasoning-effort",
+      "medium",
+      "--no-webui",
+      "--no-agent",
+      "--no-context-shift",
+      "--slots",
+      "--mmproj",
+      "WEIGHTS/mmproj-Muse-Glimmer-1.5-30B-INT4.gguf",
+      "--image-max-tokens",
+      "4096",
+      "--model-draft",
+      "WEIGHTS/dflash-Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--spec-draft-n-max",
+      "7",
+      "-ngld",
+      "999",
+      "--spec-draft-sampling",
+      "probabilistic",
+      "--spec-type",
+      "draft-dflash2"
+    ]
+  },
+  {
+    "all_checks_observed_and_passed": false,
+    "argv_sha256": "fcd252a54df525d320846fc7a3eb9fe4e1ed305b1895d36cc4f1fd31fab132c7",
+    "blocks": [
+      "lengths-4-installed-d3"
+    ],
+    "checks": {
+      "chat": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "load": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "needle_full": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_gate": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_half": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "reason": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "speed": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "tool_reply": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "tool_request": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "vision": {
+        "attempts": 0,
+        "passed": 0
+      }
+    },
+    "config": {
+      "context": 262144,
+      "drafts": 3,
+      "effort": "medium",
+      "kv": "f16",
+      "match": 24,
+      "ngram": false,
+      "probabilistic": false,
+      "span": 64,
+      "threads": 0,
+      "ubatch": 512,
+      "vision": true
+    },
+    "engine": "llama.cpp-b13489-b4db4ebf8",
+    "normalized": [
+      "llama-server",
+      "-m",
+      "WEIGHTS/Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--alias",
+      "Muse-Glimmer-1.5-30B-INT4",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "50000",
+      "--offline",
+      "-np",
+      "1",
+      "-c",
+      "262144",
+      "-ngl",
+      "999",
+      "-fa",
+      "on",
+      "--jinja",
+      "-ctk",
+      "f16",
+      "-ctv",
+      "f16",
+      "-b",
+      "2048",
+      "-ub",
+      "512",
+      "--temp",
+      "1.0",
+      "--top-p",
+      "0.95",
+      "--top-k",
+      "64",
+      "--reasoning-format",
+      "deepseek",
+      "--reasoning-effort",
+      "medium",
+      "--no-webui",
+      "--no-agent",
+      "--no-context-shift",
+      "--slots",
+      "--mmproj",
+      "WEIGHTS/mmproj-Muse-Glimmer-1.5-30B-INT4.gguf",
+      "--image-max-tokens",
+      "4096",
+      "--model-draft",
+      "WEIGHTS/dflash-Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--spec-draft-n-max",
+      "3",
+      "-ngld",
+      "999",
+      "--spec-type",
+      "draft-dflash2"
+    ]
+  },
+  {
+    "all_checks_observed_and_passed": false,
+    "argv_sha256": "20630001601e641b053d8d8712f88ae6de6b35b4c48352639bc70f18a2a20e92",
+    "blocks": [
+      "lengths-6-installed-d5"
+    ],
+    "checks": {
+      "chat": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "load": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "needle_full": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_gate": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_half": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "reason": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "speed": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "tool_reply": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "tool_request": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "vision": {
+        "attempts": 0,
+        "passed": 0
+      }
+    },
+    "config": {
+      "context": 262144,
+      "drafts": 5,
+      "effort": "medium",
+      "kv": "f16",
+      "match": 24,
+      "ngram": false,
+      "probabilistic": false,
+      "span": 64,
+      "threads": 0,
+      "ubatch": 512,
+      "vision": true
+    },
+    "engine": "llama.cpp-b13489-b4db4ebf8",
+    "normalized": [
+      "llama-server",
+      "-m",
+      "WEIGHTS/Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--alias",
+      "Muse-Glimmer-1.5-30B-INT4",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "50000",
+      "--offline",
+      "-np",
+      "1",
+      "-c",
+      "262144",
+      "-ngl",
+      "999",
+      "-fa",
+      "on",
+      "--jinja",
+      "-ctk",
+      "f16",
+      "-ctv",
+      "f16",
+      "-b",
+      "2048",
+      "-ub",
+      "512",
+      "--temp",
+      "1.0",
+      "--top-p",
+      "0.95",
+      "--top-k",
+      "64",
+      "--reasoning-format",
+      "deepseek",
+      "--reasoning-effort",
+      "medium",
+      "--no-webui",
+      "--no-agent",
+      "--no-context-shift",
+      "--slots",
+      "--mmproj",
+      "WEIGHTS/mmproj-Muse-Glimmer-1.5-30B-INT4.gguf",
+      "--image-max-tokens",
+      "4096",
+      "--model-draft",
+      "WEIGHTS/dflash-Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--spec-draft-n-max",
+      "5",
+      "-ngld",
+      "999",
+      "--spec-type",
+      "draft-dflash2"
+    ]
+  },
+  {
+    "all_checks_observed_and_passed": false,
+    "argv_sha256": "190453ea587e401710aced0364e58ac134ab08a65564af474300f6832a131c04",
+    "blocks": [
+      "pdepth-2-installed-p5"
+    ],
+    "checks": {
+      "chat": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "load": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "needle_full": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_gate": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_half": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "reason": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "speed": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "tool_reply": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "tool_request": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "vision": {
+        "attempts": 0,
+        "passed": 0
+      }
+    },
+    "config": {
+      "context": 262144,
+      "drafts": 5,
+      "effort": "medium",
+      "kv": "f16",
+      "match": 24,
+      "ngram": false,
+      "probabilistic": true,
+      "span": 64,
+      "threads": 0,
+      "ubatch": 512,
+      "vision": true
+    },
+    "engine": "llama.cpp-b13489-b4db4ebf8",
+    "normalized": [
+      "llama-server",
+      "-m",
+      "WEIGHTS/Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--alias",
+      "Muse-Glimmer-1.5-30B-INT4",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "50000",
+      "--offline",
+      "-np",
+      "1",
+      "-c",
+      "262144",
+      "-ngl",
+      "999",
+      "-fa",
+      "on",
+      "--jinja",
+      "-ctk",
+      "f16",
+      "-ctv",
+      "f16",
+      "-b",
+      "2048",
+      "-ub",
+      "512",
+      "--temp",
+      "1.0",
+      "--top-p",
+      "0.95",
+      "--top-k",
+      "64",
+      "--reasoning-format",
+      "deepseek",
+      "--reasoning-effort",
+      "medium",
+      "--no-webui",
+      "--no-agent",
+      "--no-context-shift",
+      "--slots",
+      "--mmproj",
+      "WEIGHTS/mmproj-Muse-Glimmer-1.5-30B-INT4.gguf",
+      "--image-max-tokens",
+      "4096",
+      "--model-draft",
+      "WEIGHTS/dflash-Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--spec-draft-n-max",
+      "5",
+      "-ngld",
+      "999",
+      "--spec-draft-sampling",
+      "probabilistic",
+      "--spec-type",
+      "draft-dflash2"
+    ]
+  },
+  {
+    "all_checks_observed_and_passed": false,
+    "argv_sha256": "a7330020bfd8e6ae4ca73de16666761e73ddf9a0dede6f7b1dd6c24c2bda22bf",
+    "blocks": [
+      "pdepth-4-installed-p11"
+    ],
+    "checks": {
+      "chat": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "load": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "needle_full": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_gate": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_half": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "reason": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "speed": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "tool_reply": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "tool_request": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "vision": {
+        "attempts": 0,
+        "passed": 0
+      }
+    },
+    "config": {
+      "context": 262144,
+      "drafts": 11,
+      "effort": "medium",
+      "kv": "f16",
+      "match": 24,
+      "ngram": false,
+      "probabilistic": true,
+      "span": 64,
+      "threads": 0,
+      "ubatch": 512,
+      "vision": true
+    },
+    "engine": "llama.cpp-b13489-b4db4ebf8",
+    "normalized": [
+      "llama-server",
+      "-m",
+      "WEIGHTS/Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--alias",
+      "Muse-Glimmer-1.5-30B-INT4",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "50000",
+      "--offline",
+      "-np",
+      "1",
+      "-c",
+      "262144",
+      "-ngl",
+      "999",
+      "-fa",
+      "on",
+      "--jinja",
+      "-ctk",
+      "f16",
+      "-ctv",
+      "f16",
+      "-b",
+      "2048",
+      "-ub",
+      "512",
+      "--temp",
+      "1.0",
+      "--top-p",
+      "0.95",
+      "--top-k",
+      "64",
+      "--reasoning-format",
+      "deepseek",
+      "--reasoning-effort",
+      "medium",
+      "--no-webui",
+      "--no-agent",
+      "--no-context-shift",
+      "--slots",
+      "--mmproj",
+      "WEIGHTS/mmproj-Muse-Glimmer-1.5-30B-INT4.gguf",
+      "--image-max-tokens",
+      "4096",
+      "--model-draft",
+      "WEIGHTS/dflash-Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--spec-draft-n-max",
+      "11",
+      "-ngld",
+      "999",
+      "--spec-draft-sampling",
+      "probabilistic",
+      "--spec-type",
+      "draft-dflash2"
+    ]
+  },
+  {
+    "all_checks_observed_and_passed": false,
+    "argv_sha256": "e494f9e8bea80c6c39f59942cb2395276cb2619a3d021369cac889c87a0a4b15",
+    "blocks": [
+      "pdepth-6-installed-p15"
+    ],
+    "checks": {
+      "chat": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "load": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "needle_full": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_gate": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_half": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "reason": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "speed": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "tool_reply": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "tool_request": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "vision": {
+        "attempts": 0,
+        "passed": 0
+      }
+    },
+    "config": {
+      "context": 262144,
+      "drafts": 15,
+      "effort": "medium",
+      "kv": "f16",
+      "match": 24,
+      "ngram": false,
+      "probabilistic": true,
+      "span": 64,
+      "threads": 0,
+      "ubatch": 512,
+      "vision": true
+    },
+    "engine": "llama.cpp-b13489-b4db4ebf8",
+    "normalized": [
+      "llama-server",
+      "-m",
+      "WEIGHTS/Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--alias",
+      "Muse-Glimmer-1.5-30B-INT4",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "50000",
+      "--offline",
+      "-np",
+      "1",
+      "-c",
+      "262144",
+      "-ngl",
+      "999",
+      "-fa",
+      "on",
+      "--jinja",
+      "-ctk",
+      "f16",
+      "-ctv",
+      "f16",
+      "-b",
+      "2048",
+      "-ub",
+      "512",
+      "--temp",
+      "1.0",
+      "--top-p",
+      "0.95",
+      "--top-k",
+      "64",
+      "--reasoning-format",
+      "deepseek",
+      "--reasoning-effort",
+      "medium",
+      "--no-webui",
+      "--no-agent",
+      "--no-context-shift",
+      "--slots",
+      "--mmproj",
+      "WEIGHTS/mmproj-Muse-Glimmer-1.5-30B-INT4.gguf",
+      "--image-max-tokens",
+      "4096",
+      "--model-draft",
+      "WEIGHTS/dflash-Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--spec-draft-n-max",
+      "15",
+      "-ngld",
+      "999",
+      "--spec-draft-sampling",
+      "probabilistic",
+      "--spec-type",
+      "draft-dflash2"
+    ]
+  },
+  {
+    "all_checks_observed_and_passed": false,
+    "argv_sha256": "fb8b1614e2c9e8d9e49004eca77a8b6ca6703640ed8824b79005afd6abd2a257",
+    "blocks": [
+      "jointcheck-2-installed-edit7"
+    ],
+    "checks": {
+      "chat": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "load": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "needle_full": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_gate": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_half": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "reason": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "speed": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "tool_reply": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "tool_request": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "vision": {
+        "attempts": 0,
+        "passed": 0
+      }
+    },
+    "config": {
+      "context": 262144,
+      "drafts": 7,
+      "effort": "medium",
+      "kv": "f16",
+      "match": 24,
+      "ngram": true,
+      "probabilistic": false,
+      "span": 64,
+      "threads": 0,
+      "ubatch": 512,
+      "vision": true
+    },
+    "engine": "llama.cpp-b13489-b4db4ebf8",
+    "normalized": [
+      "llama-server",
+      "-m",
+      "WEIGHTS/Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--alias",
+      "Muse-Glimmer-1.5-30B-INT4",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "50000",
+      "--offline",
+      "-np",
+      "1",
+      "-c",
+      "262144",
+      "-ngl",
+      "999",
+      "-fa",
+      "on",
+      "--jinja",
+      "-ctk",
+      "f16",
+      "-ctv",
+      "f16",
+      "-b",
+      "2048",
+      "-ub",
+      "512",
+      "--temp",
+      "1.0",
+      "--top-p",
+      "0.95",
+      "--top-k",
+      "64",
+      "--reasoning-format",
+      "deepseek",
+      "--reasoning-effort",
+      "medium",
+      "--no-webui",
+      "--no-agent",
+      "--no-context-shift",
+      "--slots",
+      "--mmproj",
+      "WEIGHTS/mmproj-Muse-Glimmer-1.5-30B-INT4.gguf",
+      "--image-max-tokens",
+      "4096",
+      "--spec-ngram-mod-n-match",
+      "24",
+      "--spec-ngram-mod-n-max",
+      "64",
+      "--model-draft",
+      "WEIGHTS/dflash-Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--spec-draft-n-max",
+      "7",
+      "-ngld",
+      "999",
+      "--spec-type",
+      "ngram-mod,draft-dflash2"
+    ]
+  },
+  {
+    "all_checks_observed_and_passed": false,
+    "argv_sha256": "4b02c0df61bf61ace593b660507c96a3506ac89d9cd2ca0f39e84f5eff14ca96",
+    "blocks": [
+      "batch-2-installed-ub1024"
+    ],
+    "checks": {
+      "chat": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "load": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "needle_full": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_gate": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_half": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "reason": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "speed": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "tool_reply": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "tool_request": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "vision": {
+        "attempts": 0,
+        "passed": 0
+      }
+    },
+    "config": {
+      "context": 262144,
+      "drafts": 7,
+      "effort": "medium",
+      "kv": "f16",
+      "match": 24,
+      "ngram": false,
+      "probabilistic": false,
+      "span": 64,
+      "threads": 0,
+      "ubatch": 1024,
+      "vision": true
+    },
+    "engine": "llama.cpp-b13489-b4db4ebf8",
+    "normalized": [
+      "llama-server",
+      "-m",
+      "WEIGHTS/Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--alias",
+      "Muse-Glimmer-1.5-30B-INT4",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "50000",
+      "--offline",
+      "-np",
+      "1",
+      "-c",
+      "262144",
+      "-ngl",
+      "999",
+      "-fa",
+      "on",
+      "--jinja",
+      "-ctk",
+      "f16",
+      "-ctv",
+      "f16",
+      "-b",
+      "2048",
+      "-ub",
+      "1024",
+      "--temp",
+      "1.0",
+      "--top-p",
+      "0.95",
+      "--top-k",
+      "64",
+      "--reasoning-format",
+      "deepseek",
+      "--reasoning-effort",
+      "medium",
+      "--no-webui",
+      "--no-agent",
+      "--no-context-shift",
+      "--slots",
+      "--mmproj",
+      "WEIGHTS/mmproj-Muse-Glimmer-1.5-30B-INT4.gguf",
+      "--image-max-tokens",
+      "4096",
+      "--model-draft",
+      "WEIGHTS/dflash-Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--spec-draft-n-max",
+      "7",
+      "-ngld",
+      "999",
+      "--spec-type",
+      "draft-dflash2"
+    ]
+  },
+  {
+    "all_checks_observed_and_passed": false,
+    "argv_sha256": "1fe707054296b5672ac66a3738d021275ce8a1549707a0d8eb8b7ae5579e3e39",
+    "blocks": [
+      "batch-4-installed-ub2048"
+    ],
+    "checks": {
+      "chat": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "load": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "needle_full": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_gate": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_half": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "reason": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "speed": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "tool_reply": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "tool_request": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "vision": {
+        "attempts": 0,
+        "passed": 0
+      }
+    },
+    "config": {
+      "context": 262144,
+      "drafts": 7,
+      "effort": "medium",
+      "kv": "f16",
+      "match": 24,
+      "ngram": false,
+      "probabilistic": false,
+      "span": 64,
+      "threads": 0,
+      "ubatch": 2048,
+      "vision": true
+    },
+    "engine": "llama.cpp-b13489-b4db4ebf8",
+    "normalized": [
+      "llama-server",
+      "-m",
+      "WEIGHTS/Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--alias",
+      "Muse-Glimmer-1.5-30B-INT4",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "50000",
+      "--offline",
+      "-np",
+      "1",
+      "-c",
+      "262144",
+      "-ngl",
+      "999",
+      "-fa",
+      "on",
+      "--jinja",
+      "-ctk",
+      "f16",
+      "-ctv",
+      "f16",
+      "-b",
+      "2048",
+      "-ub",
+      "2048",
+      "--temp",
+      "1.0",
+      "--top-p",
+      "0.95",
+      "--top-k",
+      "64",
+      "--reasoning-format",
+      "deepseek",
+      "--reasoning-effort",
+      "medium",
+      "--no-webui",
+      "--no-agent",
+      "--no-context-shift",
+      "--slots",
+      "--mmproj",
+      "WEIGHTS/mmproj-Muse-Glimmer-1.5-30B-INT4.gguf",
+      "--image-max-tokens",
+      "4096",
+      "--model-draft",
+      "WEIGHTS/dflash-Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--spec-draft-n-max",
+      "7",
+      "-ngld",
+      "999",
+      "--spec-type",
+      "draft-dflash2"
+    ]
+  },
+  {
+    "all_checks_observed_and_passed": false,
+    "argv_sha256": "361be0be657e0bb63c8f8844759b656a2360a6bf03d5a28fd19098e0fbb6741e",
+    "blocks": [
+      "smaller-2-installed-ub256",
+      "finebatch-2-installed-ub256",
+      "readcheck-2-installed-ub256",
+      "reviewset-2-installed-ub256",
+      "reviewset-4-installed-ub256",
+      "quickgates-1-installed-ub256"
+    ],
+    "checks": {
+      "chat": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "load": {
+        "attempts": 6,
+        "passed": 6
+      },
+      "needle_full": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_gate": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_half": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "reason": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "speed": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "tool_reply": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "tool_request": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "vision": {
+        "attempts": 1,
+        "passed": 1
+      }
+    },
+    "config": {
+      "context": 262144,
+      "drafts": 7,
+      "effort": "medium",
+      "kv": "f16",
+      "match": 24,
+      "ngram": false,
+      "probabilistic": false,
+      "span": 64,
+      "threads": 0,
+      "ubatch": 256,
+      "vision": true
+    },
+    "engine": "llama.cpp-b13489-b4db4ebf8",
+    "normalized": [
+      "llama-server",
+      "-m",
+      "WEIGHTS/Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--alias",
+      "Muse-Glimmer-1.5-30B-INT4",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "50000",
+      "--offline",
+      "-np",
+      "1",
+      "-c",
+      "262144",
+      "-ngl",
+      "999",
+      "-fa",
+      "on",
+      "--jinja",
+      "-ctk",
+      "f16",
+      "-ctv",
+      "f16",
+      "-b",
+      "2048",
+      "-ub",
+      "256",
+      "--temp",
+      "1.0",
+      "--top-p",
+      "0.95",
+      "--top-k",
+      "64",
+      "--reasoning-format",
+      "deepseek",
+      "--reasoning-effort",
+      "medium",
+      "--no-webui",
+      "--no-agent",
+      "--no-context-shift",
+      "--slots",
+      "--mmproj",
+      "WEIGHTS/mmproj-Muse-Glimmer-1.5-30B-INT4.gguf",
+      "--image-max-tokens",
+      "4096",
+      "--model-draft",
+      "WEIGHTS/dflash-Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--spec-draft-n-max",
+      "7",
+      "-ngld",
+      "999",
+      "--spec-type",
+      "draft-dflash2"
+    ]
+  },
+  {
+    "all_checks_observed_and_passed": false,
+    "argv_sha256": "59608877812de401a0c8e8184780d9d91c19c1365c459767161d6240397568d7",
+    "blocks": [
+      "finebatch-4-installed-ub128"
+    ],
+    "checks": {
+      "chat": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "load": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "needle_full": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_gate": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_half": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "reason": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "speed": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "tool_reply": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "tool_request": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "vision": {
+        "attempts": 0,
+        "passed": 0
+      }
+    },
+    "config": {
+      "context": 262144,
+      "drafts": 7,
+      "effort": "medium",
+      "kv": "f16",
+      "match": 24,
+      "ngram": false,
+      "probabilistic": false,
+      "span": 64,
+      "threads": 0,
+      "ubatch": 128,
+      "vision": true
+    },
+    "engine": "llama.cpp-b13489-b4db4ebf8",
+    "normalized": [
+      "llama-server",
+      "-m",
+      "WEIGHTS/Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--alias",
+      "Muse-Glimmer-1.5-30B-INT4",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "50000",
+      "--offline",
+      "-np",
+      "1",
+      "-c",
+      "262144",
+      "-ngl",
+      "999",
+      "-fa",
+      "on",
+      "--jinja",
+      "-ctk",
+      "f16",
+      "-ctv",
+      "f16",
+      "-b",
+      "2048",
+      "-ub",
+      "128",
+      "--temp",
+      "1.0",
+      "--top-p",
+      "0.95",
+      "--top-k",
+      "64",
+      "--reasoning-format",
+      "deepseek",
+      "--reasoning-effort",
+      "medium",
+      "--no-webui",
+      "--no-agent",
+      "--no-context-shift",
+      "--slots",
+      "--mmproj",
+      "WEIGHTS/mmproj-Muse-Glimmer-1.5-30B-INT4.gguf",
+      "--image-max-tokens",
+      "4096",
+      "--model-draft",
+      "WEIGHTS/dflash-Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--spec-draft-n-max",
+      "7",
+      "-ngld",
+      "999",
+      "--spec-type",
+      "draft-dflash2"
+    ]
+  },
+  {
+    "all_checks_observed_and_passed": false,
+    "argv_sha256": "46c38401c0688a6aafd476fd77b445f211da8eb57aa67e3cfda3411ad2717342",
+    "blocks": [
+      "effort-2-installed-low7",
+      "lightwork-1-installed-low7",
+      "focused-2-installed-low7",
+      "focused-4-installed-low7",
+      "focused-6-installed-low7",
+      "focused-8-installed-low7",
+      "fastsql-1-installed-low7",
+      "fastsql-3-installed-low7",
+      "quickgates-3-installed-low7"
+    ],
+    "checks": {
+      "chat": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "load": {
+        "attempts": 9,
+        "passed": 9
+      },
+      "needle_full": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_gate": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_half": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "reason": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "speed": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "tool_reply": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "tool_request": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "vision": {
+        "attempts": 1,
+        "passed": 1
+      }
+    },
+    "config": {
+      "context": 262144,
+      "drafts": 7,
+      "effort": "low",
+      "kv": "f16",
+      "match": 24,
+      "ngram": false,
+      "probabilistic": false,
+      "span": 64,
+      "threads": 0,
+      "ubatch": 512,
+      "vision": true
+    },
+    "engine": "llama.cpp-b13489-b4db4ebf8",
+    "normalized": [
+      "llama-server",
+      "-m",
+      "WEIGHTS/Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--alias",
+      "Muse-Glimmer-1.5-30B-INT4",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "50000",
+      "--offline",
+      "-np",
+      "1",
+      "-c",
+      "262144",
+      "-ngl",
+      "999",
+      "-fa",
+      "on",
+      "--jinja",
+      "-ctk",
+      "f16",
+      "-ctv",
+      "f16",
+      "-b",
+      "2048",
+      "-ub",
+      "512",
+      "--temp",
+      "1.0",
+      "--top-p",
+      "0.95",
+      "--top-k",
+      "64",
+      "--reasoning-format",
+      "deepseek",
+      "--reasoning-effort",
+      "low",
+      "--no-webui",
+      "--no-agent",
+      "--no-context-shift",
+      "--slots",
+      "--mmproj",
+      "WEIGHTS/mmproj-Muse-Glimmer-1.5-30B-INT4.gguf",
+      "--image-max-tokens",
+      "4096",
+      "--model-draft",
+      "WEIGHTS/dflash-Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--spec-draft-n-max",
+      "7",
+      "-ngld",
+      "999",
+      "--spec-type",
+      "draft-dflash2"
+    ]
+  },
+  {
+    "all_checks_observed_and_passed": false,
+    "argv_sha256": "6e0bd6deee024845313117b9d39acea7c945329ef9902a8d9f9dec9ce93556c1",
+    "blocks": [
+      "lightwork-2-installed-p7low"
+    ],
+    "checks": {
+      "chat": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "load": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "needle_full": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_gate": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_half": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "reason": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "speed": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "tool_reply": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "tool_request": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "vision": {
+        "attempts": 0,
+        "passed": 0
+      }
+    },
+    "config": {
+      "context": 262144,
+      "drafts": 7,
+      "effort": "low",
+      "kv": "f16",
+      "match": 24,
+      "ngram": false,
+      "probabilistic": true,
+      "span": 64,
+      "threads": 0,
+      "ubatch": 512,
+      "vision": true
+    },
+    "engine": "llama.cpp-b13489-b4db4ebf8",
+    "normalized": [
+      "llama-server",
+      "-m",
+      "WEIGHTS/Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--alias",
+      "Muse-Glimmer-1.5-30B-INT4",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "50000",
+      "--offline",
+      "-np",
+      "1",
+      "-c",
+      "262144",
+      "-ngl",
+      "999",
+      "-fa",
+      "on",
+      "--jinja",
+      "-ctk",
+      "f16",
+      "-ctv",
+      "f16",
+      "-b",
+      "2048",
+      "-ub",
+      "512",
+      "--temp",
+      "1.0",
+      "--top-p",
+      "0.95",
+      "--top-k",
+      "64",
+      "--reasoning-format",
+      "deepseek",
+      "--reasoning-effort",
+      "low",
+      "--no-webui",
+      "--no-agent",
+      "--no-context-shift",
+      "--slots",
+      "--mmproj",
+      "WEIGHTS/mmproj-Muse-Glimmer-1.5-30B-INT4.gguf",
+      "--image-max-tokens",
+      "4096",
+      "--model-draft",
+      "WEIGHTS/dflash-Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--spec-draft-n-max",
+      "7",
+      "-ngld",
+      "999",
+      "--spec-draft-sampling",
+      "probabilistic",
+      "--spec-type",
+      "draft-dflash2"
+    ]
+  },
+  {
+    "all_checks_observed_and_passed": false,
+    "argv_sha256": "c078395129f75b4b81933bfa151bc0eb89c1402ce7324fb946db28e54f33a35e",
+    "blocks": [
+      "focused-5-installed-low7ub256",
+      "focused-7-installed-low7ub256",
+      "reviewset-3-installed-low7ub256",
+      "fastsql-2-installed-low7ub256",
+      "quickgates-2-installed-low7ub256",
+      "cleancheck-1-installed-low7ub256",
+      "cleancheck-3-installed-low7ub256"
+    ],
+    "checks": {
+      "chat": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "load": {
+        "attempts": 7,
+        "passed": 7
+      },
+      "needle_full": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_gate": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_half": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "reason": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "speed": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "tool_reply": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "tool_request": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "vision": {
+        "attempts": 1,
+        "passed": 1
+      }
+    },
+    "config": {
+      "context": 262144,
+      "drafts": 7,
+      "effort": "low",
+      "kv": "f16",
+      "match": 24,
+      "ngram": false,
+      "probabilistic": false,
+      "span": 64,
+      "threads": 0,
+      "ubatch": 256,
+      "vision": true
+    },
+    "engine": "llama.cpp-b13489-b4db4ebf8",
+    "normalized": [
+      "llama-server",
+      "-m",
+      "WEIGHTS/Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--alias",
+      "Muse-Glimmer-1.5-30B-INT4",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "50000",
+      "--offline",
+      "-np",
+      "1",
+      "-c",
+      "262144",
+      "-ngl",
+      "999",
+      "-fa",
+      "on",
+      "--jinja",
+      "-ctk",
+      "f16",
+      "-ctv",
+      "f16",
+      "-b",
+      "2048",
+      "-ub",
+      "256",
+      "--temp",
+      "1.0",
+      "--top-p",
+      "0.95",
+      "--top-k",
+      "64",
+      "--reasoning-format",
+      "deepseek",
+      "--reasoning-effort",
+      "low",
+      "--no-webui",
+      "--no-agent",
+      "--no-context-shift",
+      "--slots",
+      "--mmproj",
+      "WEIGHTS/mmproj-Muse-Glimmer-1.5-30B-INT4.gguf",
+      "--image-max-tokens",
+      "4096",
+      "--model-draft",
+      "WEIGHTS/dflash-Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--spec-draft-n-max",
+      "7",
+      "-ngld",
+      "999",
+      "--spec-type",
+      "draft-dflash2"
+    ]
+  },
+  {
+    "all_checks_observed_and_passed": false,
+    "argv_sha256": "c078395129f75b4b81933bfa151bc0eb89c1402ce7324fb946db28e54f33a35e",
+    "blocks": [
+      "cleancheck-2-clean-low7ub256",
+      "cleangates-1-clean-low7ub256",
+      "cleanreview-1-clean-low7ub256",
+      "widehalf-1-clean-low7ub256",
+      "widegate-1-clean-low7ub256"
+    ],
+    "checks": {
+      "chat": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "load": {
+        "attempts": 5,
+        "passed": 5
+      },
+      "needle_full": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "needle_gate": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "needle_half": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "reason": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "speed": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "tool_reply": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "tool_request": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "vision": {
+        "attempts": 1,
+        "passed": 1
+      }
+    },
+    "config": {
+      "context": 262144,
+      "drafts": 7,
+      "effort": "low",
+      "kv": "f16",
+      "match": 24,
+      "ngram": false,
+      "probabilistic": false,
+      "span": 64,
+      "threads": 0,
+      "ubatch": 256,
+      "vision": true
+    },
+    "engine": "llama.cpp-b13489-b4db4ebf8+stock-ca98aa791176",
+    "normalized": [
+      "llama-server",
+      "-m",
+      "WEIGHTS/Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--alias",
+      "Muse-Glimmer-1.5-30B-INT4",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "50000",
+      "--offline",
+      "-np",
+      "1",
+      "-c",
+      "262144",
+      "-ngl",
+      "999",
+      "-fa",
+      "on",
+      "--jinja",
+      "-ctk",
+      "f16",
+      "-ctv",
+      "f16",
+      "-b",
+      "2048",
+      "-ub",
+      "256",
+      "--temp",
+      "1.0",
+      "--top-p",
+      "0.95",
+      "--top-k",
+      "64",
+      "--reasoning-format",
+      "deepseek",
+      "--reasoning-effort",
+      "low",
+      "--no-webui",
+      "--no-agent",
+      "--no-context-shift",
+      "--slots",
+      "--mmproj",
+      "WEIGHTS/mmproj-Muse-Glimmer-1.5-30B-INT4.gguf",
+      "--image-max-tokens",
+      "4096",
+      "--model-draft",
+      "WEIGHTS/dflash-Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--spec-draft-n-max",
+      "7",
+      "-ngld",
+      "999",
+      "--spec-type",
+      "draft-dflash2"
+    ]
+  },
+  {
+    "all_checks_observed_and_passed": false,
+    "argv_sha256": "067de97f5ff00d0acf2b73ccc38d7de48ab6381fba9f4e2e912963e3553dd1b2",
+    "blocks": [
+      "ctx16k-1-clean-narrow"
+    ],
+    "checks": {
+      "chat": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "load": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "needle_full": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "needle_gate": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "needle_half": {
+        "attempts": 1,
+        "passed": 1
+      },
+      "reason": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "speed": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "tool_reply": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "tool_request": {
+        "attempts": 0,
+        "passed": 0
+      },
+      "vision": {
+        "attempts": 0,
+        "passed": 0
+      }
+    },
+    "config": {
+      "context": 16384,
+      "drafts": 7,
+      "effort": "medium",
+      "kv": "f16",
+      "match": 24,
+      "ngram": false,
+      "probabilistic": false,
+      "span": 64,
+      "threads": 0,
+      "ubatch": 512,
+      "vision": true
+    },
+    "engine": "llama.cpp-b13489-b4db4ebf8+stock-ca98aa791176",
+    "normalized": [
+      "llama-server",
+      "-m",
+      "WEIGHTS/Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--alias",
+      "Muse-Glimmer-1.5-30B-INT4",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "50000",
+      "--offline",
+      "-np",
+      "1",
+      "-c",
+      "16384",
+      "-ngl",
+      "999",
+      "-fa",
+      "on",
+      "--jinja",
+      "-ctk",
+      "f16",
+      "-ctv",
+      "f16",
+      "-b",
+      "2048",
+      "-ub",
+      "512",
+      "--temp",
+      "1.0",
+      "--top-p",
+      "0.95",
+      "--top-k",
+      "64",
+      "--reasoning-format",
+      "deepseek",
+      "--reasoning-effort",
+      "medium",
+      "--no-webui",
+      "--no-agent",
+      "--no-context-shift",
+      "--slots",
+      "--mmproj",
+      "WEIGHTS/mmproj-Muse-Glimmer-1.5-30B-INT4.gguf",
+      "--image-max-tokens",
+      "4096",
+      "--model-draft",
+      "WEIGHTS/dflash-Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "--spec-draft-n-max",
+      "7",
+      "-ngld",
+      "999",
+      "--spec-type",
+      "draft-dflash2"
+    ]
+  }
+]

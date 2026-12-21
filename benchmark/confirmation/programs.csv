@@ -1,0 +1,13 @@
+label,task,seed,verdict,matches,examples,pattern,excluded
+nsolve-1-installed-base,cartons,9501,pass,8,8,YYYYYYYY,
+nsolve-1-installed-base,nearest,9502,pass,10,10,YYYYYYYYYY,
+nsolve-1-installed-base,dial,9503,pass,9,9,YYYYYYYYY,
+nsolve-1-installed-base,magnitude,9504,pass,8,8,YYYYYYYY,
+nsolve-1-installed-base,tiers,9505,pass,9,9,YYYYYYYYY,
+nsolve-1-installed-base,overlap,9506,pass,10,10,YYYYYYYYYY,
+nsolve-2-installed-low7ub256,cartons,9501,pass,8,8,YYYYYYYY,
+nsolve-2-installed-low7ub256,nearest,9502,pass,10,10,YYYYYYYYYY,
+nsolve-2-installed-low7ub256,dial,9503,pass,9,9,YYYYYYYYY,
+nsolve-2-installed-low7ub256,magnitude,9504,pass,8,8,YYYYYYYY,
+nsolve-2-installed-low7ub256,tiers,9505,pass,9,9,YYYYYYYYY,
+nsolve-2-installed-low7ub256,overlap,9506,pass,10,10,YYYYYYYYYY,

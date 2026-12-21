@@ -1,0 +1,881 @@
+phase,group,metric,planned,attempted,excluded,ok,failed,blocks,qualified,n,min,median,max,labels
+discovery,current/code,elapsed,12,12,0,12,0,4,True,12,5.806966167001519,7.753223229505238,11.009131917002378,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/code,ttft,12,12,0,12,0,4,True,12,1.961996583006112,1.9781535625079414,1.9969056250120047,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/code,visible,12,12,0,12,0,4,True,12,5.3915766249992885,7.339951167006802,10.733557416999247,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/code,prompt_tokens,12,12,0,12,0,4,True,12,208,208.0,208,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/code,cached,12,12,0,12,0,4,True,12,0,0.0,0,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/code,prompt_tps,12,12,0,12,0,4,True,12,113.55589925626346,114.11661184254538,114.30650299587452,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/code,prefill,12,12,0,12,0,4,True,12,104.16115683922197,105.14856262471368,106.01445578529433,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/code,generated,12,12,0,12,0,4,True,12,165,213.0,298,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/code,retoken_reason,12,12,0,12,0,4,True,12,136,184.0,269,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/code,retoken_answer,12,12,0,12,0,4,True,12,19,19.0,19,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/code,server_tps,12,12,0,12,0,4,True,12,32.39855325733091,35.86526977021637,41.16670457015685,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/code,tps,12,12,0,12,0,4,True,12,32.90124158968643,36.74874272564348,42.70348980114112,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/code,end_to_end,12,12,0,12,0,4,True,12,27.068437570429346,27.472448767327208,28.414148671577205,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/code,tps30,12,12,0,12,0,4,True,0,,,,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/code,drafted,12,12,0,12,0,4,True,12,203,301.0,462,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/code,accepted,12,12,0,12,0,4,True,12,135,169.0,231,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/code,reason_chars,12,12,0,12,0,4,True,12,580,802.0,1078,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/code,answer_chars,12,12,0,12,0,4,True,12,60,60.0,60,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/code,startup,12,12,0,12,0,4,True,4,3.288033249991713,3.4229440205017454,3.47326774999965,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/code,driver_peak_gib,12,12,0,12,0,4,True,4,23.504638671875,23.507232666015625,23.519668579101562,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/code,nonreclaim_peak_gib,12,12,0,12,0,4,True,4,36.89723205566406,37.22447204589844,38.050750732421875,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/code,wired_peak_gib,12,12,0,12,0,4,True,4,25.757339477539062,25.806068420410156,26.338882446289062,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/document,elapsed,12,12,0,12,0,4,True,12,24.34625387500273,25.104730520506564,25.591772749990923,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/document,ttft,12,12,0,12,0,4,True,12,20.056912250001915,20.085288395501266,20.103486084000906,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/document,visible,12,12,0,12,0,4,True,12,24.050893833991722,24.81013693749992,25.29008279199479,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/document,prompt_tokens,12,12,0,12,0,4,True,12,2456,2456.0,2456,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/document,cached,12,12,0,12,0,4,True,12,0,0.0,0,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/document,prompt_tps,12,12,0,12,0,4,True,12,123.15853913914185,123.28127917902934,123.46018481929346,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/document,prefill,12,12,0,12,0,4,True,12,122.16786629631241,122.27855315809053,122.45155033770293,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/document,generated,12,12,0,12,0,4,True,12,165,181.0,188,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/document,retoken_reason,12,12,0,12,0,4,True,12,144,160.0,167,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/document,retoken_answer,12,12,0,12,0,4,True,12,11,11.0,11,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/document,server_tps,12,12,0,12,0,4,True,12,33.10558344253455,34.816757773876525,37.108950294145004,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/document,tps,12,12,0,12,0,4,True,12,34.00799935546753,35.86056365284698,38.41079849038363,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/document,end_to_end,12,12,0,12,0,4,True,12,6.768706906027004,7.209796580238583,7.370009617766529,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/document,tps30,12,12,0,12,0,4,True,0,,,,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/document,drafted,12,12,0,12,0,4,True,12,210,245.0,266,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/document,accepted,12,12,0,12,0,4,True,12,134,145.0,149,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/document,reason_chars,12,12,0,12,0,4,True,12,695,748.0,789,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/document,answer_chars,12,12,0,12,0,4,True,12,69,69.0,69,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/document,startup,12,12,0,12,0,4,True,4,3.288033249991713,3.4229440205017454,3.47326774999965,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/document,driver_peak_gib,12,12,0,12,0,4,True,4,23.504638671875,23.507232666015625,23.519668579101562,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/document,nonreclaim_peak_gib,12,12,0,12,0,4,True,4,36.89723205566406,37.22447204589844,38.050750732421875,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/document,wired_peak_gib,12,12,0,12,0,4,True,4,25.757339477539062,25.806068420410156,26.338882446289062,onoff-3-installed-base onoff-5-installed-base lengths-1-installed-base lengths-3-installed-base
+discovery,current/holdout_sql,elapsed,18,18,0,15,3,3,False,18,,,,queries-1-installed-base queries-3-installed-base diagnosis-2-installed-base
+discovery,current/holdout_sql,ttft,18,18,0,15,3,3,False,18,,,,queries-1-installed-base queries-3-installed-base diagnosis-2-installed-base
+discovery,current/holdout_sql,visible,18,18,0,15,3,3,False,18,,,,queries-1-installed-base queries-3-installed-base diagnosis-2-installed-base
+discovery,current/holdout_sql,prompt_tokens,18,18,0,15,3,3,False,18,,,,queries-1-installed-base queries-3-installed-base diagnosis-2-installed-base
+discovery,current/holdout_sql,cached,18,18,0,15,3,3,False,18,,,,queries-1-installed-base queries-3-installed-base diagnosis-2-installed-base
+discovery,current/holdout_sql,prompt_tps,18,18,0,15,3,3,False,18,,,,queries-1-installed-base queries-3-installed-base diagnosis-2-installed-base
+discovery,current/holdout_sql,prefill,18,18,0,15,3,3,False,18,,,,queries-1-installed-base queries-3-installed-base diagnosis-2-installed-base
+discovery,current/holdout_sql,generated,18,18,0,15,3,3,False,18,,,,queries-1-installed-base queries-3-installed-base diagnosis-2-installed-base
+discovery,current/holdout_sql,retoken_reason,18,18,0,15,3,3,False,18,,,,queries-1-installed-base queries-3-installed-base diagnosis-2-installed-base
+discovery,current/holdout_sql,retoken_answer,18,18,0,15,3,3,False,18,,,,queries-1-installed-base queries-3-installed-base diagnosis-2-installed-base
+discovery,current/holdout_sql,server_tps,18,18,0,15,3,3,False,18,,,,queries-1-installed-base queries-3-installed-base diagnosis-2-installed-base
+discovery,current/holdout_sql,tps,18,18,0,15,3,3,False,18,,,,queries-1-installed-base queries-3-installed-base diagnosis-2-installed-base
+discovery,current/holdout_sql,end_to_end,18,18,0,15,3,3,False,18,,,,queries-1-installed-base queries-3-installed-base diagnosis-2-installed-base
+discovery,current/holdout_sql,tps30,18,18,0,15,3,3,False,0,,,,queries-1-installed-base queries-3-installed-base diagnosis-2-installed-base
+discovery,current/holdout_sql,drafted,18,18,0,15,3,3,False,18,,,,queries-1-installed-base queries-3-installed-base diagnosis-2-installed-base
+discovery,current/holdout_sql,accepted,18,18,0,15,3,3,False,18,,,,queries-1-installed-base queries-3-installed-base diagnosis-2-installed-base
+discovery,current/holdout_sql,reason_chars,18,18,0,15,3,3,False,18,,,,queries-1-installed-base queries-3-installed-base diagnosis-2-installed-base
+discovery,current/holdout_sql,answer_chars,18,18,0,15,3,3,False,18,,,,queries-1-installed-base queries-3-installed-base diagnosis-2-installed-base
+discovery,current/holdout_sql,startup,18,18,0,15,3,3,False,3,,,,queries-1-installed-base queries-3-installed-base diagnosis-2-installed-base
+discovery,current/holdout_sql,driver_peak_gib,18,18,0,15,3,3,False,3,,,,queries-1-installed-base queries-3-installed-base diagnosis-2-installed-base
+discovery,current/holdout_sql,nonreclaim_peak_gib,18,18,0,15,3,3,False,3,,,,queries-1-installed-base queries-3-installed-base diagnosis-2-installed-base
+discovery,current/holdout_sql,wired_peak_gib,18,18,0,15,3,3,False,3,,,,queries-1-installed-base queries-3-installed-base diagnosis-2-installed-base
+discovery,current/code_review,elapsed,12,12,0,12,0,2,True,12,11.648250833997736,16.44153393799934,20.847012500002165,reviewset-1-installed-base reviewset-5-installed-base
+discovery,current/code_review,ttft,12,12,0,12,0,2,True,12,2.4193978749972302,2.783760334001272,3.3445994170033373,reviewset-1-installed-base reviewset-5-installed-base
+discovery,current/code_review,visible,12,12,0,12,0,2,True,12,11.508375749996048,16.44106770849612,20.707481791003374,reviewset-1-installed-base reviewset-5-installed-base
+discovery,current/code_review,prompt_tokens,12,12,0,12,0,2,True,12,271,314.5,381,reviewset-1-installed-base reviewset-5-installed-base
+discovery,current/code_review,cached,12,12,0,12,0,2,True,12,0,0.0,0,reviewset-1-installed-base reviewset-5-installed-base
+discovery,current/code_review,prompt_tps,12,12,0,12,0,2,True,12,117.06633350220942,119.36193966396232,122.13051994720203,reviewset-1-installed-base reviewset-5-installed-base
+discovery,current/code_review,prefill,12,12,0,12,0,2,True,12,110.52416064911218,112.81438481558106,115.89973648499995,reviewset-1-installed-base reviewset-5-installed-base
+discovery,current/code_review,generated,12,12,0,12,0,2,True,12,363,627.5,871,reviewset-1-installed-base reviewset-5-installed-base
+discovery,current/code_review,retoken_reason,12,12,0,12,0,2,True,12,348,612.5,856,reviewset-1-installed-base reviewset-5-installed-base
+discovery,current/code_review,retoken_answer,12,12,0,12,0,2,True,12,5,5.0,7,reviewset-1-installed-base reviewset-5-installed-base
+discovery,current/code_review,server_tps,12,12,0,12,0,2,True,12,38.36936962623464,44.936137453016144,47.52033952463274,reviewset-1-installed-base reviewset-5-installed-base
+discovery,current/code_review,tps,12,12,0,12,0,2,True,12,38.942952192304936,45.37413661496386,48.06650558201975,reviewset-1-installed-base reviewset-5-installed-base
+discovery,current/code_review,end_to_end,12,12,0,12,0,2,True,12,30.975654724688486,37.77372909371559,41.80507347762254,reviewset-1-installed-base reviewset-5-installed-base
+discovery,current/code_review,tps30,12,12,0,12,0,2,True,0,,,,reviewset-1-installed-base reviewset-5-installed-base
+discovery,current/code_review,drafted,12,12,0,12,0,2,True,12,476,696.5,924,reviewset-1-installed-base reviewset-5-installed-base
+discovery,current/code_review,accepted,12,12,0,12,0,2,True,12,294,528.5,738,reviewset-1-installed-base reviewset-5-installed-base
+discovery,current/code_review,reason_chars,12,12,0,12,0,2,True,12,1207,1543.0,2293,reviewset-1-installed-base reviewset-5-installed-base
+discovery,current/code_review,answer_chars,12,12,0,12,0,2,True,12,7,8.5,12,reviewset-1-installed-base reviewset-5-installed-base
+discovery,current/code_review,startup,12,12,0,12,0,2,True,2,3.2134666250058217,3.293915416506934,3.3743642080080463,reviewset-1-installed-base reviewset-5-installed-base
+discovery,current/code_review,driver_peak_gib,12,12,0,12,0,2,True,2,23.48406982421875,23.498825073242188,23.513580322265625,reviewset-1-installed-base reviewset-5-installed-base
+discovery,current/code_review,nonreclaim_peak_gib,12,12,0,12,0,2,True,2,36.696197509765625,36.88622283935547,37.07624816894531,reviewset-1-installed-base reviewset-5-installed-base
+discovery,current/code_review,wired_peak_gib,12,12,0,12,0,2,True,2,25.945205688476562,25.966575622558594,25.987945556640625,reviewset-1-installed-base reviewset-5-installed-base
+discovery,current/reference_fresh,elapsed,6,6,0,6,0,2,True,6,103.69215854100185,104.68067720850377,108.7766638329922,readcheck-1-installed-base readcheck-3-installed-base
+discovery,current/reference_fresh,ttft,6,6,0,6,0,2,True,6,98.72115291599766,98.9767080620004,99.10357191700314,readcheck-1-installed-base readcheck-3-installed-base
+discovery,current/reference_fresh,visible,6,6,0,6,0,2,True,6,103.3720458750031,104.52099662500405,108.45724516599148,readcheck-1-installed-base readcheck-3-installed-base
+discovery,current/reference_fresh,prompt_tokens,6,6,0,6,0,2,True,6,11830,11841.0,11850,readcheck-1-installed-base readcheck-3-installed-base
+discovery,current/reference_fresh,cached,6,6,0,6,0,2,True,6,0,0.0,0,readcheck-1-installed-base readcheck-3-installed-base
+discovery,current/reference_fresh,prompt_tps,6,6,0,6,0,2,True,6,119.8104786285051,119.9052162052981,120.06294789733901,readcheck-1-installed-base readcheck-3-installed-base
+discovery,current/reference_fresh,prefill,6,6,0,6,0,2,True,6,119.57187587470702,119.66987649558371,119.83247410072498,readcheck-1-installed-base readcheck-3-installed-base
+discovery,current/reference_fresh,generated,6,6,0,6,0,2,True,6,129,195.0,239,readcheck-1-installed-base readcheck-3-installed-base
+discovery,current/reference_fresh,retoken_reason,6,6,0,6,0,2,True,6,109,180.0,221,readcheck-1-installed-base readcheck-3-installed-base
+discovery,current/reference_fresh,retoken_answer,6,6,0,6,0,2,True,6,5,8.0,10,readcheck-1-installed-base readcheck-3-installed-base
+discovery,current/reference_fresh,server_tps,6,6,0,6,0,2,True,6,23.94196869175148,24.934622359986854,33.59030493763631,readcheck-1-installed-base readcheck-3-installed-base
+discovery,current/reference_fresh,tps,6,6,0,6,0,2,True,6,24.338964669566455,25.750432250067668,34.570390505004305,readcheck-1-installed-base readcheck-3-installed-base
+discovery,current/reference_fresh,end_to_end,6,6,0,6,0,2,True,6,1.2434304635732525,1.8628084792425215,2.1980884517615333,readcheck-1-installed-base readcheck-3-installed-base
+discovery,current/reference_fresh,tps30,6,6,0,6,0,2,True,0,,,,readcheck-1-installed-base readcheck-3-installed-base
+discovery,current/reference_fresh,drafted,6,6,0,6,0,2,True,6,224,252.0,434,readcheck-1-installed-base readcheck-3-installed-base
+discovery,current/reference_fresh,accepted,6,6,0,6,0,2,True,6,96,158.0,176,readcheck-1-installed-base readcheck-3-installed-base
+discovery,current/reference_fresh,reason_chars,6,6,0,6,0,2,True,6,579,856.0,1236,readcheck-1-installed-base readcheck-3-installed-base
+discovery,current/reference_fresh,answer_chars,6,6,0,6,0,2,True,6,7,51.0,52,readcheck-1-installed-base readcheck-3-installed-base
+discovery,current/reference_fresh,startup,6,6,0,6,0,2,True,2,3.260727999993833,3.4051108334970195,3.549493667000206,readcheck-1-installed-base readcheck-3-installed-base
+discovery,current/reference_fresh,driver_peak_gib,6,6,0,6,0,2,True,2,23.485763549804688,23.496009826660156,23.506256103515625,readcheck-1-installed-base readcheck-3-installed-base
+discovery,current/reference_fresh,nonreclaim_peak_gib,6,6,0,6,0,2,True,2,36.37727355957031,36.52818298339844,36.67909240722656,readcheck-1-installed-base readcheck-3-installed-base
+discovery,current/reference_fresh,wired_peak_gib,6,6,0,6,0,2,True,2,26.135162353515625,26.141250610351562,26.1473388671875,readcheck-1-installed-base readcheck-3-installed-base
+discovery,smaller/reference_fresh,elapsed,3,3,0,3,0,1,True,3,98.60027658300532,99.32476579200011,103.63285791699309,readcheck-2-installed-ub256
+discovery,smaller/reference_fresh,ttft,3,3,0,3,0,1,True,3,93.63354145800986,93.71764566699858,93.85415716699208,readcheck-2-installed-ub256
+discovery,smaller/reference_fresh,visible,3,3,0,3,0,1,True,3,98.28115020800033,99.16515633299423,103.31353804199898,readcheck-2-installed-ub256
+discovery,smaller/reference_fresh,prompt_tokens,3,3,0,3,0,1,True,3,11830,11841,11850,readcheck-2-installed-ub256
+discovery,smaller/reference_fresh,cached,3,3,0,3,0,1,True,3,0,0,0,readcheck-2-installed-ub256
+discovery,smaller/reference_fresh,prompt_tps,3,3,0,3,0,1,True,3,126.41849672681148,126.59845125468964,126.71902782445082,readcheck-2-installed-ub256
+discovery,smaller/reference_fresh,prefill,3,3,0,3,0,1,True,3,126.16383074999693,126.34361379255516,126.44363732851241,readcheck-2-installed-ub256
+discovery,smaller/reference_fresh,generated,3,3,0,3,0,1,True,3,129,195,239,readcheck-2-installed-ub256
+discovery,smaller/reference_fresh,retoken_reason,3,3,0,3,0,1,True,3,109,180,221,readcheck-2-installed-ub256
+discovery,smaller/reference_fresh,retoken_answer,3,3,0,3,0,1,True,3,5,8,10,readcheck-2-installed-ub256
+discovery,smaller/reference_fresh,server_tps,3,3,0,3,0,1,True,3,23.941458105214657,24.958525949457425,33.617965440731524,readcheck-2-installed-ub256
+discovery,smaller/reference_fresh,tps,3,3,0,3,0,1,True,3,24.33861165042559,25.77145685821465,34.598866383292815,readcheck-2-installed-ub256
+discovery,smaller/reference_fresh,end_to_end,3,3,0,3,0,1,True,3,1.3083127600702325,1.9632565800190978,2.306218363594991,readcheck-2-installed-ub256
+discovery,smaller/reference_fresh,tps30,3,3,0,3,0,1,True,0,,,,readcheck-2-installed-ub256
+discovery,smaller/reference_fresh,drafted,3,3,0,3,0,1,True,3,224,252,434,readcheck-2-installed-ub256
+discovery,smaller/reference_fresh,accepted,3,3,0,3,0,1,True,3,96,158,176,readcheck-2-installed-ub256
+discovery,smaller/reference_fresh,reason_chars,3,3,0,3,0,1,True,3,579,856,1236,readcheck-2-installed-ub256
+discovery,smaller/reference_fresh,answer_chars,3,3,0,3,0,1,True,3,7,51,52,readcheck-2-installed-ub256
+discovery,smaller/reference_fresh,startup,3,3,0,3,0,1,True,1,3.4019422919955105,3.4019422919955105,3.4019422919955105,readcheck-2-installed-ub256
+discovery,smaller/reference_fresh,driver_peak_gib,3,3,0,3,0,1,True,1,23.263168334960938,23.263168334960938,23.263168334960938,readcheck-2-installed-ub256
+discovery,smaller/reference_fresh,nonreclaim_peak_gib,3,3,0,3,0,1,True,1,36.451995849609375,36.451995849609375,36.451995849609375,readcheck-2-installed-ub256
+discovery,smaller/reference_fresh,wired_peak_gib,3,3,0,3,0,1,True,1,25.884994506835938,25.884994506835938,25.884994506835938,readcheck-2-installed-ub256
+discovery,smaller/code_review,elapsed,12,12,0,12,0,2,True,12,11.802707665992784,16.664304354504566,21.13686174999748,reviewset-2-installed-ub256 reviewset-4-installed-ub256
+discovery,smaller/code_review,ttft,12,12,0,12,0,2,True,12,2.579002665996086,3.0331736665029894,3.3902056660008384,reviewset-2-installed-ub256 reviewset-4-installed-ub256
+discovery,smaller/code_review,visible,12,12,0,12,0,2,True,12,11.665181791002396,16.663780854003562,20.99721000000136,reviewset-2-installed-ub256 reviewset-4-installed-ub256
+discovery,smaller/code_review,prompt_tokens,12,12,0,12,0,2,True,12,271,314.5,381,reviewset-2-installed-ub256 reviewset-4-installed-ub256
+discovery,smaller/code_review,cached,12,12,0,12,0,2,True,12,0,0.0,0,reviewset-2-installed-ub256 reviewset-4-installed-ub256
+discovery,smaller/code_review,prompt_tps,12,12,0,12,0,2,True,12,107.10581982630043,110.75839155975588,117.78850687145997,reviewset-2-installed-ub256 reviewset-4-installed-ub256
+discovery,smaller/code_review,prefill,12,12,0,12,0,2,True,12,101.61298164191086,104.93333264115621,112.57120324702659,reviewset-2-installed-ub256 reviewset-4-installed-ub256
+discovery,smaller/code_review,generated,12,12,0,12,0,2,True,12,363,627.5,871,reviewset-2-installed-ub256 reviewset-4-installed-ub256
+discovery,smaller/code_review,retoken_reason,12,12,0,12,0,2,True,12,348,612.5,856,reviewset-2-installed-ub256 reviewset-4-installed-ub256
+discovery,smaller/code_review,retoken_answer,12,12,0,12,0,2,True,12,5,5.0,7,reviewset-2-installed-ub256 reviewset-4-installed-ub256
+discovery,smaller/code_review,server_tps,12,12,0,12,0,2,True,12,38.64210366758397,44.9396888896037,47.50060549622408,reviewset-2-installed-ub256 reviewset-4-installed-ub256
+discovery,smaller/code_review,tps,12,12,0,12,0,2,True,12,39.2265488966953,45.37969931470557,48.04854312973213,reviewset-2-installed-ub256 reviewset-4-installed-ub256
+discovery,smaller/code_review,end_to_end,12,12,0,12,0,2,True,12,30.736989388211448,37.47531205742688,41.31437820673297,reviewset-2-installed-ub256 reviewset-4-installed-ub256
+discovery,smaller/code_review,tps30,12,12,0,12,0,2,True,0,,,,reviewset-2-installed-ub256 reviewset-4-installed-ub256
+discovery,smaller/code_review,drafted,12,12,0,12,0,2,True,12,476,696.5,924,reviewset-2-installed-ub256 reviewset-4-installed-ub256
+discovery,smaller/code_review,accepted,12,12,0,12,0,2,True,12,294,528.5,738,reviewset-2-installed-ub256 reviewset-4-installed-ub256
+discovery,smaller/code_review,reason_chars,12,12,0,12,0,2,True,12,1207,1543.0,2293,reviewset-2-installed-ub256 reviewset-4-installed-ub256
+discovery,smaller/code_review,answer_chars,12,12,0,12,0,2,True,12,7,8.5,12,reviewset-2-installed-ub256 reviewset-4-installed-ub256
+discovery,smaller/code_review,startup,12,12,0,12,0,2,True,2,3.3346634580084356,3.414413937003701,3.4941644159989664,reviewset-2-installed-ub256 reviewset-4-installed-ub256
+discovery,smaller/code_review,driver_peak_gib,12,12,0,12,0,2,True,2,23.271270751953125,23.273300170898438,23.27532958984375,reviewset-2-installed-ub256 reviewset-4-installed-ub256
+discovery,smaller/code_review,nonreclaim_peak_gib,12,12,0,12,0,2,True,2,36.535400390625,36.53691864013672,36.53843688964844,reviewset-2-installed-ub256 reviewset-4-installed-ub256
+discovery,smaller/code_review,wired_peak_gib,12,12,0,12,0,2,True,2,25.737014770507812,25.737876892089844,25.738739013671875,reviewset-2-installed-ub256 reviewset-4-installed-ub256
+discovery,quick/code,elapsed,6,6,0,6,0,2,True,6,4.312135291998857,4.735209436999867,5.402978209007415,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/code,ttft,6,6,0,6,0,2,True,6,1.9635397079982795,1.9794626044968027,1.9923508329957258,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/code,visible,6,6,0,6,0,2,True,6,4.038545207993593,4.460064332997717,4.991150166999432,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/code,prompt_tokens,6,6,0,6,0,2,True,6,208,208.0,208,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/code,cached,6,6,0,6,0,2,True,6,0,0.0,0,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/code,prompt_tps,6,6,0,6,0,2,True,6,113.6512654631289,114.11685952701592,114.23393242074334,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/code,prefill,6,6,0,6,0,2,True,6,104.3992837783737,105.07906182678977,105.93114015099015,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/code,generated,6,6,0,6,0,2,True,6,107,128.0,142,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/code,retoken_reason,6,6,0,6,0,2,True,6,79,98.0,112,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/code,retoken_answer,6,6,0,6,0,2,True,6,18,20.0,20,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/code,server_tps,6,6,0,6,0,2,True,6,39.4439687234505,42.71133182200619,44.108034816868305,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/code,tps,6,6,0,6,0,2,True,6,41.06586899869591,45.29234111093605,46.349976604680144,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/code,end_to_end,6,6,0,6,0,2,True,6,24.72524647549991,26.296240512430703,27.047736643986983,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/code,tps30,6,6,0,6,0,2,True,0,,,,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/code,drafted,6,6,0,6,0,2,True,6,126,147.0,182,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/code,accepted,6,6,0,6,0,2,True,6,88,107.0,115,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/code,reason_chars,6,6,0,6,0,2,True,6,348,398.0,478,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/code,answer_chars,6,6,0,6,0,2,True,6,60,60.0,60,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/code,startup,6,6,0,6,0,2,True,2,3.453800584000419,3.6039870629974757,3.7541735419945326,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/code,driver_peak_gib,6,6,0,6,0,2,True,2,23.243438720703125,23.25652313232422,23.269607543945312,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/code,nonreclaim_peak_gib,6,6,0,6,0,2,True,2,38.72331237792969,39.093101501464844,39.462890625,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/code,wired_peak_gib,6,6,0,6,0,2,True,2,27.17132568359375,27.73224639892578,28.293167114257812,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/document,elapsed,6,6,0,6,0,2,True,6,20.710655040995334,20.74405664599908,21.034044415995595,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/document,ttft,6,6,0,6,0,2,True,6,18.796201332996134,18.807920290993934,18.83918779200758,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/document,visible,6,6,0,6,0,2,True,6,20.563399915990885,20.597242812502373,20.88390466599958,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/document,prompt_tokens,6,6,0,6,0,2,True,6,2456,2456.0,2456,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/document,cached,6,6,0,6,0,2,True,6,0,0.0,0,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/document,prompt_tps,6,6,0,6,0,2,True,6,131.49997242569796,131.70851742677664,131.79541252151938,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/document,prefill,6,6,0,6,0,2,True,6,130.36655439264447,130.58328484335703,130.66469955759464,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/document,generated,6,6,0,6,0,2,True,6,89,93.0,104,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/document,retoken_reason,6,6,0,6,0,2,True,6,68,72.0,83,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/document,retoken_answer,6,6,0,6,0,2,True,6,11,11.0,11,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/document,server_tps,6,6,0,6,0,2,True,6,42.61913986826811,43.462537954025635,44.5872312831769,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/document,tps,6,6,0,6,0,2,True,6,45.94803088988495,46.38613090001866,48.0758741807939,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/document,end_to_end,6,6,0,6,0,2,True,6,4.294438604897901,4.483213523215154,4.949812088297114,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/document,tps30,6,6,0,6,0,2,True,0,,,,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/document,drafted,6,6,0,6,0,2,True,6,98,98.0,112,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/document,accepted,6,6,0,6,0,2,True,6,74,78.0,87,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/document,reason_chars,6,6,0,6,0,2,True,6,319,332.0,403,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/document,answer_chars,6,6,0,6,0,2,True,6,69,69.0,69,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/document,startup,6,6,0,6,0,2,True,2,3.453800584000419,3.6039870629974757,3.7541735419945326,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/document,driver_peak_gib,6,6,0,6,0,2,True,2,23.243438720703125,23.25652313232422,23.269607543945312,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/document,nonreclaim_peak_gib,6,6,0,6,0,2,True,2,38.72331237792969,39.093101501464844,39.462890625,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/document,wired_peak_gib,6,6,0,6,0,2,True,2,27.17132568359375,27.73224639892578,28.293167114257812,focused-5-installed-low7ub256 focused-7-installed-low7ub256
+discovery,quick/holdout_sql,elapsed,6,6,0,6,0,1,True,6,6.8063216250011465,8.248698458002764,17.18081154199899,fastsql-2-installed-low7ub256
+discovery,quick/holdout_sql,ttft,6,6,0,6,0,1,True,6,2.4086546250036918,2.4105147494992707,2.7185262919956585,fastsql-2-installed-low7ub256
+discovery,quick/holdout_sql,visible,6,6,0,6,0,1,True,6,5.706678707996616,7.147762750006223,13.997893417006708,fastsql-2-installed-low7ub256
+discovery,quick/holdout_sql,prompt_tokens,6,6,0,6,0,1,True,6,251,259.5,283,fastsql-2-installed-low7ub256
+discovery,quick/holdout_sql,cached,6,6,0,6,0,1,True,6,0,0.0,0,fastsql-2-installed-low7ub256
+discovery,quick/holdout_sql,prompt_tps,6,6,0,6,0,1,True,6,110.00894843107027,111.9905799808985,114.85123672695181,fastsql-2-installed-low7ub256
+discovery,quick/holdout_sql,prefill,6,6,0,6,0,1,True,6,104.10051976810234,105.3476786343075,107.82506918414423,fastsql-2-installed-low7ub256
+discovery,quick/holdout_sql,generated,6,6,0,6,0,1,True,6,180,243.5,474,fastsql-2-installed-low7ub256
+discovery,quick/holdout_sql,retoken_reason,6,6,0,6,0,1,True,6,121,171.0,311,fastsql-2-installed-low7ub256
+discovery,quick/holdout_sql,retoken_answer,6,6,0,6,0,1,True,6,36,56.0,153,fastsql-2-installed-low7ub256
+discovery,quick/holdout_sql,server_tps,6,6,0,6,0,1,True,6,32.39261215599542,38.35519709363065,43.1866266000535,fastsql-2-installed-low7ub256
+discovery,quick/holdout_sql,tps,6,6,0,6,0,1,True,6,32.70575789534306,39.34750578807085,44.575529939175524,fastsql-2-installed-low7ub256
+discovery,quick/holdout_sql,end_to_end,6,6,0,6,0,1,True,6,25.046422702660323,28.2662993371657,29.730879553319024,fastsql-2-installed-low7ub256
+discovery,quick/holdout_sql,tps30,6,6,0,6,0,1,True,0,,,,fastsql-2-installed-low7ub256
+discovery,quick/holdout_sql,drafted,6,6,0,6,0,1,True,6,231,304.5,742,fastsql-2-installed-low7ub256
+discovery,quick/holdout_sql,accepted,6,6,0,6,0,1,True,6,144,199.0,367,fastsql-2-installed-low7ub256
+discovery,quick/holdout_sql,reason_chars,6,6,0,6,0,1,True,6,531,752.0,1298,fastsql-2-installed-low7ub256
+discovery,quick/holdout_sql,answer_chars,6,6,0,6,0,1,True,6,140,212.5,547,fastsql-2-installed-low7ub256
+discovery,quick/holdout_sql,startup,6,6,0,6,0,1,True,1,3.1789896249974845,3.1789896249974845,3.1789896249974845,fastsql-2-installed-low7ub256
+discovery,quick/holdout_sql,driver_peak_gib,6,6,0,6,0,1,True,1,23.275390625,23.275390625,23.275390625,fastsql-2-installed-low7ub256
+discovery,quick/holdout_sql,nonreclaim_peak_gib,6,6,0,6,0,1,True,1,36.27899169921875,36.27899169921875,36.27899169921875,fastsql-2-installed-low7ub256
+discovery,quick/holdout_sql,wired_peak_gib,6,6,0,6,0,1,True,1,25.724533081054688,25.724533081054688,25.724533081054688,fastsql-2-installed-low7ub256
+discovery,quick/code_review,elapsed,6,6,0,6,0,1,True,6,8.217952665989287,12.050861146002717,13.640671916989959,reviewset-3-installed-low7ub256
+discovery,quick/code_review,ttft,6,6,0,6,0,1,True,6,2.5797476250008913,3.0266569164959947,3.3826338749931892,reviewset-3-installed-low7ub256
+discovery,quick/code_review,visible,6,6,0,6,0,1,True,6,8.081376082991483,11.912757728998258,13.5025573749881,reviewset-3-installed-low7ub256
+discovery,quick/code_review,prompt_tokens,6,6,0,6,0,1,True,6,271,314.5,381,reviewset-3-installed-low7ub256
+discovery,quick/code_review,cached,6,6,0,6,0,1,True,6,0,0.0,0,reviewset-3-installed-low7ub256
+discovery,quick/code_review,prompt_tps,6,6,0,6,0,1,True,6,107.09946428558506,110.80456270167676,117.7675719417678,reviewset-3-installed-low7ub256
+discovery,quick/code_review,prefill,6,6,0,6,0,1,True,6,101.50156160279384,104.9614393664906,112.63412301775259,reviewset-3-installed-low7ub256
+discovery,quick/code_review,generated,6,6,0,6,0,1,True,6,199,348.0,465,reviewset-3-installed-low7ub256
+discovery,quick/code_review,retoken_reason,6,6,0,6,0,1,True,6,184,332.0,450,reviewset-3-installed-low7ub256
+discovery,quick/code_review,retoken_answer,6,6,0,6,0,1,True,6,5,5.0,7,reviewset-3-installed-low7ub256
+discovery,quick/code_review,server_tps,6,6,0,6,0,1,True,6,34.24683004941403,40.19212358265926,45.422645479482526,reviewset-3-installed-low7ub256
+discovery,quick/code_review,tps,6,6,0,6,0,1,True,6,35.117559322619094,40.788445648348294,46.05169224862888,reviewset-3-installed-low7ub256
+discovery,quick/code_review,end_to_end,6,6,0,6,0,1,True,6,24.21527697811875,30.01347746573936,35.822834935130004,reviewset-3-installed-low7ub256
+discovery,quick/code_review,tps30,6,6,0,6,0,1,True,0,,,,reviewset-3-installed-low7ub256
+discovery,quick/code_review,drafted,6,6,0,6,0,1,True,6,294,458.5,539,reviewset-3-installed-low7ub256
+discovery,quick/code_review,accepted,6,6,0,6,0,1,True,6,156,283.5,391,reviewset-3-installed-low7ub256
+discovery,quick/code_review,reason_chars,6,6,0,6,0,1,True,6,627,839.0,1115,reviewset-3-installed-low7ub256
+discovery,quick/code_review,answer_chars,6,6,0,6,0,1,True,6,7,8.5,12,reviewset-3-installed-low7ub256
+discovery,quick/code_review,startup,6,6,0,6,0,1,True,1,3.157771167010651,3.157771167010651,3.157771167010651,reviewset-3-installed-low7ub256
+discovery,quick/code_review,driver_peak_gib,6,6,0,6,0,1,True,1,23.271224975585938,23.271224975585938,23.271224975585938,reviewset-3-installed-low7ub256
+discovery,quick/code_review,nonreclaim_peak_gib,6,6,0,6,0,1,True,1,36.38999938964844,36.38999938964844,36.38999938964844,reviewset-3-installed-low7ub256
+discovery,quick/code_review,wired_peak_gib,6,6,0,6,0,1,True,1,25.729324340820312,25.729324340820312,25.729324340820312,reviewset-3-installed-low7ub256
+confirmation,current/code,elapsed,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/code,ttft,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/code,visible,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/code,prompt_tokens,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/code,cached,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/code,prompt_tps,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/code,prefill,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/code,generated,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/code,retoken_reason,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/code,retoken_answer,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/code,server_tps,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/code,tps,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/code,end_to_end,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/code,tps30,12,9,3,6,0,2,False,0,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/code,drafted,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/code,accepted,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/code,reason_chars,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/code,answer_chars,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/code,startup,12,9,3,6,0,2,False,2,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/code,driver_peak_gib,12,9,3,6,0,2,False,2,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/code,nonreclaim_peak_gib,12,9,3,6,0,2,False,2,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/code,wired_peak_gib,12,9,3,6,0,2,False,2,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/document,elapsed,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/document,ttft,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/document,visible,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/document,prompt_tokens,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/document,cached,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/document,prompt_tps,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/document,prefill,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/document,generated,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/document,retoken_reason,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/document,retoken_answer,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/document,server_tps,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/document,tps,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/document,end_to_end,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/document,tps30,12,9,3,6,0,2,False,0,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/document,drafted,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/document,accepted,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/document,reason_chars,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/document,answer_chars,12,9,3,6,0,2,False,6,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/document,startup,12,9,3,6,0,2,False,2,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/document,driver_peak_gib,12,9,3,6,0,2,False,2,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/document,nonreclaim_peak_gib,12,9,3,6,0,2,False,2,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/document,wired_peak_gib,12,9,3,6,0,2,False,2,,,,nfirst-1-installed-base nfirst-5-installed-base nsecond-1-installed-base nsecond-5-installed-base
+confirmation,current/code_review,elapsed,6,6,0,6,0,1,True,6,13.164714000013191,16.30083620849473,21.078228250000393,ntrace-1-installed-base
+confirmation,current/code_review,ttft,6,6,0,6,0,1,True,6,2.4216803330054972,2.8809768540086225,3.3381178329873364,ntrace-1-installed-base
+confirmation,current/code_review,visible,6,6,0,6,0,1,True,6,13.027252666011918,16.300451208502636,20.938749875000212,ntrace-1-installed-base
+confirmation,current/code_review,prompt_tokens,6,6,0,6,0,1,True,6,271,314.5,381,ntrace-1-installed-base
+confirmation,current/code_review,cached,6,6,0,6,0,1,True,6,0,0.0,0,ntrace-1-installed-base
+confirmation,current/code_review,prompt_tps,6,6,0,6,0,1,True,6,110.12451779226772,119.51008980638042,122.72103765357377,ntrace-1-installed-base
+confirmation,current/code_review,prefill,6,6,0,6,0,1,True,6,104.53862726221519,112.82998097978954,116.33660671928976,ntrace-1-installed-base
+confirmation,current/code_review,generated,6,6,0,6,0,1,True,6,395,618.0,871,ntrace-1-installed-base
+confirmation,current/code_review,retoken_reason,6,6,0,6,0,1,True,6,380,602.0,856,ntrace-1-installed-base
+confirmation,current/code_review,retoken_answer,6,6,0,6,0,1,True,6,5,5.0,7,ntrace-1-installed-base
+confirmation,current/code_review,server_tps,6,6,0,6,0,1,True,6,36.20265400370112,45.62038068381621,47.40990687222948,ntrace-1-installed-base
+confirmation,current/code_review,tps,6,6,0,6,0,1,True,6,36.674929280915364,46.09910422580458,47.779946982802215,ntrace-1-installed-base
+confirmation,current/code_review,end_to_end,6,6,0,6,0,1,True,6,30.004449773812343,37.397950800059824,41.32225866754165,ntrace-1-installed-base
+confirmation,current/code_review,tps30,6,6,0,6,0,1,True,0,,,,ntrace-1-installed-base
+confirmation,current/code_review,drafted,6,6,0,6,0,1,True,6,553,689.5,924,ntrace-1-installed-base
+confirmation,current/code_review,accepted,6,6,0,6,0,1,True,6,315,516.5,738,ntrace-1-installed-base
+confirmation,current/code_review,reason_chars,6,6,0,6,0,1,True,6,1302,1542.0,2293,ntrace-1-installed-base
+confirmation,current/code_review,answer_chars,6,6,0,6,0,1,True,6,7,8.5,12,ntrace-1-installed-base
+confirmation,current/code_review,startup,6,6,0,6,0,1,True,1,3.4728528329869732,3.4728528329869732,3.4728528329869732,ntrace-1-installed-base
+confirmation,current/code_review,driver_peak_gib,6,6,0,6,0,1,True,1,23.511093139648438,23.511093139648438,23.511093139648438,ntrace-1-installed-base
+confirmation,current/code_review,nonreclaim_peak_gib,6,6,0,6,0,1,True,1,38.31410217285156,38.31410217285156,38.31410217285156,ntrace-1-installed-base
+confirmation,current/code_review,wired_peak_gib,6,6,0,6,0,1,True,1,26.543243408203125,26.543243408203125,26.543243408203125,ntrace-1-installed-base
+confirmation,current/holdout_sql,elapsed,6,6,0,3,3,1,False,6,,,,nledger-1-installed-base
+confirmation,current/holdout_sql,ttft,6,6,0,3,3,1,False,6,,,,nledger-1-installed-base
+confirmation,current/holdout_sql,visible,6,6,0,3,3,1,False,6,,,,nledger-1-installed-base
+confirmation,current/holdout_sql,prompt_tokens,6,6,0,3,3,1,False,6,,,,nledger-1-installed-base
+confirmation,current/holdout_sql,cached,6,6,0,3,3,1,False,6,,,,nledger-1-installed-base
+confirmation,current/holdout_sql,prompt_tps,6,6,0,3,3,1,False,6,,,,nledger-1-installed-base
+confirmation,current/holdout_sql,prefill,6,6,0,3,3,1,False,6,,,,nledger-1-installed-base
+confirmation,current/holdout_sql,generated,6,6,0,3,3,1,False,6,,,,nledger-1-installed-base
+confirmation,current/holdout_sql,retoken_reason,6,6,0,3,3,1,False,6,,,,nledger-1-installed-base
+confirmation,current/holdout_sql,retoken_answer,6,6,0,3,3,1,False,6,,,,nledger-1-installed-base
+confirmation,current/holdout_sql,server_tps,6,6,0,3,3,1,False,6,,,,nledger-1-installed-base
+confirmation,current/holdout_sql,tps,6,6,0,3,3,1,False,6,,,,nledger-1-installed-base
+confirmation,current/holdout_sql,end_to_end,6,6,0,3,3,1,False,6,,,,nledger-1-installed-base
+confirmation,current/holdout_sql,tps30,6,6,0,3,3,1,False,0,,,,nledger-1-installed-base
+confirmation,current/holdout_sql,drafted,6,6,0,3,3,1,False,6,,,,nledger-1-installed-base
+confirmation,current/holdout_sql,accepted,6,6,0,3,3,1,False,6,,,,nledger-1-installed-base
+confirmation,current/holdout_sql,reason_chars,6,6,0,3,3,1,False,6,,,,nledger-1-installed-base
+confirmation,current/holdout_sql,answer_chars,6,6,0,3,3,1,False,6,,,,nledger-1-installed-base
+confirmation,current/holdout_sql,startup,6,6,0,3,3,1,False,1,,,,nledger-1-installed-base
+confirmation,current/holdout_sql,driver_peak_gib,6,6,0,3,3,1,False,1,,,,nledger-1-installed-base
+confirmation,current/holdout_sql,nonreclaim_peak_gib,6,6,0,3,3,1,False,1,,,,nledger-1-installed-base
+confirmation,current/holdout_sql,wired_peak_gib,6,6,0,3,3,1,False,1,,,,nledger-1-installed-base
+confirmation,current/expression,elapsed,6,6,0,6,0,1,True,6,11.780568042013329,30.833877562487032,43.95049508300144,nsolve-1-installed-base
+confirmation,current/expression,ttft,6,6,0,6,0,1,True,6,2.674149625003338,2.8967118544969708,3.104081708006561,nsolve-1-installed-base
+confirmation,current/expression,visible,6,6,0,6,0,1,True,6,11.504104207997443,30.482667353993747,43.22645166699658,nsolve-1-installed-base
+confirmation,current/expression,prompt_tokens,6,6,0,6,0,1,True,6,302,315.5,325,nsolve-1-installed-base
+confirmation,current/expression,cached,6,6,0,6,0,1,True,6,0,0.0,0,nsolve-1-installed-base
+confirmation,current/expression,prompt_tps,6,6,0,6,0,1,True,6,108.03213730294122,117.96270918421452,121.97319361858429,nsolve-1-installed-base
+confirmation,current/expression,prefill,6,6,0,6,0,1,True,6,102.42765059080367,111.67782279548813,115.17680129795114,nsolve-1-installed-base
+confirmation,current/expression,generated,6,6,0,6,0,1,True,6,337,800.5,1107,nsolve-1-installed-base
+confirmation,current/expression,retoken_reason,6,6,0,6,0,1,True,6,308,767.5,1052,nsolve-1-installed-base
+confirmation,current/expression,retoken_answer,6,6,0,6,0,1,True,6,18,25.0,45,nsolve-1-installed-base
+confirmation,current/expression,server_tps,6,6,0,6,0,1,True,6,25.145704203317344,28.360213828113977,36.370737317112564,nsolve-1-installed-base
+confirmation,current/expression,tps,6,6,0,6,0,1,True,6,25.234431016570337,28.540962744799266,36.939579136069185,nsolve-1-installed-base
+confirmation,current/expression,end_to_end,6,6,0,6,0,1,True,6,23.547743008261595,25.215423314798556,28.606430419836176,nsolve-1-installed-base
+confirmation,current/expression,tps30,6,6,0,6,0,1,True,0,,,,nsolve-1-installed-base
+confirmation,current/expression,drafted,6,6,0,6,0,1,True,6,469,1417.5,2058,nsolve-1-installed-base
+confirmation,current/expression,accepted,6,6,0,6,0,1,True,6,269,597.0,812,nsolve-1-installed-base
+confirmation,current/expression,reason_chars,6,6,0,6,0,1,True,6,1291,2482.0,3567,nsolve-1-installed-base
+confirmation,current/expression,answer_chars,6,6,0,6,0,1,True,6,44,59.0,85,nsolve-1-installed-base
+confirmation,current/expression,startup,6,6,0,6,0,1,True,1,3.2568711659987457,3.2568711659987457,3.2568711659987457,nsolve-1-installed-base
+confirmation,current/expression,driver_peak_gib,6,6,0,6,0,1,True,1,23.515289306640625,23.515289306640625,23.515289306640625,nsolve-1-installed-base
+confirmation,current/expression,nonreclaim_peak_gib,6,6,0,6,0,1,True,1,37.7298583984375,37.7298583984375,37.7298583984375,nsolve-1-installed-base
+confirmation,current/expression,wired_peak_gib,6,6,0,6,0,1,True,1,26.54046630859375,26.54046630859375,26.54046630859375,nsolve-1-installed-base
+confirmation,quick/code,elapsed,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/code,ttft,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/code,visible,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/code,prompt_tokens,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/code,cached,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/code,prompt_tps,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/code,prefill,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/code,generated,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/code,retoken_reason,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/code,retoken_answer,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/code,server_tps,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/code,tps,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/code,end_to_end,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/code,tps30,6,3,0,3,0,1,False,0,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/code,drafted,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/code,accepted,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/code,reason_chars,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/code,answer_chars,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/code,startup,6,3,0,3,0,1,False,1,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/code,driver_peak_gib,6,3,0,3,0,1,False,1,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/code,nonreclaim_peak_gib,6,3,0,3,0,1,False,1,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/code,wired_peak_gib,6,3,0,3,0,1,False,1,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/document,elapsed,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/document,ttft,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/document,visible,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/document,prompt_tokens,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/document,cached,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/document,prompt_tps,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/document,prefill,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/document,generated,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/document,retoken_reason,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/document,retoken_answer,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/document,server_tps,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/document,tps,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/document,end_to_end,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/document,tps30,6,3,0,3,0,1,False,0,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/document,drafted,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/document,accepted,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/document,reason_chars,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/document,answer_chars,6,3,0,3,0,1,False,3,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/document,startup,6,3,0,3,0,1,False,1,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/document,driver_peak_gib,6,3,0,3,0,1,False,1,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/document,nonreclaim_peak_gib,6,3,0,3,0,1,False,1,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/document,wired_peak_gib,6,3,0,3,0,1,False,1,,,,nfirst-3-installed-low7ub256 nsecond-3-installed-low7ub256
+confirmation,quick/code_review,elapsed,6,6,0,6,0,1,True,6,8.697490958002163,11.885835812499863,13.589317125006346,ntrace-2-installed-low7ub256
+confirmation,quick/code_review,ttft,6,6,0,6,0,1,True,6,2.8925815830007195,3.1551671665074537,3.4667227500176523,ntrace-2-installed-low7ub256
+confirmation,quick/code_review,visible,6,6,0,6,0,1,True,6,8.548840832983842,11.814651937995222,13.449702749989228,ntrace-2-installed-low7ub256
+confirmation,quick/code_review,prompt_tokens,6,6,0,6,0,1,True,6,271,314.5,381,ntrace-2-installed-low7ub256
+confirmation,quick/code_review,cached,6,6,0,6,0,1,True,6,0,0.0,0,ntrace-2-installed-low7ub256
+confirmation,quick/code_review,prompt_tps,6,6,0,6,0,1,True,6,99.37733316709327,105.4836255171187,115.4263884113118,ntrace-2-installed-low7ub256
+confirmation,quick/code_review,prefill,6,6,0,6,0,1,True,6,93.68793661434738,100.37033306434458,109.90206817030868,ntrace-2-installed-low7ub256
+confirmation,quick/code_review,generated,6,6,0,6,0,1,True,6,199,348.0,450,ntrace-2-installed-low7ub256
+confirmation,quick/code_review,retoken_reason,6,6,0,6,0,1,True,6,184,332.0,435,ntrace-2-installed-low7ub256
+confirmation,quick/code_review,retoken_answer,6,6,0,6,0,1,True,6,5,5.0,7,ntrace-2-installed-low7ub256
+confirmation,quick/code_review,server_tps,6,6,0,6,0,1,True,6,33.208666656938874,38.75615530022422,43.30783508183493,ntrace-2-installed-low7ub256
+confirmation,quick/code_review,tps,6,6,0,6,0,1,True,6,34.10905962678371,39.37218859663545,43.89998665462416,ntrace-2-installed-low7ub256
+confirmation,quick/code_review,end_to_end,6,6,0,6,0,1,True,6,22.880161757099525,29.121905258096398,33.114246717514135,ntrace-2-installed-low7ub256
+confirmation,quick/code_review,tps30,6,6,0,6,0,1,True,0,,,,ntrace-2-installed-low7ub256
+confirmation,quick/code_review,drafted,6,6,0,6,0,1,True,6,294,455.0,525,ntrace-2-installed-low7ub256
+confirmation,quick/code_review,accepted,6,6,0,6,0,1,True,6,156,284.0,374,ntrace-2-installed-low7ub256
+confirmation,quick/code_review,reason_chars,6,6,0,6,0,1,True,6,627,839.0,951,ntrace-2-installed-low7ub256
+confirmation,quick/code_review,answer_chars,6,6,0,6,0,1,True,6,7,8.5,12,ntrace-2-installed-low7ub256
+confirmation,quick/code_review,startup,6,6,0,6,0,1,True,1,3.403924999991432,3.403924999991432,3.403924999991432,ntrace-2-installed-low7ub256
+confirmation,quick/code_review,driver_peak_gib,6,6,0,6,0,1,True,1,23.232879638671875,23.232879638671875,23.232879638671875,ntrace-2-installed-low7ub256
+confirmation,quick/code_review,nonreclaim_peak_gib,6,6,0,6,0,1,True,1,37.74778747558594,37.74778747558594,37.74778747558594,ntrace-2-installed-low7ub256
+confirmation,quick/code_review,wired_peak_gib,6,6,0,6,0,1,True,1,26.269866943359375,26.269866943359375,26.269866943359375,ntrace-2-installed-low7ub256
+confirmation,quick/holdout_sql,elapsed,6,6,0,4,2,1,False,6,,,,nledger-2-installed-low7ub256
+confirmation,quick/holdout_sql,ttft,6,6,0,4,2,1,False,6,,,,nledger-2-installed-low7ub256
+confirmation,quick/holdout_sql,visible,6,6,0,4,2,1,False,6,,,,nledger-2-installed-low7ub256
+confirmation,quick/holdout_sql,prompt_tokens,6,6,0,4,2,1,False,6,,,,nledger-2-installed-low7ub256
+confirmation,quick/holdout_sql,cached,6,6,0,4,2,1,False,6,,,,nledger-2-installed-low7ub256
+confirmation,quick/holdout_sql,prompt_tps,6,6,0,4,2,1,False,6,,,,nledger-2-installed-low7ub256
+confirmation,quick/holdout_sql,prefill,6,6,0,4,2,1,False,6,,,,nledger-2-installed-low7ub256
+confirmation,quick/holdout_sql,generated,6,6,0,4,2,1,False,6,,,,nledger-2-installed-low7ub256
+confirmation,quick/holdout_sql,retoken_reason,6,6,0,4,2,1,False,6,,,,nledger-2-installed-low7ub256
+confirmation,quick/holdout_sql,retoken_answer,6,6,0,4,2,1,False,6,,,,nledger-2-installed-low7ub256
+confirmation,quick/holdout_sql,server_tps,6,6,0,4,2,1,False,6,,,,nledger-2-installed-low7ub256
+confirmation,quick/holdout_sql,tps,6,6,0,4,2,1,False,6,,,,nledger-2-installed-low7ub256
+confirmation,quick/holdout_sql,end_to_end,6,6,0,4,2,1,False,6,,,,nledger-2-installed-low7ub256
+confirmation,quick/holdout_sql,tps30,6,6,0,4,2,1,False,0,,,,nledger-2-installed-low7ub256
+confirmation,quick/holdout_sql,drafted,6,6,0,4,2,1,False,6,,,,nledger-2-installed-low7ub256
+confirmation,quick/holdout_sql,accepted,6,6,0,4,2,1,False,6,,,,nledger-2-installed-low7ub256
+confirmation,quick/holdout_sql,reason_chars,6,6,0,4,2,1,False,6,,,,nledger-2-installed-low7ub256
+confirmation,quick/holdout_sql,answer_chars,6,6,0,4,2,1,False,6,,,,nledger-2-installed-low7ub256
+confirmation,quick/holdout_sql,startup,6,6,0,4,2,1,False,1,,,,nledger-2-installed-low7ub256
+confirmation,quick/holdout_sql,driver_peak_gib,6,6,0,4,2,1,False,1,,,,nledger-2-installed-low7ub256
+confirmation,quick/holdout_sql,nonreclaim_peak_gib,6,6,0,4,2,1,False,1,,,,nledger-2-installed-low7ub256
+confirmation,quick/holdout_sql,wired_peak_gib,6,6,0,4,2,1,False,1,,,,nledger-2-installed-low7ub256
+confirmation,quick/expression,elapsed,6,6,0,6,0,1,True,6,7.813763332989765,10.880186271009734,20.55784658298944,nsolve-2-installed-low7ub256
+confirmation,quick/expression,ttft,6,6,0,6,0,1,True,6,3.063526624988299,3.1863038954907097,3.4767216249892954,nsolve-2-installed-low7ub256
+confirmation,quick/expression,visible,6,6,0,6,0,1,True,6,7.361230124981375,10.358388042019214,19.812843374995282,nsolve-2-installed-low7ub256
+confirmation,quick/expression,prompt_tokens,6,6,0,6,0,1,True,6,302,315.5,325,nsolve-2-installed-low7ub256
+confirmation,quick/expression,cached,6,6,0,6,0,1,True,6,0,0.0,0,nsolve-2-installed-low7ub256
+confirmation,quick/expression,prompt_tps,6,6,0,6,0,1,True,6,97.8183792608181,102.56834588216805,110.34155538835746,nsolve-2-installed-low7ub256
+confirmation,quick/expression,prefill,6,6,0,6,0,1,True,6,93.47886746641692,97.54986346345933,104.45478011839451,nsolve-2-installed-low7ub256
+confirmation,quick/expression,generated,6,6,0,6,0,1,True,6,180,237.5,520,nsolve-2-installed-low7ub256
+confirmation,quick/expression,retoken_reason,6,6,0,6,0,1,True,6,151,193.0,472,nsolve-2-installed-low7ub256
+confirmation,quick/expression,retoken_answer,6,6,0,6,0,1,True,6,19,28.5,43,nsolve-2-installed-low7ub256
+confirmation,quick/expression,server_tps,6,6,0,6,0,1,True,6,25.414529123235052,29.721282564321996,37.50170747997744,nsolve-2-installed-low7ub256
+confirmation,quick/expression,tps,6,6,0,6,0,1,True,6,25.77023809665395,30.14811275871022,38.73265770266441,nsolve-2-installed-low7ub256
+confirmation,quick/expression,end_to_end,6,6,0,6,0,1,True,6,18.312977451966823,22.34867901809919,25.294478091410276,nsolve-2-installed-low7ub256
+confirmation,quick/expression,tps30,6,6,0,6,0,1,True,0,,,,nsolve-2-installed-low7ub256
+confirmation,quick/expression,drafted,6,6,0,6,0,1,True,6,231,374.5,833,nsolve-2-installed-low7ub256
+confirmation,quick/expression,accepted,6,6,0,6,0,1,True,6,144,185.5,400,nsolve-2-installed-low7ub256
+confirmation,quick/expression,reason_chars,6,6,0,6,0,1,True,6,555,666.5,1342,nsolve-2-installed-low7ub256
+confirmation,quick/expression,answer_chars,6,6,0,6,0,1,True,6,56,67.0,82,nsolve-2-installed-low7ub256
+confirmation,quick/expression,startup,6,6,0,6,0,1,True,1,3.48458620798192,3.48458620798192,3.48458620798192,nsolve-2-installed-low7ub256
+confirmation,quick/expression,driver_peak_gib,6,6,0,6,0,1,True,1,23.272964477539062,23.272964477539062,23.272964477539062,nsolve-2-installed-low7ub256
+confirmation,quick/expression,nonreclaim_peak_gib,6,6,0,6,0,1,True,1,37.373260498046875,37.373260498046875,37.373260498046875,nsolve-2-installed-low7ub256
+confirmation,quick/expression,wired_peak_gib,6,6,0,6,0,1,True,1,26.294662475585938,26.294662475585938,26.294662475585938,nsolve-2-installed-low7ub256
+confirmation,effort/code,elapsed,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/code,ttft,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/code,visible,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/code,prompt_tokens,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/code,cached,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/code,prompt_tps,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/code,prefill,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/code,generated,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/code,retoken_reason,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/code,retoken_answer,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/code,server_tps,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/code,tps,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/code,end_to_end,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/code,tps30,12,6,0,6,0,2,False,0,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/code,drafted,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/code,accepted,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/code,reason_chars,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/code,answer_chars,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/code,startup,12,6,0,6,0,2,False,2,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/code,driver_peak_gib,12,6,0,6,0,2,False,2,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/code,nonreclaim_peak_gib,12,6,0,6,0,2,False,2,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/code,wired_peak_gib,12,6,0,6,0,2,False,2,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/document,elapsed,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/document,ttft,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/document,visible,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/document,prompt_tokens,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/document,cached,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/document,prompt_tps,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/document,prefill,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/document,generated,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/document,retoken_reason,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/document,retoken_answer,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/document,server_tps,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/document,tps,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/document,end_to_end,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/document,tps30,12,6,0,6,0,2,False,0,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/document,drafted,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/document,accepted,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/document,reason_chars,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/document,answer_chars,12,6,0,6,0,2,False,6,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/document,startup,12,6,0,6,0,2,False,2,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/document,driver_peak_gib,12,6,0,6,0,2,False,2,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/document,nonreclaim_peak_gib,12,6,0,6,0,2,False,2,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,effort/document,wired_peak_gib,12,6,0,6,0,2,False,2,,,,nfirst-2-installed-low7 nfirst-4-installed-low7 nsecond-2-installed-low7 nsecond-4-installed-low7
+confirmation,batch/installed:base/code,elapsed,6,6,0,6,0,2,True,6,5.803428624989465,7.742917645489797,10.929548542015254,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/code,ttft,6,6,0,6,0,2,True,6,1.9641242079960648,1.98013666649058,1.9895041669951752,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/code,visible,6,6,0,6,0,2,True,6,5.390849207993597,7.331396082998253,10.654840917006368,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/code,prompt_tokens,6,6,0,6,0,2,True,6,208,208.0,208,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/code,cached,6,6,0,6,0,2,True,6,0,0.0,0,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/code,prompt_tps,6,6,0,6,0,2,True,6,114.12049038891494,114.18053702242935,114.2569617096357,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/code,prefill,6,6,0,6,0,2,True,6,104.54866265203677,105.04325562607094,105.89961630390778,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/code,generated,6,6,0,6,0,2,True,6,165,213.0,298,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/code,retoken_reason,6,6,0,6,0,2,True,6,136,184.0,269,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/code,retoken_answer,6,6,0,6,0,2,True,6,19,19.0,19,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/code,server_tps,6,6,0,6,0,2,True,6,32.702912210849,35.91229351737971,41.211352420890535,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/code,tps,6,6,0,6,0,2,True,6,33.221311611144316,36.791173505738854,42.71607098257401,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/code,end_to_end,6,6,0,6,0,2,True,6,27.265536069896353,27.509010155117473,28.431468819916695,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/code,tps30,6,6,0,6,0,2,True,0,,,,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/code,drafted,6,6,0,6,0,2,True,6,203,301.0,462,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/code,accepted,6,6,0,6,0,2,True,6,135,169.0,231,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/code,reason_chars,6,6,0,6,0,2,True,6,580,802.0,1078,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/code,answer_chars,6,6,0,6,0,2,True,6,60,60.0,60,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/code,startup,6,6,0,6,0,2,True,2,3.5262004169926513,3.5302758334873943,3.5343512499821372,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/code,driver_peak_gib,6,6,0,6,0,2,True,2,23.50927734375,23.51811981201172,23.526962280273438,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/code,nonreclaim_peak_gib,6,6,0,6,0,2,True,2,38.11201477050781,38.14470672607422,38.177398681640625,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/code,wired_peak_gib,6,6,0,6,0,2,True,2,26.583465576171875,26.59820556640625,26.612945556640625,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:ub256/code,elapsed,3,3,0,3,0,1,True,3,5.802218416996766,7.745371666998835,10.91365291600232,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/code,ttft,3,3,0,3,0,1,True,3,1.9648931249976158,1.97940050001489,1.9825063750031404,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/code,visible,3,3,0,3,0,1,True,3,5.391080083005363,7.334371292003198,10.638041916012298,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/code,prompt_tokens,3,3,0,3,0,1,True,3,208,208,208,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/code,cached,3,3,0,3,0,1,True,3,0,0,0,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/code,prompt_tps,3,3,0,3,0,1,True,3,114.13996632870993,114.19617695356445,114.26913898203779,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/code,prefill,3,3,0,3,0,1,True,3,104.9176954095144,105.08232164154516,105.85817485633086,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/code,generated,3,3,0,3,0,1,True,3,165,213,298,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/code,retoken_reason,3,3,0,3,0,1,True,3,136,184,269,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/code,retoken_answer,3,3,0,3,0,1,True,3,19,19,19,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/code,server_tps,3,3,0,3,0,1,True,3,32.72770549032054,35.90234967330555,41.21048253957086,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/code,tps,3,3,0,3,0,1,True,3,33.242848553118144,36.787255862887584,42.73810206863128,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/code,end_to_end,3,3,0,3,0,1,True,3,27.30524804972061,27.500294260576513,28.437398963930104,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/code,tps30,3,3,0,3,0,1,True,0,,,,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/code,drafted,3,3,0,3,0,1,True,3,203,301,462,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/code,accepted,3,3,0,3,0,1,True,3,135,169,231,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/code,reason_chars,3,3,0,3,0,1,True,3,580,802,1078,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/code,answer_chars,3,3,0,3,0,1,True,3,60,60,60,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/code,startup,3,3,0,3,0,1,True,1,3.736926792014856,3.736926792014856,3.736926792014856,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/code,driver_peak_gib,3,3,0,3,0,1,True,1,23.279708862304688,23.279708862304688,23.279708862304688,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/code,nonreclaim_peak_gib,3,3,0,3,0,1,True,1,38.03759765625,38.03759765625,38.03759765625,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/code,wired_peak_gib,3,3,0,3,0,1,True,1,26.359786987304688,26.359786987304688,26.359786987304688,nbatch-2-installed-ub256
+confirmation,batch/installed:base/document,elapsed,6,6,0,6,0,2,True,6,24.3443299169885,25.09260341648769,25.540333040989935,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/document,ttft,6,6,0,6,0,2,True,6,20.05608395897434,20.077395895976224,20.09176620800281,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/document,visible,6,6,0,6,0,2,True,6,24.05042304197559,24.799198728986084,25.245309582998743,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/document,prompt_tokens,6,6,0,6,0,2,True,6,2456,2456.0,2456,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/document,cached,6,6,0,6,0,2,True,6,0,0.0,0,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/document,prompt_tps,6,6,0,6,0,2,True,6,123.22764305106226,123.33379518481095,123.4665837389482,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/document,prefill,6,6,0,6,0,2,True,6,122.23912893341073,122.32662399282842,122.45660743263056,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/document,generated,6,6,0,6,0,2,True,6,165,181.0,188,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/document,retoken_reason,6,6,0,6,0,2,True,6,144,160.0,167,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/document,retoken_answer,6,6,0,6,0,2,True,6,11,11.0,11,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/document,server_tps,6,6,0,6,0,2,True,6,33.34698717103955,34.81857603590698,37.10749770567057,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/document,tps,6,6,0,6,0,2,True,6,34.270032019600656,35.866190163186104,38.4071950726896,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/document,end_to_end,6,6,0,6,0,2,True,6,6.774005122785779,7.213281550822588,7.368052605409167,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/document,tps30,6,6,0,6,0,2,True,0,,,,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/document,drafted,6,6,0,6,0,2,True,6,210,245.0,266,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/document,accepted,6,6,0,6,0,2,True,6,134,145.0,149,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/document,reason_chars,6,6,0,6,0,2,True,6,695,748.0,789,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/document,answer_chars,6,6,0,6,0,2,True,6,69,69.0,69,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/document,startup,6,6,0,6,0,2,True,2,3.5262004169926513,3.5302758334873943,3.5343512499821372,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/document,driver_peak_gib,6,6,0,6,0,2,True,2,23.50927734375,23.51811981201172,23.526962280273438,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/document,nonreclaim_peak_gib,6,6,0,6,0,2,True,2,38.11201477050781,38.14470672607422,38.177398681640625,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:base/document,wired_peak_gib,6,6,0,6,0,2,True,2,26.583465576171875,26.59820556640625,26.612945556640625,nbatch-1-installed-base nbatch-3-installed-base
+confirmation,batch/installed:ub256/document,elapsed,3,3,0,3,0,1,True,3,23.086950958997477,23.806587041995954,24.252856125007384,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/document,ttft,3,3,0,3,0,1,True,3,18.795035916991765,18.799384541984182,18.806509167014156,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/document,visible,3,3,0,3,0,1,True,3,22.79151629199623,23.512250375002623,23.958959957992192,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/document,prompt_tokens,3,3,0,3,0,1,True,3,2456,2456,2456,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/document,cached,3,3,0,3,0,1,True,3,0,0,0,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/document,prompt_tps,3,3,0,3,0,1,True,3,131.74272940788993,131.78262670354934,131.8071326764372,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/document,prefill,3,3,0,3,0,1,True,3,130.59308233064982,130.6425747350972,130.67280162947912,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/document,generated,3,3,0,3,0,1,True,3,165,181,188,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/document,retoken_reason,3,3,0,3,0,1,True,3,144,160,167,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/document,retoken_answer,3,3,0,3,0,1,True,3,11,11,11,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/document,server_tps,3,3,0,3,0,1,True,3,33.367706234283055,34.87415757113117,36.9948956067208,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/document,tps,3,3,0,3,0,1,True,3,34.290084243243484,35.91702359413714,38.31380216573659,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/document,end_to_end,3,3,0,3,0,1,True,3,7.146894377392697,7.602937778552943,7.751664341345395,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/document,tps30,3,3,0,3,0,1,True,0,,,,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/document,drafted,3,3,0,3,0,1,True,3,210,245,266,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/document,accepted,3,3,0,3,0,1,True,3,134,145,149,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/document,reason_chars,3,3,0,3,0,1,True,3,695,748,789,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/document,answer_chars,3,3,0,3,0,1,True,3,69,69,69,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/document,startup,3,3,0,3,0,1,True,1,3.736926792014856,3.736926792014856,3.736926792014856,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/document,driver_peak_gib,3,3,0,3,0,1,True,1,23.279708862304688,23.279708862304688,23.279708862304688,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/document,nonreclaim_peak_gib,3,3,0,3,0,1,True,1,38.03759765625,38.03759765625,38.03759765625,nbatch-2-installed-ub256
+confirmation,batch/installed:ub256/document,wired_peak_gib,3,3,0,3,0,1,True,1,26.359786987304688,26.359786987304688,26.359786987304688,nbatch-2-installed-ub256
+confirmation,edits/installed:base/copy_edit,elapsed,6,6,0,6,0,2,True,6,20.4563158339879,23.059852541511646,27.081192749988986,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/copy_edit,ttft,6,6,0,6,0,2,True,6,3.128014958987478,4.705524500008323,5.5046884159964975,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/copy_edit,visible,6,6,0,6,0,2,True,6,15.78693483301322,17.628989624994574,19.692331333004404,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/copy_edit,prompt_tokens,6,6,0,6,0,2,True,6,357,534.0,560,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/copy_edit,cached,6,6,0,6,0,2,True,6,0,0.0,0,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/copy_edit,prompt_tps,6,6,0,6,0,2,True,6,104.8058537063748,113.55253038930546,122.96180447138859,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/copy_edit,prefill,6,6,0,6,0,2,True,6,101.73146192482992,109.90945851853694,118.79561162072717,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/copy_edit,generated,6,6,0,6,0,2,True,6,724,837.0,903,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/copy_edit,retoken_reason,6,6,0,6,0,2,True,6,479,519.0,541,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/copy_edit,retoken_answer,6,6,0,6,0,2,True,6,173,348.0,374,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/copy_edit,server_tps,6,6,0,6,0,2,True,6,38.227807488779895,42.656403105601605,47.407369770509206,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/copy_edit,tps,6,6,0,6,0,2,True,6,38.538812388652296,42.97787843672694,47.789421971498385,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/copy_edit,end_to_end,6,6,0,6,0,2,True,6,32.511908502026714,35.242723190868375,38.06530639690029,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/copy_edit,tps30,6,6,0,6,0,2,True,0,,,,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/copy_edit,drafted,6,6,0,6,0,2,True,6,882,882.0,980,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/copy_edit,accepted,6,6,0,6,0,2,True,6,597,710.0,762,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/copy_edit,reason_chars,6,6,0,6,0,2,True,6,2235,2288.0,2712,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/copy_edit,answer_chars,6,6,0,6,0,2,True,6,850,1529.0,1576,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/copy_edit,startup,6,6,0,6,0,2,True,2,3.32002616598038,3.3520693329919595,3.384112500003539,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/copy_edit,driver_peak_gib,6,6,0,6,0,2,True,2,23.506591796875,23.51274871826172,23.518905639648438,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/copy_edit,nonreclaim_peak_gib,6,6,0,6,0,2,True,2,38.1689453125,38.362388610839844,38.55583190917969,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/copy_edit,wired_peak_gib,6,6,0,6,0,2,True,2,26.525466918945312,26.529380798339844,26.533294677734375,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:edit7/copy_edit,elapsed,3,3,0,3,0,1,True,3,20.131977749988437,20.734920249989955,24.77334625000367,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/copy_edit,ttft,3,3,0,3,0,1,True,3,3.2200087499804795,4.664090750011383,5.333371666027233,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/copy_edit,visible,3,3,0,3,0,1,True,3,15.042562874994474,16.60593724998762,18.279688333015656,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/copy_edit,prompt_tokens,3,3,0,3,0,1,True,3,357,534,560,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/copy_edit,cached,3,3,0,3,0,1,True,3,0,0,0,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/copy_edit,prompt_tps,3,3,0,3,0,1,True,3,108.25556974906357,116.32953910041097,118.6269398225972,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/copy_edit,prefill,3,3,0,3,0,1,True,3,104.99924533051295,110.86926394288966,114.49176884019609,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/copy_edit,generated,3,3,0,3,0,1,True,3,724,837,903,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/copy_edit,retoken_reason,3,3,0,3,0,1,True,3,479,519,541,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/copy_edit,retoken_answer,3,3,0,3,0,1,True,3,173,348,374,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/copy_edit,server_tps,3,3,0,3,0,1,True,3,42.39603135617516,46.04266603370762,51.550946610423516,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/copy_edit,tps,3,3,0,3,0,1,True,3,42.75078791828792,46.399237617495714,52.01971684169225,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/copy_edit,end_to_end,3,3,0,3,0,1,True,3,35.962686279067434,36.45046538676083,40.36668527820383,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/copy_edit,tps30,3,3,0,3,0,1,True,0,,,,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/copy_edit,drafted,3,3,0,3,0,1,True,3,1080,1083,1267,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/copy_edit,accepted,3,3,0,3,0,1,True,3,642,779,835,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/copy_edit,reason_chars,3,3,0,3,0,1,True,3,2235,2288,2712,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/copy_edit,answer_chars,3,3,0,3,0,1,True,3,850,1529,1576,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/copy_edit,startup,3,3,0,3,0,1,True,1,3.578821915987646,3.578821915987646,3.578821915987646,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/copy_edit,driver_peak_gib,3,3,0,3,0,1,True,1,23.518112182617188,23.518112182617188,23.518112182617188,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/copy_edit,nonreclaim_peak_gib,3,3,0,3,0,1,True,1,38.229095458984375,38.229095458984375,38.229095458984375,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/copy_edit,wired_peak_gib,3,3,0,3,0,1,True,1,26.5400390625,26.5400390625,26.5400390625,nedit-2-installed-edit7
+confirmation,edits/installed:base/sql,elapsed,6,6,0,2,4,2,False,6,,,,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/sql,ttft,6,6,0,2,4,2,False,6,,,,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/sql,visible,6,6,0,2,4,2,False,6,,,,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/sql,prompt_tokens,6,6,0,2,4,2,False,6,,,,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/sql,cached,6,6,0,2,4,2,False,6,,,,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/sql,prompt_tps,6,6,0,2,4,2,False,6,,,,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/sql,prefill,6,6,0,2,4,2,False,6,,,,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/sql,generated,6,6,0,2,4,2,False,6,,,,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/sql,retoken_reason,6,6,0,2,4,2,False,6,,,,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/sql,retoken_answer,6,6,0,2,4,2,False,6,,,,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/sql,server_tps,6,6,0,2,4,2,False,6,,,,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/sql,tps,6,6,0,2,4,2,False,6,,,,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/sql,end_to_end,6,6,0,2,4,2,False,6,,,,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/sql,tps30,6,6,0,2,4,2,False,0,,,,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/sql,drafted,6,6,0,2,4,2,False,6,,,,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/sql,accepted,6,6,0,2,4,2,False,6,,,,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/sql,reason_chars,6,6,0,2,4,2,False,6,,,,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/sql,answer_chars,6,6,0,2,4,2,False,6,,,,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/sql,startup,6,6,0,2,4,2,False,2,,,,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/sql,driver_peak_gib,6,6,0,2,4,2,False,2,,,,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/sql,nonreclaim_peak_gib,6,6,0,2,4,2,False,2,,,,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:base/sql,wired_peak_gib,6,6,0,2,4,2,False,2,,,,nedit-1-installed-base nedit-3-installed-base
+confirmation,edits/installed:edit7/sql,elapsed,3,3,0,1,2,1,False,3,,,,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/sql,ttft,3,3,0,1,2,1,False,3,,,,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/sql,visible,3,3,0,1,2,1,False,3,,,,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/sql,prompt_tokens,3,3,0,1,2,1,False,3,,,,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/sql,cached,3,3,0,1,2,1,False,3,,,,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/sql,prompt_tps,3,3,0,1,2,1,False,3,,,,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/sql,prefill,3,3,0,1,2,1,False,3,,,,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/sql,generated,3,3,0,1,2,1,False,3,,,,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/sql,retoken_reason,3,3,0,1,2,1,False,3,,,,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/sql,retoken_answer,3,3,0,1,2,1,False,3,,,,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/sql,server_tps,3,3,0,1,2,1,False,3,,,,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/sql,tps,3,3,0,1,2,1,False,3,,,,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/sql,end_to_end,3,3,0,1,2,1,False,3,,,,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/sql,tps30,3,3,0,1,2,1,False,0,,,,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/sql,drafted,3,3,0,1,2,1,False,3,,,,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/sql,accepted,3,3,0,1,2,1,False,3,,,,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/sql,reason_chars,3,3,0,1,2,1,False,3,,,,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/sql,answer_chars,3,3,0,1,2,1,False,3,,,,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/sql,startup,3,3,0,1,2,1,False,1,,,,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/sql,driver_peak_gib,3,3,0,1,2,1,False,1,,,,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/sql,nonreclaim_peak_gib,3,3,0,1,2,1,False,1,,,,nedit-2-installed-edit7
+confirmation,edits/installed:edit7/sql,wired_peak_gib,3,3,0,1,2,1,False,1,,,,nedit-2-installed-edit7
+confirmation,reuse/installed:base/reference_fresh,elapsed,3,3,0,3,0,1,True,3,103.78519916700316,105.97716366700479,106.12714291698649,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_fresh,ttft,3,3,0,3,0,1,True,3,98.81671816698508,99.08141616699868,99.08553629199741,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_fresh,visible,3,3,0,3,0,1,True,3,103.46547925000777,105.81745254198904,105.96731687500142,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_fresh,prompt_tokens,3,3,0,3,0,1,True,3,11830,11841,11850,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_fresh,cached,3,3,0,3,0,1,True,3,0,0,0,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_fresh,prompt_tps,3,3,0,3,0,1,True,3,119.73701540750756,119.83486088735056,119.94566410720398,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_fresh,prefill,3,3,0,3,0,1,True,3,119.50280982590121,119.59861352836529,119.71658459663796,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_fresh,generated,3,3,0,3,0,1,True,3,129,162,229,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_fresh,retoken_reason,3,3,0,3,0,1,True,3,109,144,214,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_fresh,retoken_answer,3,3,0,3,0,1,True,3,5,8,10,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_fresh,server_tps,3,3,0,3,0,1,True,3,22.824479750716986,24.94819837949757,31.623908507039445,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_fresh,tps,3,3,0,3,0,1,True,3,23.361680955628817,25.762401023478684,32.360040076830195,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_fresh,end_to_end,3,3,0,3,0,1,True,3,1.2429517988631802,1.528631210673149,2.1577891734928327,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_fresh,tps30,3,3,0,3,0,1,True,0,,,,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_fresh,drafted,3,3,0,3,0,1,True,3,224,308,315,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_fresh,accepted,3,3,0,3,0,1,True,3,96,117,183,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_fresh,reason_chars,3,3,0,3,0,1,True,3,579,768,1026,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_fresh,answer_chars,3,3,0,3,0,1,True,3,7,51,52,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_fresh,startup,3,3,0,3,0,1,True,1,3.365867792017525,3.365867792017525,3.365867792017525,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_fresh,driver_peak_gib,3,3,0,3,0,1,True,1,23.51324462890625,23.51324462890625,23.51324462890625,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_fresh,nonreclaim_peak_gib,3,3,0,3,0,1,True,1,38.0963134765625,38.0963134765625,38.0963134765625,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_fresh,wired_peak_gib,3,3,0,3,0,1,True,1,26.5267333984375,26.5267333984375,26.5267333984375,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_reuse,elapsed,3,3,0,3,0,1,True,3,5.5303237909975,7.550667167000938,7.9143762919993605,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_reuse,ttft,3,3,0,3,0,1,True,3,0.5630512909847312,0.6652386249916162,0.8655824169982225,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_reuse,visible,3,3,0,3,0,1,True,3,5.209518082992872,7.390690624975832,7.754672374983784,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_reuse,prompt_tokens,3,3,0,3,0,1,True,3,11830,11841,11850,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_reuse,cached,3,3,0,3,0,1,True,3,11809,11809,11811,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_reuse,prompt_tps,3,3,0,3,0,1,True,3,51.00931322671492,60.730484036770086,67.37154141876044,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_reuse,prefill,3,3,0,3,0,1,True,0,,,,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_reuse,generated,3,3,0,3,0,1,True,3,129,162,229,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_reuse,retoken_reason,3,3,0,3,0,1,True,3,109,144,214,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_reuse,retoken_answer,3,3,0,3,0,1,True,3,5,8,10,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_reuse,server_tps,3,3,0,3,0,1,True,3,22.843405194051183,24.950445102295852,31.61480521328138,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_reuse,tps,3,3,0,3,0,1,True,3,23.38271307554905,25.768668821706676,32.345959329100566,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_reuse,end_to_end,3,3,0,3,0,1,True,3,21.455057734235297,23.325939831948318,28.93468689775289,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_reuse,tps30,3,3,0,3,0,1,True,0,,,,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_reuse,drafted,3,3,0,3,0,1,True,3,224,308,315,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_reuse,accepted,3,3,0,3,0,1,True,3,96,117,183,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_reuse,reason_chars,3,3,0,3,0,1,True,3,579,768,1026,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_reuse,answer_chars,3,3,0,3,0,1,True,3,7,51,52,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_reuse,startup,3,3,0,3,0,1,True,1,3.365867792017525,3.365867792017525,3.365867792017525,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_reuse,driver_peak_gib,3,3,0,3,0,1,True,1,23.51324462890625,23.51324462890625,23.51324462890625,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_reuse,nonreclaim_peak_gib,3,3,0,3,0,1,True,1,38.0963134765625,38.0963134765625,38.0963134765625,nreuse-1-installed-base
+confirmation,reuse/installed:base/reference_reuse,wired_peak_gib,3,3,0,3,0,1,True,1,26.5267333984375,26.5267333984375,26.5267333984375,nreuse-1-installed-base
+confirmation,reading/installed:base/reference_fresh,elapsed,6,6,0,6,0,2,True,6,104.63400175000424,106.86796054200386,110.27450179200969,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/reference_fresh,ttft,6,6,0,6,0,2,True,6,98.93178766698111,100.12152579201211,105.12631091699586,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/reference_fresh,visible,6,6,0,6,0,2,True,6,104.31451554200612,106.70782056250027,109.9360798340058,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/reference_fresh,prompt_tokens,6,6,0,6,0,2,True,6,11830,11841.0,11850,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/reference_fresh,cached,6,6,0,6,0,2,True,6,0,0.0,0,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/reference_fresh,prompt_tps,6,6,0,6,0,2,True,6,112.74416056011222,118.48606546922935,119.91767091344282,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/reference_fresh,prefill,6,6,0,6,0,2,True,6,112.53129589357096,118.25829078743008,119.68852761317264,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/reference_fresh,generated,6,6,0,6,0,2,True,6,129,162.0,229,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/reference_fresh,retoken_reason,6,6,0,6,0,2,True,6,109,144.0,214,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/reference_fresh,retoken_answer,6,6,0,6,0,2,True,6,5,8.0,10,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/reference_fresh,server_tps,6,6,0,6,0,2,True,6,22.354625165004208,24.501515064484988,31.599386306655415,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/reference_fresh,tps,6,6,0,6,0,2,True,6,22.89253332104194,25.311564828071198,32.33134619276998,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/reference_fresh,end_to_end,6,6,0,6,0,2,True,6,1.169808050852125,1.502018028383941,2.158220105512246,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/reference_fresh,tps30,6,6,0,6,0,2,True,0,,,,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/reference_fresh,drafted,6,6,0,6,0,2,True,6,224,308.0,315,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/reference_fresh,accepted,6,6,0,6,0,2,True,6,96,117.0,183,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/reference_fresh,reason_chars,6,6,0,6,0,2,True,6,579,768.0,1026,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/reference_fresh,answer_chars,6,6,0,6,0,2,True,6,7,51.0,52,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/reference_fresh,startup,6,6,0,6,0,2,True,2,3.2676350830006413,3.2749747290072264,3.2823143750138115,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/reference_fresh,driver_peak_gib,6,6,0,6,0,2,True,2,23.507110595703125,23.50818634033203,23.509262084960938,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/reference_fresh,nonreclaim_peak_gib,6,6,0,6,0,2,True,2,37.943756103515625,38.21916198730469,38.49456787109375,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/reference_fresh,wired_peak_gib,6,6,0,6,0,2,True,2,26.522506713867188,26.56682586669922,26.61114501953125,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:ub256/reference_fresh,elapsed,3,3,0,3,0,1,True,3,100.5950767500035,102.68770258300356,102.85188033399754,nread-2-installed-ub256
+confirmation,reading/installed:ub256/reference_fresh,ttft,3,3,0,3,0,1,True,3,95.63319112500176,95.63725150001119,95.80895783400047,nread-2-installed-ub256
+confirmation,reading/installed:ub256/reference_fresh,visible,3,3,0,3,0,1,True,3,100.27604154200526,102.52745220798533,102.69217162500718,nread-2-installed-ub256
+confirmation,reading/installed:ub256/reference_fresh,prompt_tokens,3,3,0,3,0,1,True,3,11830,11841,11850,nread-2-installed-ub256
+confirmation,reading/installed:ub256/reference_fresh,cached,3,3,0,3,0,1,True,3,0,0,0,nread-2-installed-ub256
+confirmation,reading/installed:ub256/reference_fresh,prompt_tps,3,3,0,3,0,1,True,3,123.83608356949621,123.94129201683138,124.16432172478305,nread-2-installed-ub256
+confirmation,reading/installed:ub256/reference_fresh,prefill,3,3,0,3,0,1,True,3,123.58969628409727,123.69657026371796,123.91095456085861,nread-2-installed-ub256
+confirmation,reading/installed:ub256/reference_fresh,generated,3,3,0,3,0,1,True,3,129,162,229,nread-2-installed-ub256
+confirmation,reading/installed:ub256/reference_fresh,retoken_reason,3,3,0,3,0,1,True,3,109,144,214,nread-2-installed-ub256
+confirmation,reading/installed:ub256/reference_fresh,retoken_answer,3,3,0,3,0,1,True,3,5,8,10,nread-2-installed-ub256
+confirmation,reading/installed:ub256/reference_fresh,server_tps,3,3,0,3,0,1,True,3,22.344976176230528,24.999194361900447,31.589824418768014,nread-2-installed-ub256
+confirmation,reading/installed:ub256/reference_fresh,tps,3,3,0,3,0,1,True,3,22.859828430607728,25.817771612704284,32.31974338086643,nread-2-installed-ub256
+confirmation,reading/installed:ub256/reference_fresh,end_to_end,3,3,0,3,0,1,True,3,1.282368920703622,1.575080586508744,2.2300625512085723,nread-2-installed-ub256
+confirmation,reading/installed:ub256/reference_fresh,tps30,3,3,0,3,0,1,True,0,,,,nread-2-installed-ub256
+confirmation,reading/installed:ub256/reference_fresh,drafted,3,3,0,3,0,1,True,3,224,315,315,nread-2-installed-ub256
+confirmation,reading/installed:ub256/reference_fresh,accepted,3,3,0,3,0,1,True,3,96,116,183,nread-2-installed-ub256
+confirmation,reading/installed:ub256/reference_fresh,reason_chars,3,3,0,3,0,1,True,3,579,768,1026,nread-2-installed-ub256
+confirmation,reading/installed:ub256/reference_fresh,answer_chars,3,3,0,3,0,1,True,3,7,51,52,nread-2-installed-ub256
+confirmation,reading/installed:ub256/reference_fresh,startup,3,3,0,3,0,1,True,1,3.4799914579780307,3.4799914579780307,3.4799914579780307,nread-2-installed-ub256
+confirmation,reading/installed:ub256/reference_fresh,driver_peak_gib,3,3,0,3,0,1,True,1,23.2664794921875,23.2664794921875,23.2664794921875,nread-2-installed-ub256
+confirmation,reading/installed:ub256/reference_fresh,nonreclaim_peak_gib,3,3,0,3,0,1,True,1,37.93244934082031,37.93244934082031,37.93244934082031,nread-2-installed-ub256
+confirmation,reading/installed:ub256/reference_fresh,wired_peak_gib,3,3,0,3,0,1,True,1,26.279541015625,26.279541015625,26.279541015625,nread-2-installed-ub256
+confirmation,reading/installed:base/code,elapsed,6,6,0,6,0,2,True,6,8.413339624996297,9.104929562483449,10.484974124992732,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/code,ttft,6,6,0,6,0,2,True,6,1.9658959170046728,1.966253478996805,1.9704588750028051,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/code,visible,6,6,0,6,0,2,True,6,8.001851000008173,8.693578811988118,10.071300292009255,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/code,prompt_tokens,6,6,0,6,0,2,True,6,208,208.0,208,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/code,cached,6,6,0,6,0,2,True,6,0,0.0,0,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/code,prompt_tps,6,6,0,6,0,2,True,6,114.01039796754542,114.22712610687508,114.27008063182564,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/code,prefill,6,6,0,6,0,2,True,6,105.5591682925653,105.78493823240973,105.80417722059168,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/code,generated,6,6,0,6,0,2,True,6,222,237.0,260,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/code,retoken_reason,6,6,0,6,0,2,True,6,193,208.0,231,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/code,retoken_answer,6,6,0,6,0,2,True,6,19,19.0,19,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/code,server_tps,6,6,0,6,0,2,True,6,29.911734974174855,32.42478850714595,33.54781672023185,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/code,tps,6,6,0,6,0,2,True,6,30.40869774197775,33.0593582073862,34.27744050651204,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/code,end_to_end,6,6,0,6,0,2,True,6,24.797390713654263,26.029859269507455,26.386668064656632,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/code,tps30,6,6,0,6,0,2,True,0,,,,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/code,drafted,6,6,0,6,0,2,True,6,336,371.0,441,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/code,accepted,6,6,0,6,0,2,True,6,173,183.0,196,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/code,reason_chars,6,6,0,6,0,2,True,6,826,907.0,1038,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/code,answer_chars,6,6,0,6,0,2,True,6,60,60.0,60,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/code,startup,6,6,0,6,0,2,True,2,3.2676350830006413,3.2749747290072264,3.2823143750138115,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/code,driver_peak_gib,6,6,0,6,0,2,True,2,23.507110595703125,23.50818634033203,23.509262084960938,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/code,nonreclaim_peak_gib,6,6,0,6,0,2,True,2,37.943756103515625,38.21916198730469,38.49456787109375,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:base/code,wired_peak_gib,6,6,0,6,0,2,True,2,26.522506713867188,26.56682586669922,26.61114501953125,nread-1-installed-base nread-3-installed-base
+confirmation,reading/installed:ub256/code,elapsed,3,3,0,3,0,1,True,3,8.425131750002038,9.106055375013966,10.481969082989963,nread-2-installed-ub256
+confirmation,reading/installed:ub256/code,ttft,3,3,0,3,0,1,True,3,1.966626040986739,1.9681793340132572,1.968376625009114,nread-2-installed-ub256
+confirmation,reading/installed:ub256/code,visible,3,3,0,3,0,1,True,3,8.014277832990047,8.695008875016356,10.069065540999873,nread-2-installed-ub256
+confirmation,reading/installed:ub256/code,prompt_tokens,3,3,0,3,0,1,True,3,208,208,208,nread-2-installed-ub256
+confirmation,reading/installed:ub256/code,cached,3,3,0,3,0,1,True,3,0,0,0,nread-2-installed-ub256
+confirmation,reading/installed:ub256/code,prompt_tps,3,3,0,3,0,1,True,3,114.12950736107888,114.21084970126724,114.28627943764558,nread-2-installed-ub256
+confirmation,reading/installed:ub256/code,prefill,3,3,0,3,0,1,True,3,105.67083420787773,105.68142668985008,105.76489666313869,nread-2-installed-ub256
+confirmation,reading/installed:ub256/code,generated,3,3,0,3,0,1,True,3,222,237,260,nread-2-installed-ub256
+confirmation,reading/installed:ub256/code,retoken_reason,3,3,0,3,0,1,True,3,193,208,231,nread-2-installed-ub256
+confirmation,reading/installed:ub256/code,retoken_answer,3,3,0,3,0,1,True,3,19,19,19,nread-2-installed-ub256
+confirmation,reading/installed:ub256/code,server_tps,3,3,0,3,0,1,True,3,29.921749426490173,32.42762250839752,33.48408748286024,nread-2-installed-ub256
+confirmation,reading/installed:ub256/code,tps,3,3,0,3,0,1,True,3,30.421940124372185,33.06305666340957,34.21844153385365,nread-2-installed-ub256
+confirmation,reading/installed:ub256/code,end_to_end,3,3,0,3,0,1,True,3,24.804499797840986,26.02663724737524,26.34973631123885,nread-2-installed-ub256
+confirmation,reading/installed:ub256/code,tps30,3,3,0,3,0,1,True,0,,,,nread-2-installed-ub256
+confirmation,reading/installed:ub256/code,drafted,3,3,0,3,0,1,True,3,336,371,441,nread-2-installed-ub256
+confirmation,reading/installed:ub256/code,accepted,3,3,0,3,0,1,True,3,173,183,196,nread-2-installed-ub256
+confirmation,reading/installed:ub256/code,reason_chars,3,3,0,3,0,1,True,3,826,907,1038,nread-2-installed-ub256
+confirmation,reading/installed:ub256/code,answer_chars,3,3,0,3,0,1,True,3,60,60,60,nread-2-installed-ub256
+confirmation,reading/installed:ub256/code,startup,3,3,0,3,0,1,True,1,3.4799914579780307,3.4799914579780307,3.4799914579780307,nread-2-installed-ub256
+confirmation,reading/installed:ub256/code,driver_peak_gib,3,3,0,3,0,1,True,1,23.2664794921875,23.2664794921875,23.2664794921875,nread-2-installed-ub256
+confirmation,reading/installed:ub256/code,nonreclaim_peak_gib,3,3,0,3,0,1,True,1,37.93244934082031,37.93244934082031,37.93244934082031,nread-2-installed-ub256
+confirmation,reading/installed:ub256/code,wired_peak_gib,3,3,0,3,0,1,True,1,26.279541015625,26.279541015625,26.279541015625,nread-2-installed-ub256
+confirmation,separate/installed:low7ub256/reference_fresh,elapsed,3,3,0,3,0,1,True,3,94.78024137500324,96.36664062499767,97.48713541700272,nquickread-1-installed-low7ub256
+confirmation,separate/installed:low7ub256/reference_fresh,ttft,3,3,0,3,0,1,True,3,92.38150712498464,93.64189916700707,95.08682391699404,nquickread-1-installed-low7ub256
+confirmation,separate/installed:low7ub256/reference_fresh,visible,3,3,0,3,0,1,True,3,94.61982412499492,96.20668612499139,97.1674482919916,nquickread-1-installed-low7ub256
+confirmation,separate/installed:low7ub256/reference_fresh,prompt_tokens,3,3,0,3,0,1,True,3,11830,11841,11850,nquickread-1-installed-low7ub256
+confirmation,separate/installed:low7ub256/reference_fresh,cached,3,3,0,3,0,1,True,3,0,0,0,nquickread-1-installed-low7ub256
+confirmation,separate/installed:low7ub256/reference_fresh,prompt_tps,3,3,0,3,0,1,True,3,124.65987375379511,126.70580403965626,128.542042419373,nquickread-1-installed-low7ub256
+confirmation,separate/installed:low7ub256/reference_fresh,prefill,3,3,0,3,0,1,True,3,124.41261062970185,126.44980618005182,128.27242560535322,nquickread-1-installed-low7ub256
+confirmation,separate/installed:low7ub256/reference_fresh,generated,3,3,0,3,0,1,True,3,65,85,93,nquickread-1-installed-low7ub256
+confirmation,separate/installed:low7ub256/reference_fresh,retoken_reason,3,3,0,3,0,1,True,3,50,65,75,nquickread-1-installed-low7ub256
+confirmation,separate/installed:low7ub256/reference_fresh,retoken_answer,3,3,0,3,0,1,True,3,5,8,10,nquickread-1-installed-low7ub256
+confirmation,separate/installed:low7ub256/reference_fresh,server_tps,3,3,0,3,0,1,True,3,24.995049808494958,31.867067221846398,32.785362428521076,nquickread-1-installed-low7ub256
+confirmation,separate/installed:low7ub256/reference_fresh,tps,3,3,0,3,0,1,True,3,26.68073797649889,33.76467140770362,34.995457881069235,nquickread-1-installed-low7ub256
+confirmation,separate/installed:low7ub256/reference_fresh,end_to_end,3,3,0,3,0,1,True,3,0.6857969451968784,0.8719099154612677,0.9650642524927412,nquickread-1-installed-low7ub256
+confirmation,separate/installed:low7ub256/reference_fresh,tps30,3,3,0,3,0,1,True,0,,,,nquickread-1-installed-low7ub256
+confirmation,separate/installed:low7ub256/reference_fresh,drafted,3,3,0,3,0,1,True,3,112,112,126,nquickread-1-installed-low7ub256
+confirmation,separate/installed:low7ub256/reference_fresh,accepted,3,3,0,3,0,1,True,3,48,68,75,nquickread-1-installed-low7ub256
+confirmation,separate/installed:low7ub256/reference_fresh,reason_chars,3,3,0,3,0,1,True,3,202,341,386,nquickread-1-installed-low7ub256
+confirmation,separate/installed:low7ub256/reference_fresh,answer_chars,3,3,0,3,0,1,True,3,7,51,52,nquickread-1-installed-low7ub256
+confirmation,separate/installed:low7ub256/reference_fresh,startup,3,3,0,3,0,1,True,1,3.328273666993482,3.328273666993482,3.328273666993482,nquickread-1-installed-low7ub256
+confirmation,separate/installed:low7ub256/reference_fresh,driver_peak_gib,3,3,0,3,0,1,True,1,23.236968994140625,23.236968994140625,23.236968994140625,nquickread-1-installed-low7ub256
+confirmation,separate/installed:low7ub256/reference_fresh,nonreclaim_peak_gib,3,3,0,3,0,1,True,1,38.286834716796875,38.286834716796875,38.286834716796875,nquickread-1-installed-low7ub256
+confirmation,separate/installed:low7ub256/reference_fresh,wired_peak_gib,3,3,0,3,0,1,True,1,26.236709594726562,26.236709594726562,26.236709594726562,nquickread-1-installed-low7ub256
+confirmation,feature/installed:low7ub256/speed,elapsed,1,1,0,1,0,1,True,1,67.44827129199984,67.44827129199984,67.44827129199984,ngates-1-installed-low7ub256
+confirmation,feature/installed:low7ub256/speed,ttft,1,1,0,1,0,1,True,1,2.201360000006389,2.201360000006389,2.201360000006389,ngates-1-installed-low7ub256
+confirmation,feature/installed:low7ub256/speed,visible,1,1,0,1,0,1,True,1,11.131531500024721,11.131531500024721,11.131531500024721,ngates-1-installed-low7ub256
+confirmation,feature/installed:low7ub256/speed,prompt_tokens,1,1,0,1,0,1,True,1,243,243,243,ngates-1-installed-low7ub256
+confirmation,feature/installed:low7ub256/speed,cached,1,1,0,1,0,1,True,1,0,0,0,ngates-1-installed-low7ub256
+confirmation,feature/installed:low7ub256/speed,prompt_tps,1,1,0,1,0,1,True,1,118.48497215603155,118.48497215603155,118.48497215603155,ngates-1-installed-low7ub256
+confirmation,feature/installed:low7ub256/speed,prefill,1,1,0,1,0,1,True,1,110.3863066464798,110.3863066464798,110.3863066464798,ngates-1-installed-low7ub256
+confirmation,feature/installed:low7ub256/speed,generated,1,1,0,1,0,1,True,1,2678,2678,2678,ngates-1-installed-low7ub256
+confirmation,feature/installed:low7ub256/speed,retoken_reason,1,1,0,1,0,1,True,1,198,198,198,ngates-1-installed-low7ub256
+confirmation,feature/installed:low7ub256/speed,retoken_answer,1,1,0,1,0,1,True,1,2470,2470,2470,ngates-1-installed-low7ub256
+confirmation,feature/installed:low7ub256/speed,server_tps,1,1,0,1,0,1,True,1,40.93797667147029,40.93797667147029,40.93797667147029,ngates-1-installed-low7ub256
+confirmation,feature/installed:low7ub256/speed,tps,1,1,0,1,0,1,True,1,41.02876208223666,41.02876208223666,41.02876208223666,ngates-1-installed-low7ub256
+confirmation,feature/installed:low7ub256/speed,end_to_end,1,1,0,1,0,1,True,1,39.70450166774908,39.70450166774908,39.70450166774908,ngates-1-installed-low7ub256
+confirmation,feature/installed:low7ub256/speed,tps30,1,1,0,1,0,1,True,1,37.8,37.8,37.8,ngates-1-installed-low7ub256
+confirmation,feature/installed:low7ub256/speed,drafted,1,1,0,1,0,1,True,1,3213,3213,3213,ngates-1-installed-low7ub256
+confirmation,feature/installed:low7ub256/speed,accepted,1,1,0,1,0,1,True,1,2218,2218,2218,ngates-1-installed-low7ub256
+confirmation,feature/installed:low7ub256/speed,reason_chars,1,1,0,1,0,1,True,1,958,958,958,ngates-1-installed-low7ub256
+confirmation,feature/installed:low7ub256/speed,answer_chars,1,1,0,1,0,1,True,1,8730,8730,8730,ngates-1-installed-low7ub256
+confirmation,feature/installed:low7ub256/speed,startup,1,1,0,1,0,1,True,1,3.6545421249757055,3.6545421249757055,3.6545421249757055,ngates-1-installed-low7ub256
+confirmation,feature/installed:low7ub256/speed,driver_peak_gib,1,1,0,1,0,1,True,1,23.277816772460938,23.277816772460938,23.277816772460938,ngates-1-installed-low7ub256
+confirmation,feature/installed:low7ub256/speed,nonreclaim_peak_gib,1,1,0,1,0,1,True,1,37.934295654296875,37.934295654296875,37.934295654296875,ngates-1-installed-low7ub256
+confirmation,feature/installed:low7ub256/speed,wired_peak_gib,1,1,0,1,0,1,True,1,26.31243896484375,26.31243896484375,26.31243896484375,ngates-1-installed-low7ub256
+confirmation,feature/clean:low7ub256/speed,elapsed,1,1,0,1,0,1,True,1,67.41744533300516,67.41744533300516,67.41744533300516,ngates-2-clean-low7ub256
+confirmation,feature/clean:low7ub256/speed,ttft,1,1,0,1,0,1,True,1,2.198058125009993,2.198058125009993,2.198058125009993,ngates-2-clean-low7ub256
+confirmation,feature/clean:low7ub256/speed,visible,1,1,0,1,0,1,True,1,11.122728125017602,11.122728125017602,11.122728125017602,ngates-2-clean-low7ub256
+confirmation,feature/clean:low7ub256/speed,prompt_tokens,1,1,0,1,0,1,True,1,243,243,243,ngates-2-clean-low7ub256
+confirmation,feature/clean:low7ub256/speed,cached,1,1,0,1,0,1,True,1,0,0,0,ngates-2-clean-low7ub256
+confirmation,feature/clean:low7ub256/speed,prompt_tps,1,1,0,1,0,1,True,1,118.44893315531874,118.44893315531874,118.44893315531874,ngates-2-clean-low7ub256
+confirmation,feature/clean:low7ub256/speed,prefill,1,1,0,1,0,1,True,1,110.552126549836,110.552126549836,110.552126549836,ngates-2-clean-low7ub256
+confirmation,feature/clean:low7ub256/speed,generated,1,1,0,1,0,1,True,1,2678,2678,2678,ngates-2-clean-low7ub256
+confirmation,feature/clean:low7ub256/speed,retoken_reason,1,1,0,1,0,1,True,1,198,198,198,ngates-2-clean-low7ub256
+confirmation,feature/clean:low7ub256/speed,retoken_answer,1,1,0,1,0,1,True,1,2470,2470,2470,ngates-2-clean-low7ub256
+confirmation,feature/clean:low7ub256/speed,server_tps,1,1,0,1,0,1,True,1,40.95782058984371,40.95782058984371,40.95782058984371,ngates-2-clean-low7ub256
+confirmation,feature/clean:low7ub256/speed,tps,1,1,0,1,0,1,True,1,41.04607716510145,41.04607716510145,41.04607716510145,ngates-2-clean-low7ub256
+confirmation,feature/clean:low7ub256/speed,end_to_end,1,1,0,1,0,1,True,1,39.72265615779641,39.72265615779641,39.72265615779641,ngates-2-clean-low7ub256
+confirmation,feature/clean:low7ub256/speed,tps30,1,1,0,1,0,1,True,1,38.06666666666667,38.06666666666667,38.06666666666667,ngates-2-clean-low7ub256
+confirmation,feature/clean:low7ub256/speed,drafted,1,1,0,1,0,1,True,1,3213,3213,3213,ngates-2-clean-low7ub256
+confirmation,feature/clean:low7ub256/speed,accepted,1,1,0,1,0,1,True,1,2218,2218,2218,ngates-2-clean-low7ub256
+confirmation,feature/clean:low7ub256/speed,reason_chars,1,1,0,1,0,1,True,1,958,958,958,ngates-2-clean-low7ub256
+confirmation,feature/clean:low7ub256/speed,answer_chars,1,1,0,1,0,1,True,1,8730,8730,8730,ngates-2-clean-low7ub256
+confirmation,feature/clean:low7ub256/speed,startup,1,1,0,1,0,1,True,1,3.604744459007634,3.604744459007634,3.604744459007634,ngates-2-clean-low7ub256
+confirmation,feature/clean:low7ub256/speed,driver_peak_gib,1,1,0,1,0,1,True,1,23.280258178710938,23.280258178710938,23.280258178710938,ngates-2-clean-low7ub256
+confirmation,feature/clean:low7ub256/speed,nonreclaim_peak_gib,1,1,0,1,0,1,True,1,37.765106201171875,37.765106201171875,37.765106201171875,ngates-2-clean-low7ub256
+confirmation,feature/clean:low7ub256/speed,wired_peak_gib,1,1,0,1,0,1,True,1,26.309036254882812,26.309036254882812,26.309036254882812,ngates-2-clean-low7ub256

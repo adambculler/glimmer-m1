@@ -1,0 +1,173 @@
+[
+  {
+    "working_set_bytes": 55662788608
+  },
+  {
+    "correct": true,
+    "gpu_seconds": 0.006656375,
+    "kind": "blit",
+    "ops": 2147483648,
+    "warmup": true
+  },
+  {
+    "correct": true,
+    "gpu_seconds": 0.005710375,
+    "kind": "blit",
+    "ops": 2147483648,
+    "warmup": false
+  },
+  {
+    "correct": true,
+    "gpu_seconds": 0.005703833,
+    "kind": "blit",
+    "ops": 2147483648,
+    "warmup": false
+  },
+  {
+    "correct": true,
+    "gpu_seconds": 0.005700625,
+    "kind": "blit",
+    "ops": 2147483648,
+    "warmup": false
+  },
+  {
+    "correct": true,
+    "gpu_seconds": 0.005699583,
+    "kind": "blit",
+    "ops": 2147483648,
+    "warmup": false
+  },
+  {
+    "correct": true,
+    "gpu_seconds": 0.00570425,
+    "kind": "blit",
+    "ops": 2147483648,
+    "warmup": false
+  },
+  {
+    "correct": true,
+    "gpu_seconds": 0.005703125,
+    "kind": "blit",
+    "ops": 2147483648,
+    "warmup": false
+  },
+  {
+    "correct": true,
+    "gpu_seconds": 0.005701625,
+    "kind": "blit",
+    "ops": 2147483648,
+    "warmup": false
+  },
+  {
+    "correct": true,
+    "gpu_seconds": 0.025785833,
+    "kind": "gemm4096",
+    "ops": 137438953472,
+    "warmup": true
+  },
+  {
+    "correct": true,
+    "gpu_seconds": 0.017213458,
+    "kind": "gemm4096",
+    "ops": 137438953472,
+    "warmup": false
+  },
+  {
+    "correct": true,
+    "gpu_seconds": 0.01721375,
+    "kind": "gemm4096",
+    "ops": 137438953472,
+    "warmup": false
+  },
+  {
+    "correct": true,
+    "gpu_seconds": 0.01722225,
+    "kind": "gemm4096",
+    "ops": 137438953472,
+    "warmup": false
+  },
+  {
+    "correct": true,
+    "gpu_seconds": 0.017219708,
+    "kind": "gemm4096",
+    "ops": 137438953472,
+    "warmup": false
+  },
+  {
+    "correct": true,
+    "gpu_seconds": 0.017215667,
+    "kind": "gemm4096",
+    "ops": 137438953472,
+    "warmup": false
+  },
+  {
+    "correct": true,
+    "gpu_seconds": 0.017236208,
+    "kind": "gemm4096",
+    "ops": 137438953472,
+    "warmup": false
+  },
+  {
+    "correct": true,
+    "gpu_seconds": 0.0172105,
+    "kind": "gemm4096",
+    "ops": 137438953472,
+    "warmup": false
+  },
+  {
+    "correct": true,
+    "gpu_seconds": 0.138155667,
+    "kind": "gemm8192",
+    "ops": 1099511627776,
+    "warmup": true
+  },
+  {
+    "correct": true,
+    "gpu_seconds": 0.138147708,
+    "kind": "gemm8192",
+    "ops": 1099511627776,
+    "warmup": false
+  },
+  {
+    "correct": true,
+    "gpu_seconds": 0.138070167,
+    "kind": "gemm8192",
+    "ops": 1099511627776,
+    "warmup": false
+  },
+  {
+    "correct": true,
+    "gpu_seconds": 0.138078625,
+    "kind": "gemm8192",
+    "ops": 1099511627776,
+    "warmup": false
+  },
+  {
+    "correct": true,
+    "gpu_seconds": 0.138128667,
+    "kind": "gemm8192",
+    "ops": 1099511627776,
+    "warmup": false
+  },
+  {
+    "correct": true,
+    "gpu_seconds": 0.1381125,
+    "kind": "gemm8192",
+    "ops": 1099511627776,
+    "warmup": false
+  },
+  {
+    "correct": true,
+    "gpu_seconds": 0.138092375,
+    "kind": "gemm8192",
+    "ops": 1099511627776,
+    "warmup": false
+  },
+  {
+    "correct": true,
+    "gpu_seconds": 0.138105917,
+    "kind": "gemm8192",
+    "ops": 1099511627776,
+    "warmup": false
+  }
+]

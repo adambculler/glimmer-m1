@@ -1,0 +1,27 @@
+{
+  "active_params_b": 26.508558336,
+  "attn_heads": 32,
+  "attn_layers": 52,
+  "bandwidth_gbs": 376.5450780054794,
+  "concurrency": [
+    1
+  ],
+  "contexts": [
+    0,
+    1024,
+    2048
+  ],
+  "dense_gb": 14.160214016,
+  "experts_gb": 0,
+  "head_dim": 128,
+  "kv_bytes_per_token": 53248,
+  "lm_head_gb": 0.756467712,
+  "mfu": 0.5,
+  "peak_tflops": 7.961365100497469,
+  "spec": [
+    {
+      "accept": 1.0,
+      "drafts": 0
+    }
+  ]
+}
